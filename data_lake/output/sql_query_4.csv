@@ -1,0 +1,4 @@
+diagnosis,avg_hba1c,avg_bmi,avg_urea,avg_chol,avg_tg,avg_hdl,avg_ldl
+Diabetic,8.88,30.81,5.22,4.95,2.45,1.21,2.62
+Pre-diabetic,6.0,23.93,4.51,4.58,2.13,1.13,2.49
+Normal,4.56,22.37,4.68,4.27,1.63,1.23,2.63

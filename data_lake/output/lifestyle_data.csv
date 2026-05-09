@@ -1,0 +1,1001 @@
+age,gender,bmi,hba1c,blood_glucose_level,physical_activity_min,daily_steps,dietary_score,stress_level,sleep_duration,family_history,smoking_history,diagnosis,occupation,source
+37,F,19.4,5.0,94,89,1594,10,5,5.8,Yes,Former,Non-Diabetic,Student,lifestyle
+69,M,35.1,5.6,114,81,10411,7,2,4.6,No,Former,Non-Diabetic,Office Worker,lifestyle
+24,M,22.0,8.5,104,97,6741,9,4,8.0,Yes,Current,Pre-Diabetic,Office Worker,lifestyle
+65,M,25.9,6.2,95,56,11426,1,5,7.5,No,Never,Non-Diabetic,Student,lifestyle
+53,F,34.0,7.5,110,62,6289,8,4,8.0,No,Former,Pre-Diabetic,Business,lifestyle
+50,F,18.2,4.2,61,72,6731,3,4,4.7,No,Never,Non-Diabetic,Office Worker,lifestyle
+25,M,25.1,5.2,102,6,4807,8,8,7.6,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+40,M,41.0,5.2,84,56,3287,3,9,7.9,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+64,F,24.7,4.2,93,50,3886,2,8,3.7,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+56,F,31.0,9.5,83,96,7305,8,4,7.3,Yes,Never,Diabetic,Healthcare,lifestyle
+71,F,35.7,7.2,99,76,5846,9,5,7.3,No,Never,Pre-Diabetic,Business,lifestyle
+26,M,33.1,4.0,133,32,3169,10,6,6.4,Yes,Former,Diabetic,Healthcare,lifestyle
+22,M,22.0,8.2,68,12,5825,6,7,5.8,No,Never,Pre-Diabetic,Healthcare,lifestyle
+59,F,21.9,7.8,108,86,7277,1,1,6.6,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+67,F,29.9,7.2,142,15,3260,1,1,3.9,No,Former,Diabetic,Retired,lifestyle
+66,F,27.9,6.5,112,23,4146,7,5,6.6,No,Current,Pre-Diabetic,Office Worker,lifestyle
+28,M,33.6,6.3,74,92,9265,2,2,6.5,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+35,F,23.5,4.2,94,68,12967,5,3,7.7,No,Former,Non-Diabetic,Manual Labor,lifestyle
+19,F,20.9,5.4,130,27,9060,7,9,6.8,No,Never,Pre-Diabetic,Retired,lifestyle
+74,M,17.2,4.0,127,106,6134,5,7,6.8,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+26,M,28.2,7.6,127,30,5867,3,6,5.4,Yes,Never,Diabetic,Business,lifestyle
+62,M,27.4,4.8,104,64,13489,1,5,7.5,No,Former,Non-Diabetic,Business,lifestyle
+52,F,23.0,6.0,100,85,7454,8,6,7.2,No,Never,Non-Diabetic,Healthcare,lifestyle
+18,M,32.4,7.1,143,118,11240,3,6,6.7,No,Never,Diabetic,Retired,lifestyle
+57,M,32.8,5.9,92,36,7025,3,2,4.5,No,Former,Pre-Diabetic,Business,lifestyle
+40,M,26.8,5.4,86,111,4880,10,7,5.9,No,Never,Non-Diabetic,Student,lifestyle
+31,M,34.7,5.7,136,77,2414,3,8,8.3,No,Never,Diabetic,Office Worker,lifestyle
+37,M,29.1,6.8,101,86,6691,7,8,7.9,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+31,F,19.1,5.2,82,42,2417,3,3,9.3,No,Never,Non-Diabetic,Healthcare,lifestyle
+30,F,31.3,6.7,60,70,13139,8,9,8.3,No,Never,Pre-Diabetic,Healthcare,lifestyle
+66,M,30.1,5.5,147,113,2377,3,6,9.4,No,Never,Diabetic,Business,lifestyle
+66,M,36.7,5.3,136,81,3939,9,4,3.9,No,Former,Pre-Diabetic,Business,lifestyle
+23,M,34.2,5.5,107,36,3770,1,10,7.0,No,Never,Pre-Diabetic,Business,lifestyle
+49,M,33.2,4.0,70,18,8351,2,9,7.0,Yes,Former,Diabetic,Office Worker,lifestyle
+38,M,28.5,8.3,153,8,12857,5,3,6.3,Yes,Never,Diabetic,Student,lifestyle
+31,F,15.0,6.9,111,73,14271,6,6,6.3,No,Never,Non-Diabetic,Healthcare,lifestyle
+45,F,25.0,4.0,97,19,11046,3,7,7.3,No,Never,Non-Diabetic,Retired,lifestyle
+54,M,19.9,5.7,124,67,12670,6,10,4.9,No,Never,Non-Diabetic,Manual Labor,lifestyle
+72,F,22.9,5.2,172,110,3179,7,3,5.3,No,Never,Pre-Diabetic,Retired,lifestyle
+30,F,23.3,6.5,117,42,6920,4,1,5.8,No,Never,Non-Diabetic,Retired,lifestyle
+25,M,27.4,5.5,100,3,10581,7,8,6.0,Yes,Never,Pre-Diabetic,Student,lifestyle
+64,F,25.0,5.6,100,45,1815,8,3,6.7,No,Current,Non-Diabetic,Office Worker,lifestyle
+73,M,24.0,6.0,115,75,9471,2,10,8.3,No,Current,Non-Diabetic,Healthcare,lifestyle
+52,M,29.3,6.1,64,119,11719,4,8,5.7,No,Never,Non-Diabetic,Healthcare,lifestyle
+36,M,30.7,5.6,82,0,4628,5,3,5.4,No,Never,Non-Diabetic,Manual Labor,lifestyle
+52,F,33.6,5.1,140,91,11271,8,10,8.8,No,Never,Diabetic,Retired,lifestyle
+66,F,27.4,7.0,126,37,1081,2,7,5.2,No,Never,Diabetic,Manual Labor,lifestyle
+55,M,18.8,6.0,60,44,8143,10,8,5.9,No,Former,Non-Diabetic,Business,lifestyle
+41,M,26.3,4.3,121,50,1258,5,1,6.4,Yes,Never,Non-Diabetic,Retired,lifestyle
+44,M,24.4,6.8,105,119,12091,5,1,4.9,Yes,Former,Pre-Diabetic,Student,lifestyle
+34,F,23.5,5.6,136,110,10582,7,10,6.7,Yes,Former,Pre-Diabetic,Office Worker,lifestyle
+18,M,33.4,5.7,84,38,14592,1,5,7.1,No,Never,Non-Diabetic,Manual Labor,lifestyle
+61,F,29.8,4.6,138,67,6896,8,2,7.5,Yes,Never,Pre-Diabetic,Retired,lifestyle
+29,M,30.5,7.4,128,53,14018,5,1,6.9,Yes,Never,Diabetic,Healthcare,lifestyle
+56,M,24.1,6.3,102,86,4676,4,3,7.9,Yes,Never,Non-Diabetic,Office Worker,lifestyle
+54,M,20.1,6.1,82,77,2809,7,8,5.5,Yes,Current,Pre-Diabetic,Manual Labor,lifestyle
+68,F,29.9,5.9,103,71,11919,2,1,6.5,Yes,Never,Pre-Diabetic,Student,lifestyle
+30,F,24.8,5.6,171,86,11222,7,6,7.3,Yes,Current,Pre-Diabetic,Manual Labor,lifestyle
+50,M,23.5,6.0,121,118,10664,8,1,7.6,Yes,Former,Non-Diabetic,Business,lifestyle
+26,M,29.4,7.3,147,13,5760,5,7,9.0,No,Former,Diabetic,Retired,lifestyle
+21,F,34.0,5.1,94,35,1270,7,3,7.8,Yes,Former,Pre-Diabetic,Manual Labor,lifestyle
+67,M,34.1,7.6,142,13,9065,4,2,5.7,Yes,Never,Diabetic,Retired,lifestyle
+49,F,28.0,5.5,69,115,13634,7,5,7.0,Yes,Current,Non-Diabetic,Retired,lifestyle
+52,M,41.7,6.9,137,46,3422,1,2,4.6,No,Never,Diabetic,Retired,lifestyle
+30,M,25.8,5.6,83,25,7278,6,3,7.3,No,Current,Non-Diabetic,Office Worker,lifestyle
+65,M,26.6,6.2,97,37,7668,9,9,7.9,No,Never,Non-Diabetic,Office Worker,lifestyle
+45,M,33.2,5.8,94,63,6897,8,9,7.1,No,Never,Non-Diabetic,Retired,lifestyle
+18,F,18.6,5.7,125,28,2250,7,1,3.8,No,Never,Non-Diabetic,Office Worker,lifestyle
+22,M,36.1,4.0,82,89,9676,5,4,7.4,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+70,M,23.0,6.6,121,43,1107,9,9,7.4,No,Former,Pre-Diabetic,Student,lifestyle
+43,F,32.3,5.6,98,115,12953,4,1,5.8,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+28,M,30.0,7.1,204,112,14465,6,10,8.4,No,Never,Diabetic,Manual Labor,lifestyle
+19,F,20.2,6.3,123,97,7981,10,10,8.9,No,Never,Non-Diabetic,Retired,lifestyle
+34,F,27.4,5.7,79,103,11844,6,7,7.2,No,Former,Non-Diabetic,Healthcare,lifestyle
+33,F,25.5,4.1,107,4,8675,6,9,6.9,No,Never,Non-Diabetic,Healthcare,lifestyle
+28,F,19.1,4.9,110,65,1414,2,1,7.4,No,Never,Non-Diabetic,Healthcare,lifestyle
+34,F,31.4,5.5,60,13,10116,1,1,5.7,No,Former,Pre-Diabetic,Retired,lifestyle
+70,F,24.4,8.9,163,67,12696,7,10,6.5,No,Never,Diabetic,Manual Labor,lifestyle
+66,F,33.0,4.8,160,82,13807,4,1,10.0,No,Current,Pre-Diabetic,Healthcare,lifestyle
+53,F,22.7,5.6,166,24,4717,4,10,6.4,No,Never,Pre-Diabetic,Business,lifestyle
+43,F,31.1,5.8,98,58,7553,9,7,7.1,Yes,Current,Pre-Diabetic,Office Worker,lifestyle
+22,M,23.7,6.5,131,95,7172,3,2,6.3,No,Former,Diabetic,Retired,lifestyle
+35,F,18.7,4.0,115,48,6327,2,8,6.1,No,Never,Non-Diabetic,Healthcare,lifestyle
+63,F,21.0,7.9,99,40,1634,7,2,6.6,Yes,Never,Pre-Diabetic,Student,lifestyle
+63,M,19.7,4.0,71,53,6492,7,9,8.2,No,Never,Non-Diabetic,Manual Labor,lifestyle
+51,F,18.6,5.5,94,89,2406,6,9,5.1,Yes,Former,Pre-Diabetic,Business,lifestyle
+32,F,25.5,6.7,117,15,10990,8,10,6.6,No,Never,Pre-Diabetic,Healthcare,lifestyle
+22,F,38.0,5.9,128,67,4148,4,10,6.4,No,Current,Pre-Diabetic,Student,lifestyle
+47,M,19.4,4.0,60,34,1120,9,6,8.2,Yes,Current,Non-Diabetic,Manual Labor,lifestyle
+19,M,18.9,5.8,128,70,10793,1,9,5.6,No,Current,Pre-Diabetic,Retired,lifestyle
+27,F,35.1,4.5,96,26,3292,8,2,6.3,No,Former,Non-Diabetic,Business,lifestyle
+35,M,33.6,6.6,109,0,13420,1,3,6.3,No,Former,Diabetic,Office Worker,lifestyle
+59,F,29.0,6.1,93,21,8630,2,7,5.8,Yes,Former,Pre-Diabetic,Manual Labor,lifestyle
+49,M,27.1,4.0,119,71,11768,10,4,5.7,No,Current,Non-Diabetic,Office Worker,lifestyle
+50,M,29.0,4.0,120,59,3963,1,1,8.4,Yes,Never,Pre-Diabetic,Retired,lifestyle
+51,F,16.7,6.6,125,26,12597,4,1,5.4,Yes,Former,Diabetic,Manual Labor,lifestyle
+62,F,22.9,5.4,134,8,5406,7,10,5.5,Yes,Never,Diabetic,Retired,lifestyle
+52,F,27.8,6.9,123,99,2145,10,10,7.8,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+22,M,27.5,6.3,122,81,5460,6,6,4.6,No,Current,Non-Diabetic,Healthcare,lifestyle
+65,M,30.6,6.0,97,63,12358,7,5,10.0,No,Former,Non-Diabetic,Manual Labor,lifestyle
+65,M,32.1,4.7,85,99,11951,8,3,6.1,No,Never,Non-Diabetic,Healthcare,lifestyle
+54,F,30.6,7.0,130,67,13171,3,9,5.8,No,Never,Diabetic,Business,lifestyle
+43,M,25.1,7.1,130,50,14870,6,1,6.8,Yes,Never,Diabetic,Business,lifestyle
+56,M,32.8,4.0,147,81,1574,6,6,7.1,No,Current,Pre-Diabetic,Office Worker,lifestyle
+22,M,29.9,4.0,161,116,5341,2,2,9.2,No,Former,Pre-Diabetic,Manual Labor,lifestyle
+65,M,25.7,4.4,126,63,13696,1,1,6.3,Yes,Never,Diabetic,Retired,lifestyle
+43,F,29.8,5.8,153,94,6759,10,5,7.1,No,Current,Non-Diabetic,Student,lifestyle
+24,F,24.6,5.4,137,34,2283,5,8,6.7,Yes,Current,Pre-Diabetic,Business,lifestyle
+49,M,25.5,5.9,127,17,3649,1,6,7.8,No,Former,Pre-Diabetic,Student,lifestyle
+62,M,23.7,4.2,109,21,10650,6,6,6.2,No,Never,Non-Diabetic,Office Worker,lifestyle
+73,M,21.8,6.0,159,69,2359,1,2,5.3,Yes,Never,Diabetic,Healthcare,lifestyle
+66,F,22.2,5.1,100,54,5759,6,10,7.8,No,Former,Non-Diabetic,Manual Labor,lifestyle
+34,M,22.4,4.0,60,15,11895,10,2,7.3,No,Never,Non-Diabetic,Office Worker,lifestyle
+39,F,29.3,5.8,143,9,8630,3,8,7.3,No,Never,Pre-Diabetic,Office Worker,lifestyle
+33,M,24.7,6.5,64,28,9744,9,6,7.1,No,Former,Pre-Diabetic,Office Worker,lifestyle
+53,F,32.6,5.6,104,79,7629,5,8,4.6,No,Never,Pre-Diabetic,Business,lifestyle
+72,F,34.1,5.6,91,102,9991,3,2,4.4,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+29,F,38.6,5.9,65,76,11107,9,1,6.5,Yes,Former,Pre-Diabetic,Student,lifestyle
+29,F,31.7,5.2,140,65,1416,8,8,6.5,No,Never,Pre-Diabetic,Healthcare,lifestyle
+23,F,24.8,6.3,91,112,13445,10,4,6.6,Yes,Former,Non-Diabetic,Business,lifestyle
+47,M,29.3,4.0,96,46,4067,2,1,7.2,No,Current,Non-Diabetic,Business,lifestyle
+61,F,31.1,6.0,77,63,13654,1,10,7.5,Yes,Never,Diabetic,Healthcare,lifestyle
+22,M,27.0,5.0,126,32,13563,7,9,7.8,No,Never,Pre-Diabetic,Healthcare,lifestyle
+43,F,24.0,6.4,110,115,13306,10,8,5.3,Yes,Never,Non-Diabetic,Retired,lifestyle
+41,F,18.8,6.3,86,87,3550,3,2,5.6,Yes,Former,Non-Diabetic,Office Worker,lifestyle
+18,M,32.0,5.1,79,76,8011,2,9,8.2,No,Never,Pre-Diabetic,Business,lifestyle
+74,M,32.5,5.9,60,39,5513,4,4,8.7,Yes,Never,Pre-Diabetic,Business,lifestyle
+56,F,28.9,5.5,100,41,2830,2,6,7.3,No,Former,Non-Diabetic,Healthcare,lifestyle
+50,M,27.3,5.0,119,41,5027,5,7,6.3,Yes,Current,Non-Diabetic,Manual Labor,lifestyle
+35,M,26.2,4.0,141,107,7683,3,8,5.3,No,Never,Pre-Diabetic,Office Worker,lifestyle
+47,M,32.2,6.3,68,7,4822,8,6,6.9,No,Never,Pre-Diabetic,Student,lifestyle
+45,F,27.3,5.4,104,30,13929,2,5,7.4,No,Former,Non-Diabetic,Business,lifestyle
+43,M,16.5,4.5,77,1,13067,1,6,7.7,No,Current,Non-Diabetic,Healthcare,lifestyle
+70,F,26.9,4.7,83,12,7635,6,7,5.6,No,Never,Non-Diabetic,Business,lifestyle
+71,M,19.8,4.3,136,114,14664,10,9,7.9,Yes,Current,Diabetic,Manual Labor,lifestyle
+62,F,27.0,4.9,99,117,7337,5,7,4.5,No,Never,Non-Diabetic,Business,lifestyle
+24,M,39.3,4.0,70,78,4185,6,8,4.5,No,Never,Non-Diabetic,Office Worker,lifestyle
+33,F,40.7,7.8,103,25,12228,4,4,5.6,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+46,M,20.2,5.8,123,58,13380,8,6,5.8,No,Former,Non-Diabetic,Student,lifestyle
+19,F,24.5,6.0,118,20,1493,8,10,3.0,No,Former,Non-Diabetic,Business,lifestyle
+24,M,23.5,4.2,118,69,6592,3,6,6.7,No,Current,Non-Diabetic,Office Worker,lifestyle
+42,F,22.1,8.1,156,67,10443,10,7,6.2,Yes,Never,Diabetic,Retired,lifestyle
+44,M,32.8,6.5,80,15,3939,5,3,8.7,No,Never,Pre-Diabetic,Business,lifestyle
+33,M,34.8,5.2,134,94,11415,8,2,6.7,No,Former,Pre-Diabetic,Business,lifestyle
+19,F,28.5,5.0,70,68,1347,10,10,5.3,No,Current,Non-Diabetic,Student,lifestyle
+20,M,27.0,5.0,90,92,4065,9,8,5.5,No,Former,Non-Diabetic,Office Worker,lifestyle
+69,F,26.3,5.0,103,106,9630,8,5,9.1,Yes,Never,Non-Diabetic,Office Worker,lifestyle
+25,M,29.6,5.6,112,2,10157,5,2,6.6,No,Former,Non-Diabetic,Manual Labor,lifestyle
+50,M,26.6,6.8,85,44,4675,10,7,7.6,Yes,Former,Pre-Diabetic,Healthcare,lifestyle
+34,F,30.9,4.6,82,16,10283,3,2,6.3,No,Former,Pre-Diabetic,Manual Labor,lifestyle
+27,F,18.9,7.9,75,30,3577,8,2,7.5,No,Never,Non-Diabetic,Business,lifestyle
+71,F,24.9,4.0,102,103,2074,3,9,6.6,Yes,Current,Pre-Diabetic,Manual Labor,lifestyle
+21,F,28.2,6.0,131,24,7461,6,3,7.8,No,Never,Pre-Diabetic,Healthcare,lifestyle
+74,F,34.1,4.0,116,86,7048,4,7,6.9,No,Never,Non-Diabetic,Office Worker,lifestyle
+47,F,34.9,5.9,115,79,1023,1,8,7.0,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+50,M,25.4,4.0,60,43,1658,7,9,5.5,No,Former,Non-Diabetic,Retired,lifestyle
+63,F,29.8,4.9,97,49,8096,5,3,4.7,No,Never,Non-Diabetic,Office Worker,lifestyle
+58,M,21.7,6.5,99,16,8410,5,4,6.9,Yes,Former,Diabetic,Retired,lifestyle
+68,F,36.4,6.1,162,11,13961,6,7,5.5,No,Never,Diabetic,Retired,lifestyle
+70,M,26.6,4.0,102,107,8378,5,7,8.8,No,Current,Non-Diabetic,Retired,lifestyle
+44,M,27.5,6.5,138,58,5587,7,8,6.7,No,Never,Diabetic,Manual Labor,lifestyle
+30,M,24.3,4.9,118,91,13736,3,10,8.4,Yes,Former,Pre-Diabetic,Manual Labor,lifestyle
+60,F,20.8,6.6,132,94,5187,10,5,6.5,No,Never,Diabetic,Healthcare,lifestyle
+72,F,26.8,4.0,119,42,11760,7,10,5.4,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+62,M,27.0,5.3,60,106,4389,6,1,5.4,No,Never,Non-Diabetic,Healthcare,lifestyle
+70,M,25.3,6.6,142,60,11979,2,6,7.2,No,Never,Diabetic,Office Worker,lifestyle
+65,F,28.5,6.5,149,55,2973,1,8,6.7,No,Never,Diabetic,Healthcare,lifestyle
+34,F,30.0,6.4,116,54,10464,8,2,6.9,No,Never,Non-Diabetic,Business,lifestyle
+44,M,27.4,6.7,95,105,13462,6,1,8.2,No,Former,Non-Diabetic,Business,lifestyle
+58,F,16.5,5.2,66,55,11599,5,6,7.0,Yes,Current,Non-Diabetic,Manual Labor,lifestyle
+66,M,34.0,5.0,151,65,6036,6,7,7.8,Yes,Current,Diabetic,Business,lifestyle
+52,F,29.2,6.4,93,9,7516,10,7,6.6,No,Never,Non-Diabetic,Business,lifestyle
+39,F,22.9,6.8,151,20,5253,10,6,6.7,No,Former,Diabetic,Office Worker,lifestyle
+25,M,34.5,5.4,121,88,6789,7,8,8.2,No,Never,Non-Diabetic,Retired,lifestyle
+72,M,36.8,6.4,89,71,2055,2,1,4.9,No,Never,Pre-Diabetic,Business,lifestyle
+66,F,25.6,4.6,110,88,6672,6,10,5.0,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+28,M,28.3,5.6,132,50,13697,10,5,8.1,No,Never,Non-Diabetic,Manual Labor,lifestyle
+58,M,30.0,6.3,127,109,10883,3,6,7.7,Yes,Never,Diabetic,Student,lifestyle
+52,F,24.1,6.3,180,23,14489,10,8,6.6,Yes,Former,Diabetic,Manual Labor,lifestyle
+50,M,33.2,6.2,119,34,14330,9,2,6.1,No,Never,Non-Diabetic,Office Worker,lifestyle
+40,M,37.8,4.0,124,37,14749,7,5,5.7,No,Never,Non-Diabetic,Business,lifestyle
+64,F,28.8,7.0,142,59,9907,3,9,5.4,No,Former,Diabetic,Student,lifestyle
+73,F,24.5,5.3,109,64,9534,3,1,8.6,No,Never,Non-Diabetic,Healthcare,lifestyle
+62,F,39.4,4.7,120,96,11638,10,2,5.5,Yes,Former,Pre-Diabetic,Business,lifestyle
+34,M,27.6,5.2,68,43,6932,6,1,5.8,No,Former,Non-Diabetic,Healthcare,lifestyle
+61,F,29.8,6.9,68,94,7686,2,9,6.5,No,Former,Pre-Diabetic,Office Worker,lifestyle
+71,F,27.5,4.0,112,117,12125,10,3,7.6,No,Never,Non-Diabetic,Healthcare,lifestyle
+74,M,36.0,6.3,72,35,12929,4,9,6.0,Yes,Former,Pre-Diabetic,Student,lifestyle
+28,M,24.6,4.6,102,3,9744,6,8,5.7,No,Never,Non-Diabetic,Healthcare,lifestyle
+36,F,15.0,5.5,96,75,13685,1,4,8.1,Yes,Never,Non-Diabetic,Healthcare,lifestyle
+51,F,24.1,6.6,104,96,8980,8,7,5.8,No,Former,Pre-Diabetic,Office Worker,lifestyle
+24,F,37.7,5.2,118,105,5931,4,10,4.0,No,Never,Non-Diabetic,Business,lifestyle
+35,F,28.6,7.4,95,84,1994,2,4,8.7,No,Never,Pre-Diabetic,Student,lifestyle
+47,F,38.9,5.8,86,59,8042,2,1,8.0,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+54,F,23.6,6.6,126,71,5477,5,9,7.0,No,Never,Diabetic,Student,lifestyle
+59,F,27.4,4.5,79,82,13970,3,10,7.1,No,Never,Non-Diabetic,Office Worker,lifestyle
+58,M,23.8,6.4,152,16,6311,10,10,7.1,No,Never,Pre-Diabetic,Business,lifestyle
+74,M,32.2,6.2,95,116,4206,9,2,4.3,No,Current,Non-Diabetic,Office Worker,lifestyle
+53,F,26.1,5.6,128,54,13771,5,3,6.2,Yes,Current,Pre-Diabetic,Manual Labor,lifestyle
+40,M,31.2,4.3,157,61,6813,4,9,7.5,Yes,Never,Diabetic,Healthcare,lifestyle
+35,M,31.4,7.3,124,118,1660,3,6,6.5,Yes,Never,Diabetic,Manual Labor,lifestyle
+32,M,32.6,5.3,105,66,8238,9,10,6.7,Yes,Current,Pre-Diabetic,Business,lifestyle
+45,M,27.7,4.6,164,33,7651,4,3,6.5,No,Never,Non-Diabetic,Manual Labor,lifestyle
+49,F,33.9,7.7,105,77,1144,10,6,5.2,Yes,Former,Diabetic,Office Worker,lifestyle
+54,F,32.2,7.6,96,18,2110,6,7,7.4,No,Never,Diabetic,Student,lifestyle
+69,F,26.5,5.2,93,93,13495,8,4,7.2,No,Former,Non-Diabetic,Retired,lifestyle
+42,F,21.9,4.3,103,70,10309,6,5,6.9,Yes,Current,Non-Diabetic,Healthcare,lifestyle
+30,M,23.8,4.9,70,79,14516,10,8,6.6,Yes,Never,Non-Diabetic,Office Worker,lifestyle
+28,M,24.6,6.4,122,38,12368,5,8,6.3,No,Never,Non-Diabetic,Student,lifestyle
+20,F,24.4,8.6,89,0,7828,7,5,8.3,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+39,M,30.2,4.1,79,86,2285,8,2,6.0,No,Current,Non-Diabetic,Student,lifestyle
+24,F,29.8,6.8,110,95,7890,3,1,6.9,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+52,F,22.2,7.9,127,54,9324,4,1,7.9,No,Former,Diabetic,Retired,lifestyle
+50,F,36.7,4.1,110,16,2249,6,7,6.6,Yes,Never,Pre-Diabetic,Student,lifestyle
+71,M,19.5,6.5,99,118,1540,10,2,7.1,No,Former,Pre-Diabetic,Student,lifestyle
+32,F,22.1,5.5,60,80,5075,8,3,8.0,No,Never,Non-Diabetic,Business,lifestyle
+21,F,28.6,6.7,87,29,1493,10,8,8.7,Yes,Never,Diabetic,Healthcare,lifestyle
+51,M,23.8,8.9,99,94,2649,4,5,6.2,Yes,Former,Pre-Diabetic,Manual Labor,lifestyle
+52,F,21.6,7.5,120,87,2480,2,3,8.0,Yes,Former,Diabetic,Office Worker,lifestyle
+61,F,27.0,6.2,92,96,14962,10,9,6.9,No,Former,Non-Diabetic,Student,lifestyle
+60,M,28.3,4.9,136,76,1267,5,8,4.7,No,Never,Pre-Diabetic,Healthcare,lifestyle
+30,M,24.3,4.0,136,84,1036,4,4,7.6,No,Never,Non-Diabetic,Business,lifestyle
+33,M,30.0,7.4,90,94,8063,1,2,7.3,No,Former,Pre-Diabetic,Office Worker,lifestyle
+56,M,34.0,6.4,113,95,14426,2,1,6.5,No,Never,Pre-Diabetic,Healthcare,lifestyle
+29,M,34.4,6.4,117,102,12058,4,3,5.6,Yes,Never,Pre-Diabetic,Retired,lifestyle
+55,F,29.8,4.7,104,106,13978,6,8,5.3,No,Never,Non-Diabetic,Retired,lifestyle
+52,F,32.1,5.2,155,49,5377,2,2,3.6,Yes,Never,Diabetic,Business,lifestyle
+68,M,27.9,6.0,109,88,10467,8,6,6.2,No,Never,Non-Diabetic,Business,lifestyle
+37,M,29.3,5.9,155,2,3428,4,2,9.0,Yes,Never,Pre-Diabetic,Student,lifestyle
+20,M,33.0,4.6,103,100,3599,8,1,7.0,No,Never,Non-Diabetic,Office Worker,lifestyle
+70,F,17.4,4.2,105,112,4853,3,7,7.9,No,Never,Non-Diabetic,Business,lifestyle
+66,M,30.5,4.0,104,51,7927,9,6,8.1,Yes,Never,Pre-Diabetic,Business,lifestyle
+23,F,32.3,5.8,111,2,10436,10,5,6.7,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+64,F,26.3,6.7,153,91,9177,5,9,7.5,No,Current,Diabetic,Office Worker,lifestyle
+48,M,21.4,5.8,108,89,10244,5,5,8.2,No,Current,Non-Diabetic,Retired,lifestyle
+22,F,31.6,5.8,83,20,8248,6,10,4.9,Yes,Current,Pre-Diabetic,Business,lifestyle
+28,M,38.0,6.2,115,95,2485,1,1,8.9,No,Current,Non-Diabetic,Office Worker,lifestyle
+45,F,24.8,6.7,141,3,4659,2,4,7.3,Yes,Current,Diabetic,Office Worker,lifestyle
+50,F,29.2,5.3,82,106,4708,1,10,7.3,Yes,Never,Pre-Diabetic,Student,lifestyle
+65,M,33.5,5.1,124,56,9084,8,9,6.8,No,Never,Pre-Diabetic,Retired,lifestyle
+48,M,23.4,6.2,95,82,7375,4,2,8.3,Yes,Never,Non-Diabetic,Healthcare,lifestyle
+32,M,26.3,6.1,64,78,8545,3,2,6.3,No,Current,Non-Diabetic,Healthcare,lifestyle
+57,F,30.5,6.0,130,86,9581,8,8,6.4,Yes,Never,Diabetic,Student,lifestyle
+41,M,24.6,4.2,118,74,8910,1,4,4.5,No,Never,Non-Diabetic,Retired,lifestyle
+65,F,29.6,6.1,101,84,8358,9,10,4.6,No,Former,Non-Diabetic,Office Worker,lifestyle
+72,M,25.0,7.5,143,51,14301,9,9,6.0,No,Former,Diabetic,Office Worker,lifestyle
+49,M,34.7,7.7,61,22,9724,3,5,6.6,No,Never,Diabetic,Office Worker,lifestyle
+57,M,30.8,5.0,72,32,6113,6,3,8.4,No,Never,Non-Diabetic,Student,lifestyle
+27,F,26.2,8.8,89,15,5923,9,10,8.1,Yes,Never,Diabetic,Office Worker,lifestyle
+73,M,19.8,4.6,100,49,7010,9,5,6.7,Yes,Current,Non-Diabetic,Manual Labor,lifestyle
+34,F,28.1,4.0,93,55,1675,6,4,8.2,No,Former,Non-Diabetic,Retired,lifestyle
+72,F,34.0,7.0,85,78,9381,4,2,8.1,No,Former,Pre-Diabetic,Retired,lifestyle
+18,M,35.8,5.5,131,51,6353,3,6,5.8,No,Never,Pre-Diabetic,Healthcare,lifestyle
+53,M,30.4,5.7,111,112,8824,2,2,6.1,No,Never,Pre-Diabetic,Business,lifestyle
+58,F,29.4,6.1,137,97,5857,1,10,6.4,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+49,F,29.3,6.3,123,89,12847,4,2,5.4,Yes,Never,Non-Diabetic,Business,lifestyle
+46,M,34.4,5.3,60,41,7850,9,5,8.0,No,Never,Non-Diabetic,Office Worker,lifestyle
+66,F,24.5,6.4,139,45,13162,6,7,7.8,No,Former,Pre-Diabetic,Retired,lifestyle
+22,M,29.3,6.3,128,6,6914,3,2,5.9,Yes,Never,Diabetic,Student,lifestyle
+21,M,30.8,7.1,86,47,2461,5,9,6.2,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+48,F,27.2,8.2,115,38,13928,5,8,7.0,Yes,Current,Diabetic,Manual Labor,lifestyle
+49,F,30.4,4.4,133,29,8991,2,10,6.3,No,Never,Diabetic,Retired,lifestyle
+61,M,26.4,7.1,124,69,8767,9,6,5.6,Yes,Never,Pre-Diabetic,Retired,lifestyle
+29,F,31.7,8.3,78,79,4046,4,6,7.5,Yes,Never,Diabetic,Business,lifestyle
+56,M,28.0,7.4,85,48,3775,6,2,6.6,Yes,Former,Pre-Diabetic,Business,lifestyle
+56,F,23.4,5.8,112,45,8283,7,9,8.8,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+32,F,37.4,4.6,151,115,2883,4,5,8.1,Yes,Never,Diabetic,Student,lifestyle
+74,M,35.6,7.1,100,86,6255,5,5,5.1,No,Former,Pre-Diabetic,Manual Labor,lifestyle
+33,F,33.6,4.1,182,7,2660,2,10,6.8,No,Never,Diabetic,Manual Labor,lifestyle
+18,F,28.0,5.6,95,24,11542,8,1,3.0,Yes,Never,Non-Diabetic,Office Worker,lifestyle
+51,M,30.3,5.4,85,92,1756,6,9,7.3,No,Former,Pre-Diabetic,Office Worker,lifestyle
+26,M,35.1,4.5,107,94,4612,7,9,6.1,No,Current,Non-Diabetic,Business,lifestyle
+31,F,24.4,7.1,73,98,7204,1,1,8.3,Yes,Current,Pre-Diabetic,Retired,lifestyle
+72,M,26.0,5.7,142,96,5403,10,10,7.9,Yes,Former,Diabetic,Manual Labor,lifestyle
+51,M,21.2,4.0,167,78,9532,8,8,6.7,No,Never,Pre-Diabetic,Business,lifestyle
+49,F,15.0,5.5,95,30,7680,2,3,8.7,No,Former,Non-Diabetic,Retired,lifestyle
+62,F,26.6,6.6,116,18,2746,1,2,5.2,Yes,Never,Diabetic,Manual Labor,lifestyle
+36,F,24.9,5.6,97,28,3217,3,8,6.9,Yes,Never,Pre-Diabetic,Business,lifestyle
+45,F,29.7,4.7,130,14,8876,4,7,6.9,No,Never,Pre-Diabetic,Business,lifestyle
+69,F,36.4,6.3,130,87,5931,5,6,8.7,Yes,Never,Diabetic,Office Worker,lifestyle
+37,M,23.9,5.2,120,81,7334,5,3,6.0,No,Former,Non-Diabetic,Business,lifestyle
+57,F,21.4,5.1,92,60,8972,10,1,6.5,No,Never,Non-Diabetic,Healthcare,lifestyle
+43,F,29.0,6.6,129,95,4850,8,3,8.2,No,Former,Pre-Diabetic,Business,lifestyle
+46,M,30.3,6.6,129,59,3962,1,4,6.5,Yes,Former,Diabetic,Office Worker,lifestyle
+34,M,32.3,6.2,108,104,2914,6,6,6.7,No,Never,Non-Diabetic,Office Worker,lifestyle
+22,F,30.3,6.0,75,17,12948,3,2,7.8,No,Former,Pre-Diabetic,Office Worker,lifestyle
+56,M,32.9,7.4,109,68,1672,2,9,5.8,No,Never,Diabetic,Student,lifestyle
+68,F,28.7,6.3,103,52,1477,1,8,5.8,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+20,M,24.8,4.8,72,66,14847,8,10,4.6,No,Current,Non-Diabetic,Student,lifestyle
+69,M,30.8,4.0,135,9,3329,1,4,6.9,No,Never,Diabetic,Office Worker,lifestyle
+71,M,24.2,6.5,97,2,6911,10,7,6.2,Yes,Former,Diabetic,Office Worker,lifestyle
+62,M,17.8,6.3,108,60,8887,2,5,5.4,No,Former,Non-Diabetic,Manual Labor,lifestyle
+43,M,22.5,4.6,100,39,14965,1,4,8.2,Yes,Former,Non-Diabetic,Retired,lifestyle
+38,F,36.9,5.9,135,98,4598,5,7,7.7,No,Never,Pre-Diabetic,Healthcare,lifestyle
+68,M,27.2,5.5,190,72,4659,5,2,5.5,Yes,Former,Pre-Diabetic,Business,lifestyle
+53,F,31.1,6.1,74,89,8548,5,5,7.3,No,Current,Non-Diabetic,Healthcare,lifestyle
+25,F,31.0,5.4,108,50,5374,9,5,7.8,No,Current,Non-Diabetic,Healthcare,lifestyle
+24,F,19.6,7.5,144,79,13792,10,4,7.5,No,Never,Pre-Diabetic,Healthcare,lifestyle
+66,F,33.3,4.9,129,108,9664,10,7,6.0,No,Never,Pre-Diabetic,Retired,lifestyle
+25,M,31.1,7.8,131,55,9328,9,10,8.9,Yes,Never,Diabetic,Healthcare,lifestyle
+69,M,26.9,4.6,62,71,13655,5,2,7.4,Yes,Former,Non-Diabetic,Healthcare,lifestyle
+28,M,32.1,4.0,126,50,1726,3,3,7.8,Yes,Former,Diabetic,Manual Labor,lifestyle
+23,M,33.3,6.8,104,63,1073,7,5,6.7,Yes,Never,Diabetic,Student,lifestyle
+38,F,22.4,6.3,77,16,11730,1,1,8.0,Yes,Former,Pre-Diabetic,Manual Labor,lifestyle
+70,M,25.4,5.4,110,109,2973,1,8,5.7,Yes,Never,Pre-Diabetic,Retired,lifestyle
+43,M,22.4,5.4,60,42,14309,10,3,8.3,No,Former,Non-Diabetic,Business,lifestyle
+64,M,28.6,6.6,106,32,13546,5,3,8.4,No,Former,Pre-Diabetic,Healthcare,lifestyle
+40,F,26.1,5.9,96,38,2116,2,3,7.0,No,Never,Non-Diabetic,Student,lifestyle
+46,F,22.8,4.9,72,116,14380,2,3,5.8,No,Current,Non-Diabetic,Manual Labor,lifestyle
+66,M,28.3,7.4,124,53,6373,9,7,7.4,No,Never,Pre-Diabetic,Healthcare,lifestyle
+33,F,31.7,6.2,139,111,2437,8,6,8.2,No,Current,Pre-Diabetic,Office Worker,lifestyle
+52,M,30.6,7.3,123,90,2031,1,6,5.1,No,Current,Diabetic,Manual Labor,lifestyle
+64,F,31.5,5.9,101,115,10862,9,4,6.3,No,Current,Non-Diabetic,Healthcare,lifestyle
+45,M,33.9,4.0,126,34,4680,3,4,8.1,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+41,F,35.3,7.2,140,75,2463,6,9,6.7,Yes,Former,Diabetic,Retired,lifestyle
+54,M,30.5,5.6,117,2,4092,7,3,6.1,No,Former,Pre-Diabetic,Healthcare,lifestyle
+54,F,26.4,4.9,153,83,2750,2,3,7.6,No,Current,Pre-Diabetic,Healthcare,lifestyle
+25,F,37.1,5.9,109,116,14751,8,2,8.1,Yes,Never,Pre-Diabetic,Student,lifestyle
+49,F,28.4,7.2,130,55,1340,9,6,5.3,No,Former,Diabetic,Healthcare,lifestyle
+64,F,35.3,5.1,103,83,10895,1,2,6.3,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+41,F,24.1,4.5,100,101,2941,1,1,6.8,No,Never,Non-Diabetic,Business,lifestyle
+50,M,27.2,5.1,80,55,1770,8,8,7.6,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+36,M,36.5,6.8,130,90,6712,7,7,6.3,No,Former,Diabetic,Office Worker,lifestyle
+71,F,30.3,5.3,168,16,14080,10,5,8.1,Yes,Current,Diabetic,Retired,lifestyle
+52,F,30.6,5.6,72,58,8960,10,4,7.2,No,Former,Non-Diabetic,Student,lifestyle
+73,F,26.0,8.0,172,8,14372,5,2,5.3,No,Never,Diabetic,Office Worker,lifestyle
+25,F,26.7,6.3,91,88,14345,6,2,7.6,No,Never,Non-Diabetic,Office Worker,lifestyle
+67,M,24.5,4.0,98,70,13436,2,5,5.5,No,Former,Non-Diabetic,Healthcare,lifestyle
+26,F,20.0,5.4,108,51,9762,2,8,6.2,No,Current,Non-Diabetic,Office Worker,lifestyle
+48,F,32.9,5.3,117,106,5310,6,6,7.1,No,Former,Non-Diabetic,Business,lifestyle
+55,F,15.7,4.8,124,19,13960,4,2,7.2,No,Never,Non-Diabetic,Retired,lifestyle
+71,M,28.5,5.3,91,2,5292,6,6,9.5,Yes,Never,Pre-Diabetic,Retired,lifestyle
+54,F,30.3,4.4,70,53,12567,4,9,6.7,No,Current,Pre-Diabetic,Office Worker,lifestyle
+18,F,29.6,5.5,117,8,12721,7,4,7.0,No,Former,Non-Diabetic,Manual Labor,lifestyle
+39,F,39.3,4.4,102,37,5967,3,8,5.4,No,Never,Pre-Diabetic,Office Worker,lifestyle
+50,M,41.7,5.5,136,28,12322,5,8,6.9,No,Never,Diabetic,Manual Labor,lifestyle
+20,M,25.8,6.6,111,93,11100,10,8,6.9,No,Current,Pre-Diabetic,Office Worker,lifestyle
+50,M,34.6,4.6,124,89,2555,4,10,6.4,No,Former,Pre-Diabetic,Student,lifestyle
+58,M,37.4,7.1,105,69,1922,1,6,8.0,Yes,Never,Diabetic,Business,lifestyle
+63,F,28.8,6.8,104,98,5675,9,7,6.0,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+43,F,17.4,4.3,133,54,6392,10,2,6.9,No,Current,Non-Diabetic,Retired,lifestyle
+70,M,20.0,4.5,114,64,7929,2,1,7.7,No,Former,Non-Diabetic,Retired,lifestyle
+22,M,24.3,5.4,104,49,9521,1,4,4.4,No,Current,Non-Diabetic,Manual Labor,lifestyle
+52,F,26.0,6.6,97,0,12019,2,9,6.2,No,Current,Diabetic,Manual Labor,lifestyle
+61,M,33.8,5.4,121,105,5673,1,1,7.5,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+22,M,40.1,4.0,117,61,8441,7,7,7.1,Yes,Former,Pre-Diabetic,Healthcare,lifestyle
+42,F,16.6,5.8,130,18,12275,8,5,7.3,No,Never,Pre-Diabetic,Business,lifestyle
+67,M,19.7,6.0,98,107,11002,6,10,6.4,No,Current,Non-Diabetic,Office Worker,lifestyle
+43,F,22.0,5.0,120,12,2384,3,10,6.1,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+20,F,30.2,6.2,90,115,10691,6,5,6.9,Yes,Current,Pre-Diabetic,Manual Labor,lifestyle
+65,M,26.3,6.1,102,5,14311,6,1,7.0,No,Current,Non-Diabetic,Healthcare,lifestyle
+22,M,25.7,5.6,134,93,7302,9,4,8.2,No,Never,Non-Diabetic,Manual Labor,lifestyle
+49,M,20.4,5.2,130,37,14576,1,4,5.7,No,Former,Pre-Diabetic,Manual Labor,lifestyle
+30,F,35.8,6.4,112,59,12629,6,7,7.4,No,Never,Non-Diabetic,Business,lifestyle
+37,M,34.1,6.6,126,2,2316,9,7,7.8,No,Former,Diabetic,Manual Labor,lifestyle
+20,F,29.0,4.3,107,18,9620,10,2,5.3,Yes,Former,Non-Diabetic,Retired,lifestyle
+29,F,17.8,7.5,154,74,7398,3,3,6.2,Yes,Former,Diabetic,Office Worker,lifestyle
+70,F,26.0,6.7,137,22,2421,6,5,6.1,Yes,Never,Diabetic,Business,lifestyle
+18,M,18.7,4.1,91,102,1114,8,3,8.4,No,Former,Non-Diabetic,Student,lifestyle
+23,F,28.1,7.5,158,5,1562,1,6,7.3,No,Former,Diabetic,Retired,lifestyle
+65,F,29.5,6.4,94,81,7474,8,10,7.3,Yes,Never,Pre-Diabetic,Business,lifestyle
+63,M,28.3,6.7,77,108,14111,6,7,5.7,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+40,M,31.0,6.6,60,56,3980,2,9,7.6,No,Current,Diabetic,Student,lifestyle
+58,M,29.7,6.2,83,30,5181,1,1,7.8,No,Never,Non-Diabetic,Manual Labor,lifestyle
+24,M,26.2,6.1,60,56,8416,10,8,6.8,Yes,Current,Non-Diabetic,Retired,lifestyle
+65,F,20.2,5.2,116,83,1065,6,8,5.4,No,Never,Non-Diabetic,Healthcare,lifestyle
+74,M,28.6,5.6,125,100,4033,3,5,5.3,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+50,M,28.2,7.9,120,106,4231,3,1,6.6,Yes,Never,Diabetic,Manual Labor,lifestyle
+23,M,29.8,5.4,117,31,7103,3,10,8.0,No,Current,Non-Diabetic,Manual Labor,lifestyle
+33,M,27.3,5.1,149,52,5190,5,6,6.7,No,Never,Non-Diabetic,Healthcare,lifestyle
+42,F,30.3,4.3,110,63,5060,10,4,6.4,No,Never,Non-Diabetic,Retired,lifestyle
+73,M,25.6,6.0,128,46,5053,9,4,5.7,No,Former,Pre-Diabetic,Student,lifestyle
+47,F,28.7,7.7,109,32,8192,4,6,6.3,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+50,M,26.2,4.0,99,98,13742,9,10,6.9,No,Never,Non-Diabetic,Business,lifestyle
+50,M,27.9,4.9,122,99,11208,6,1,5.5,Yes,Never,Non-Diabetic,Healthcare,lifestyle
+69,M,30.5,6.1,147,44,1562,7,10,6.8,Yes,Never,Diabetic,Office Worker,lifestyle
+60,M,41.2,6.3,139,86,3800,1,1,6.3,No,Former,Diabetic,Office Worker,lifestyle
+41,M,24.1,6.0,102,108,4196,2,8,8.0,Yes,Former,Pre-Diabetic,Office Worker,lifestyle
+23,F,29.7,6.7,124,25,6824,7,5,8.9,Yes,Never,Pre-Diabetic,Business,lifestyle
+29,M,36.9,4.4,93,39,2109,8,10,8.4,No,Never,Non-Diabetic,Manual Labor,lifestyle
+70,F,33.0,6.2,112,104,11370,6,5,7.8,No,Never,Non-Diabetic,Student,lifestyle
+44,M,30.7,5.9,79,76,11919,2,4,6.5,No,Current,Non-Diabetic,Student,lifestyle
+21,F,28.7,7.4,176,13,2864,6,7,6.8,No,Never,Diabetic,Business,lifestyle
+68,F,29.7,4.3,116,23,7609,5,3,6.6,No,Former,Non-Diabetic,Healthcare,lifestyle
+20,F,23.7,4.5,128,32,5926,7,7,8.4,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+22,F,24.5,7.2,81,100,8640,2,5,6.9,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+69,F,35.8,7.2,134,3,7711,8,10,8.2,No,Current,Diabetic,Business,lifestyle
+51,F,31.5,8.2,91,31,12268,1,7,5.9,No,Current,Diabetic,Office Worker,lifestyle
+45,M,27.9,4.8,96,53,3285,5,3,5.7,Yes,Never,Non-Diabetic,Business,lifestyle
+26,M,31.6,6.4,85,34,10390,2,3,5.6,Yes,Former,Pre-Diabetic,Healthcare,lifestyle
+40,M,19.7,4.8,145,97,5567,8,3,7.3,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+27,F,27.0,6.0,138,96,9378,3,8,6.8,No,Former,Pre-Diabetic,Healthcare,lifestyle
+36,F,30.8,4.9,102,51,7078,5,7,6.2,No,Former,Non-Diabetic,Office Worker,lifestyle
+40,M,26.7,6.6,89,88,12516,3,9,5.7,No,Current,Pre-Diabetic,Healthcare,lifestyle
+56,F,32.6,6.6,118,77,13454,1,8,8.7,No,Current,Diabetic,Healthcare,lifestyle
+27,F,38.8,5.6,101,91,13433,2,7,5.1,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+24,M,23.5,6.4,95,43,8864,10,9,6.8,No,Never,Non-Diabetic,Student,lifestyle
+31,F,33.4,6.4,99,0,8652,1,1,8.7,Yes,Current,Pre-Diabetic,Business,lifestyle
+47,M,32.4,5.5,93,101,13442,7,4,6.2,Yes,Current,Pre-Diabetic,Business,lifestyle
+32,M,24.8,8.3,60,6,3970,7,3,6.0,Yes,Never,Pre-Diabetic,Student,lifestyle
+63,M,32.0,7.3,163,116,3000,9,6,6.5,Yes,Former,Diabetic,Manual Labor,lifestyle
+50,F,24.1,5.2,125,108,1569,9,10,5.7,No,Never,Non-Diabetic,Business,lifestyle
+25,F,32.6,4.7,112,17,14915,2,10,7.7,No,Never,Pre-Diabetic,Student,lifestyle
+42,M,38.6,5.2,97,103,9741,9,1,3.7,No,Never,Non-Diabetic,Retired,lifestyle
+66,F,38.9,4.5,60,74,4937,6,1,7.8,No,Never,Non-Diabetic,Retired,lifestyle
+58,F,34.2,4.9,115,49,11578,2,8,7.0,No,Current,Pre-Diabetic,Healthcare,lifestyle
+32,F,31.2,5.9,60,58,11268,10,5,6.6,No,Never,Non-Diabetic,Student,lifestyle
+60,M,25.7,6.0,129,96,1011,10,1,6.1,No,Current,Pre-Diabetic,Healthcare,lifestyle
+49,F,32.5,4.9,63,18,12823,5,10,6.4,No,Never,Pre-Diabetic,Healthcare,lifestyle
+70,M,18.9,6.3,137,32,12803,2,10,7.4,No,Never,Pre-Diabetic,Student,lifestyle
+46,F,20.8,4.4,120,104,12894,2,10,5.4,Yes,Never,Pre-Diabetic,Retired,lifestyle
+56,M,34.7,7.4,103,108,7436,10,5,7.0,No,Never,Pre-Diabetic,Retired,lifestyle
+45,M,30.5,5.3,115,67,12687,4,7,8.4,No,Former,Non-Diabetic,Office Worker,lifestyle
+71,M,27.0,4.3,60,32,11828,3,6,5.7,No,Never,Non-Diabetic,Business,lifestyle
+29,M,32.1,4.6,129,111,4724,6,6,7.8,No,Never,Pre-Diabetic,Office Worker,lifestyle
+26,M,30.6,4.8,87,68,9252,4,4,8.3,Yes,Former,Pre-Diabetic,Business,lifestyle
+46,M,29.8,6.3,72,68,14574,10,9,7.0,No,Current,Non-Diabetic,Manual Labor,lifestyle
+56,M,29.9,4.0,124,119,13834,9,4,5.7,No,Former,Non-Diabetic,Business,lifestyle
+33,F,24.3,5.2,146,2,9910,8,4,6.6,Yes,Current,Pre-Diabetic,Retired,lifestyle
+29,F,29.1,5.4,101,90,2477,7,6,6.5,Yes,Never,Non-Diabetic,Manual Labor,lifestyle
+63,F,23.0,5.8,162,54,14711,8,1,7.4,Yes,Former,Pre-Diabetic,Student,lifestyle
+26,M,27.8,6.3,146,96,13708,7,8,5.4,No,Never,Pre-Diabetic,Retired,lifestyle
+50,F,25.1,4.0,113,2,4688,9,3,7.2,No,Former,Non-Diabetic,Student,lifestyle
+39,F,26.3,5.6,146,115,9640,4,8,5.3,No,Former,Pre-Diabetic,Healthcare,lifestyle
+38,M,34.7,6.8,128,44,8550,5,4,7.9,No,Never,Diabetic,Retired,lifestyle
+44,F,28.3,7.5,90,70,2779,5,4,6.9,No,Current,Non-Diabetic,Retired,lifestyle
+64,M,29.5,5.3,130,36,14021,9,7,5.2,No,Never,Pre-Diabetic,Business,lifestyle
+24,F,25.3,4.6,99,82,4186,8,4,7.3,No,Former,Non-Diabetic,Business,lifestyle
+56,F,31.0,6.4,85,85,14801,1,5,5.8,No,Never,Pre-Diabetic,Student,lifestyle
+46,F,23.9,6.2,112,13,12199,1,2,7.4,No,Former,Non-Diabetic,Student,lifestyle
+52,M,37.7,4.0,84,16,6492,9,5,8.8,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+54,F,28.6,5.2,63,105,1634,3,6,6.4,Yes,Current,Pre-Diabetic,Healthcare,lifestyle
+42,M,33.0,5.4,80,116,1890,8,4,6.0,No,Never,Non-Diabetic,Student,lifestyle
+19,F,31.1,5.1,162,92,8073,1,7,5.7,Yes,Never,Diabetic,Student,lifestyle
+37,M,23.9,5.5,117,54,6775,3,9,8.3,Yes,Former,Pre-Diabetic,Retired,lifestyle
+29,M,17.2,6.1,102,12,14591,8,6,6.2,No,Former,Non-Diabetic,Office Worker,lifestyle
+69,F,26.0,4.0,164,31,7487,9,3,5.8,No,Current,Pre-Diabetic,Office Worker,lifestyle
+55,M,36.0,5.0,133,51,10884,5,10,5.6,No,Former,Diabetic,Retired,lifestyle
+35,F,24.2,6.5,170,79,10877,2,10,6.2,Yes,Former,Diabetic,Retired,lifestyle
+68,M,20.3,5.5,122,6,11456,2,2,8.9,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+28,F,25.9,5.1,114,54,3881,6,5,5.9,Yes,Former,Non-Diabetic,Healthcare,lifestyle
+66,M,24.3,6.7,169,71,9245,5,10,8.1,Yes,Current,Diabetic,Retired,lifestyle
+40,M,21.6,4.0,135,86,6153,3,6,6.8,No,Never,Pre-Diabetic,Retired,lifestyle
+20,M,23.8,6.0,82,83,9150,5,2,8.3,Yes,Never,Non-Diabetic,Healthcare,lifestyle
+33,M,24.2,5.4,182,34,3511,2,10,6.7,No,Current,Pre-Diabetic,Healthcare,lifestyle
+64,F,22.4,5.3,168,92,11976,7,6,8.1,No,Former,Pre-Diabetic,Manual Labor,lifestyle
+41,F,31.0,5.6,117,51,6065,9,8,4.6,No,Never,Non-Diabetic,Retired,lifestyle
+56,F,27.3,4.8,114,20,13108,7,2,6.8,Yes,Current,Pre-Diabetic,Manual Labor,lifestyle
+67,M,26.5,6.9,103,71,14305,6,5,7.2,Yes,Former,Pre-Diabetic,Business,lifestyle
+52,M,30.5,5.4,110,82,13009,3,3,4.8,No,Never,Pre-Diabetic,Retired,lifestyle
+40,F,30.5,5.8,141,73,14544,7,4,5.9,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+45,F,21.1,4.3,72,118,9775,9,2,7.0,Yes,Former,Non-Diabetic,Business,lifestyle
+45,M,34.0,4.0,119,36,8790,4,3,6.6,No,Never,Non-Diabetic,Student,lifestyle
+45,M,30.3,5.7,128,105,4838,9,6,9.1,No,Never,Pre-Diabetic,Retired,lifestyle
+73,F,27.6,7.4,99,83,2797,6,2,7.1,Yes,Current,Pre-Diabetic,Student,lifestyle
+32,M,19.1,4.9,121,48,4407,1,6,8.1,Yes,Never,Non-Diabetic,Student,lifestyle
+25,M,23.8,5.7,60,88,2264,8,6,7.0,No,Never,Non-Diabetic,Healthcare,lifestyle
+18,F,26.1,5.7,145,108,14257,3,1,8.5,Yes,Former,Pre-Diabetic,Business,lifestyle
+42,M,33.4,5.6,94,15,4083,7,6,8.5,No,Former,Non-Diabetic,Office Worker,lifestyle
+18,F,31.4,5.0,65,30,9419,1,10,7.4,No,Never,Pre-Diabetic,Retired,lifestyle
+44,M,25.6,5.9,160,5,13879,5,3,5.9,No,Current,Pre-Diabetic,Manual Labor,lifestyle
+46,M,25.0,7.4,104,86,3268,5,1,8.0,Yes,Never,Pre-Diabetic,Student,lifestyle
+57,M,22.2,6.1,91,76,14813,9,4,6.3,Yes,Never,Non-Diabetic,Student,lifestyle
+25,M,25.8,4.8,111,46,11748,6,8,8.2,No,Current,Non-Diabetic,Manual Labor,lifestyle
+66,F,23.7,6.0,98,32,9594,5,8,7.1,No,Former,Non-Diabetic,Healthcare,lifestyle
+42,F,34.3,6.7,107,13,3296,3,10,7.4,No,Never,Diabetic,Manual Labor,lifestyle
+41,M,26.5,6.8,98,85,14858,7,3,8.1,No,Former,Non-Diabetic,Business,lifestyle
+46,M,21.5,5.7,147,110,11972,5,6,4.9,No,Never,Pre-Diabetic,Student,lifestyle
+45,F,23.0,6.5,101,66,8130,5,10,5.6,Yes,Former,Pre-Diabetic,Business,lifestyle
+25,F,27.1,5.6,168,40,14986,1,6,4.7,Yes,Former,Pre-Diabetic,Healthcare,lifestyle
+26,M,29.6,7.7,162,80,10945,1,8,7.5,No,Never,Diabetic,Student,lifestyle
+27,M,26.7,6.5,115,118,2501,1,8,5.8,No,Never,Pre-Diabetic,Business,lifestyle
+51,F,32.4,4.8,100,94,11307,1,9,6.6,No,Current,Pre-Diabetic,Office Worker,lifestyle
+20,M,23.4,5.8,143,44,1331,3,2,7.1,Yes,Current,Pre-Diabetic,Healthcare,lifestyle
+52,M,22.1,5.4,67,75,14491,1,7,6.8,Yes,Current,Pre-Diabetic,Office Worker,lifestyle
+42,M,31.2,5.1,81,42,3956,5,7,8.6,No,Never,Non-Diabetic,Business,lifestyle
+68,M,25.4,6.3,161,49,6067,6,9,5.4,No,Never,Pre-Diabetic,Student,lifestyle
+54,M,23.9,7.5,96,111,11742,7,2,6.7,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+60,M,21.3,6.6,93,35,1444,7,6,5.6,No,Former,Pre-Diabetic,Office Worker,lifestyle
+40,M,37.0,5.9,134,95,7999,9,6,8.2,Yes,Never,Diabetic,Office Worker,lifestyle
+48,M,30.9,8.9,95,22,6202,7,5,7.9,No,Never,Diabetic,Manual Labor,lifestyle
+68,M,28.5,6.8,66,100,2757,6,5,9.4,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+26,M,30.3,4.5,139,4,5606,10,1,6.9,Yes,Never,Diabetic,Office Worker,lifestyle
+23,F,27.9,5.8,111,117,5183,7,8,6.6,Yes,Never,Non-Diabetic,Retired,lifestyle
+19,M,28.3,4.5,157,0,2689,4,1,6.5,Yes,Former,Pre-Diabetic,Healthcare,lifestyle
+30,F,39.4,6.6,108,75,10184,7,6,8.5,Yes,Former,Diabetic,Manual Labor,lifestyle
+74,F,24.6,7.4,158,107,14795,6,5,9.1,No,Former,Diabetic,Retired,lifestyle
+48,M,21.5,5.7,61,56,14237,9,10,6.7,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+59,M,29.7,4.7,114,99,13870,4,10,5.1,Yes,Former,Pre-Diabetic,Manual Labor,lifestyle
+24,F,25.3,5.8,87,65,1661,1,3,6.5,No,Never,Non-Diabetic,Office Worker,lifestyle
+38,M,27.1,4.0,84,113,11460,8,10,5.4,No,Never,Non-Diabetic,Healthcare,lifestyle
+34,M,36.4,5.2,76,115,9422,5,4,6.2,Yes,Current,Pre-Diabetic,Retired,lifestyle
+68,M,26.8,4.5,149,62,12362,8,8,7.4,No,Never,Pre-Diabetic,Healthcare,lifestyle
+19,F,31.4,7.0,145,76,11172,2,4,6.3,Yes,Never,Diabetic,Business,lifestyle
+25,M,29.9,4.9,108,68,9774,1,1,7.9,No,Never,Non-Diabetic,Manual Labor,lifestyle
+57,F,27.7,8.1,103,34,1011,4,3,7.4,No,Current,Pre-Diabetic,Healthcare,lifestyle
+61,F,36.2,8.7,192,38,2525,3,4,7.9,No,Former,Diabetic,Student,lifestyle
+33,F,15.7,4.8,159,18,1277,4,6,7.7,No,Former,Pre-Diabetic,Retired,lifestyle
+74,M,36.5,4.8,72,55,5262,5,10,8.1,No,Never,Pre-Diabetic,Business,lifestyle
+28,M,21.4,5.8,110,43,9584,5,10,5.8,No,Never,Non-Diabetic,Student,lifestyle
+50,F,30.5,6.7,71,68,10328,8,6,6.5,No,Never,Pre-Diabetic,Student,lifestyle
+44,F,32.8,6.5,60,31,11147,6,7,6.3,No,Former,Pre-Diabetic,Business,lifestyle
+59,F,33.5,7.3,120,66,1234,9,6,8.0,No,Former,Pre-Diabetic,Retired,lifestyle
+26,M,26.5,4.3,105,101,7531,7,3,8.0,No,Never,Non-Diabetic,Healthcare,lifestyle
+31,F,21.7,4.4,88,103,12417,6,8,4.4,No,Never,Non-Diabetic,Healthcare,lifestyle
+21,M,29.1,5.1,98,0,2207,9,9,6.3,No,Former,Non-Diabetic,Manual Labor,lifestyle
+27,F,30.1,4.6,188,104,5952,7,3,7.1,No,Never,Pre-Diabetic,Healthcare,lifestyle
+18,F,34.7,5.7,74,34,9721,9,6,6.2,No,Never,Non-Diabetic,Office Worker,lifestyle
+19,F,37.4,4.2,60,66,2793,8,5,4.4,No,Never,Non-Diabetic,Healthcare,lifestyle
+27,F,23.6,7.5,117,20,3515,10,10,4.7,No,Current,Pre-Diabetic,Manual Labor,lifestyle
+66,F,35.8,6.2,105,20,5414,10,2,7.6,No,Never,Pre-Diabetic,Student,lifestyle
+23,M,29.3,4.6,106,85,8953,4,3,6.2,No,Current,Non-Diabetic,Business,lifestyle
+18,M,21.9,4.0,60,91,6696,7,2,6.6,No,Former,Non-Diabetic,Business,lifestyle
+59,F,26.3,4.5,108,0,2118,4,2,5.2,No,Current,Non-Diabetic,Manual Labor,lifestyle
+61,M,27.9,6.9,130,96,10679,7,7,4.9,No,Former,Diabetic,Manual Labor,lifestyle
+59,F,35.9,5.2,101,15,10327,9,9,6.5,Yes,Never,Diabetic,Retired,lifestyle
+72,M,17.6,6.3,128,0,5858,8,3,7.3,Yes,Current,Diabetic,Business,lifestyle
+45,F,19.6,4.0,133,95,11411,10,4,7.8,No,Never,Non-Diabetic,Student,lifestyle
+56,M,23.6,5.3,120,28,12427,8,4,6.6,No,Former,Non-Diabetic,Healthcare,lifestyle
+58,M,35.1,5.2,85,79,5419,5,9,8.3,No,Never,Pre-Diabetic,Retired,lifestyle
+61,F,28.4,4.5,130,42,3822,7,10,6.8,No,Never,Pre-Diabetic,Student,lifestyle
+41,F,34.2,6.0,120,93,4279,10,2,7.1,No,Never,Non-Diabetic,Office Worker,lifestyle
+50,M,31.9,5.1,169,10,7999,3,4,8.1,No,Never,Diabetic,Business,lifestyle
+31,F,28.6,4.0,134,82,5511,1,5,6.0,No,Never,Pre-Diabetic,Student,lifestyle
+56,F,28.6,5.2,104,55,14166,4,5,7.6,No,Never,Non-Diabetic,Manual Labor,lifestyle
+51,F,24.4,8.0,89,21,3218,6,2,6.8,No,Never,Pre-Diabetic,Student,lifestyle
+32,F,25.8,5.5,91,87,2894,8,9,7.2,Yes,Current,Non-Diabetic,Retired,lifestyle
+36,F,26.0,4.0,99,108,8260,1,4,7.8,No,Current,Non-Diabetic,Student,lifestyle
+62,M,27.6,6.7,164,31,8843,10,5,5.0,No,Never,Diabetic,Healthcare,lifestyle
+27,M,26.8,4.6,155,6,6594,4,9,4.5,No,Current,Pre-Diabetic,Healthcare,lifestyle
+38,M,29.9,5.2,189,104,2118,9,7,6.3,No,Never,Non-Diabetic,Retired,lifestyle
+20,F,25.1,7.0,146,111,6756,9,9,5.2,No,Never,Diabetic,Healthcare,lifestyle
+26,M,40.9,7.0,79,42,14350,6,8,8.1,Yes,Never,Diabetic,Student,lifestyle
+63,M,29.3,5.1,69,17,2434,4,9,4.3,Yes,Former,Pre-Diabetic,Manual Labor,lifestyle
+36,M,28.2,4.3,91,59,13938,10,4,6.9,Yes,Former,Non-Diabetic,Office Worker,lifestyle
+71,M,29.3,6.9,136,96,3274,10,5,8.2,No,Former,Diabetic,Retired,lifestyle
+20,M,25.0,6.2,152,70,2387,4,9,7.3,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+38,F,31.9,5.5,150,51,12911,8,3,6.7,No,Current,Pre-Diabetic,Manual Labor,lifestyle
+18,M,28.2,6.0,94,20,2041,8,4,5.7,Yes,Never,Non-Diabetic,Office Worker,lifestyle
+29,M,33.0,6.0,91,12,6024,4,2,5.9,No,Former,Non-Diabetic,Retired,lifestyle
+65,M,32.2,4.4,123,96,12231,9,8,5.7,No,Current,Pre-Diabetic,Student,lifestyle
+55,F,18.9,6.2,151,17,14828,3,1,7.7,Yes,Never,Diabetic,Manual Labor,lifestyle
+18,M,35.6,6.3,143,73,11832,6,9,6.9,No,Never,Pre-Diabetic,Retired,lifestyle
+37,M,25.5,4.8,137,114,10707,3,2,5.0,Yes,Former,Pre-Diabetic,Healthcare,lifestyle
+73,F,15.6,6.8,124,113,12987,1,7,10.0,No,Former,Pre-Diabetic,Retired,lifestyle
+72,M,26.7,5.9,143,105,4397,5,3,5.5,No,Never,Pre-Diabetic,Student,lifestyle
+26,F,20.1,4.5,105,106,1588,3,4,6.1,No,Current,Non-Diabetic,Healthcare,lifestyle
+73,F,31.4,6.5,92,39,11796,9,10,6.7,No,Never,Diabetic,Healthcare,lifestyle
+65,F,17.1,4.2,98,76,6355,1,4,7.8,Yes,Current,Pre-Diabetic,Manual Labor,lifestyle
+40,F,27.6,5.9,154,31,3575,8,2,7.8,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+52,F,22.8,6.2,60,85,9656,5,6,7.3,No,Never,Non-Diabetic,Healthcare,lifestyle
+57,M,22.1,7.0,60,32,5541,10,8,6.8,No,Never,Pre-Diabetic,Student,lifestyle
+58,M,26.7,6.1,82,64,2900,2,1,4.0,No,Current,Non-Diabetic,Retired,lifestyle
+36,M,36.6,7.3,103,70,11858,5,8,5.7,No,Never,Pre-Diabetic,Student,lifestyle
+67,M,24.6,6.3,121,63,13494,4,9,8.3,No,Current,Non-Diabetic,Business,lifestyle
+28,F,24.6,4.0,140,111,14453,10,1,6.3,No,Current,Non-Diabetic,Business,lifestyle
+70,F,30.1,6.9,102,82,13459,10,3,5.2,Yes,Current,Diabetic,Retired,lifestyle
+74,F,19.5,7.6,96,87,2287,7,4,5.5,No,Former,Pre-Diabetic,Healthcare,lifestyle
+62,M,21.9,5.8,117,110,8637,5,9,7.4,No,Never,Non-Diabetic,Manual Labor,lifestyle
+38,F,27.7,6.8,124,39,6497,4,4,6.7,No,Current,Non-Diabetic,Student,lifestyle
+53,F,27.7,5.6,128,58,6644,8,7,6.9,No,Never,Pre-Diabetic,Healthcare,lifestyle
+36,M,28.5,5.5,122,14,7908,3,9,8.5,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+50,M,36.9,5.9,85,59,7859,3,5,9.2,Yes,Former,Pre-Diabetic,Healthcare,lifestyle
+31,F,36.5,5.8,128,117,5250,10,2,4.7,Yes,Never,Diabetic,Healthcare,lifestyle
+49,M,33.0,7.0,121,19,13384,4,8,5.6,Yes,Current,Diabetic,Healthcare,lifestyle
+64,M,26.3,5.8,98,4,6370,2,5,5.3,No,Former,Non-Diabetic,Office Worker,lifestyle
+42,F,37.9,7.1,122,12,1039,7,3,5.4,No,Never,Pre-Diabetic,Retired,lifestyle
+45,F,33.8,5.6,153,106,9283,7,10,6.9,No,Current,Pre-Diabetic,Retired,lifestyle
+19,M,28.9,6.8,129,113,1296,4,9,5.5,No,Never,Diabetic,Retired,lifestyle
+43,F,33.4,7.8,60,104,7554,5,8,4.6,No,Never,Pre-Diabetic,Student,lifestyle
+74,F,26.1,4.3,134,37,13894,3,7,6.5,No,Never,Pre-Diabetic,Healthcare,lifestyle
+39,F,30.2,6.1,160,5,13700,7,5,8.2,No,Former,Pre-Diabetic,Retired,lifestyle
+71,M,25.5,6.9,103,94,4955,5,9,6.2,No,Current,Pre-Diabetic,Office Worker,lifestyle
+72,F,31.5,5.7,61,111,13012,7,3,7.6,Yes,Never,Pre-Diabetic,Business,lifestyle
+22,F,37.9,6.2,110,113,12244,8,8,8.3,No,Current,Non-Diabetic,Business,lifestyle
+25,F,23.8,4.5,85,64,2203,4,2,5.4,Yes,Former,Non-Diabetic,Office Worker,lifestyle
+19,M,29.9,5.3,90,81,6097,1,7,6.0,No,Never,Non-Diabetic,Manual Labor,lifestyle
+33,M,29.1,5.8,87,114,12556,9,6,5.8,Yes,Former,Non-Diabetic,Retired,lifestyle
+48,F,33.8,5.0,126,61,7708,9,7,5.7,Yes,Never,Diabetic,Retired,lifestyle
+55,M,36.4,4.2,79,35,3815,4,8,7.0,No,Former,Pre-Diabetic,Student,lifestyle
+42,M,31.1,5.9,118,60,9104,8,10,7.0,No,Never,Non-Diabetic,Student,lifestyle
+18,M,31.5,4.1,128,100,12528,3,7,5.7,Yes,Current,Diabetic,Student,lifestyle
+39,M,29.0,5.2,108,79,12260,4,10,6.0,No,Former,Non-Diabetic,Office Worker,lifestyle
+54,M,29.6,4.0,109,107,8058,3,5,4.8,No,Never,Non-Diabetic,Manual Labor,lifestyle
+49,F,28.6,4.9,129,26,5727,3,7,5.5,No,Current,Pre-Diabetic,Business,lifestyle
+28,M,26.5,5.1,98,37,2348,7,5,6.8,Yes,Never,Non-Diabetic,Retired,lifestyle
+46,M,29.4,5.8,121,43,6044,3,6,5.7,No,Never,Non-Diabetic,Business,lifestyle
+72,M,26.6,4.6,123,76,13706,8,4,7.7,No,Former,Non-Diabetic,Retired,lifestyle
+49,F,36.8,5.6,87,105,14715,4,7,7.7,No,Current,Non-Diabetic,Student,lifestyle
+46,F,27.0,5.6,125,72,7044,6,5,6.7,No,Current,Non-Diabetic,Manual Labor,lifestyle
+21,F,28.7,4.0,93,24,8973,8,10,7.2,Yes,Former,Pre-Diabetic,Business,lifestyle
+56,M,23.1,7.1,110,6,14931,2,9,6.7,No,Former,Diabetic,Student,lifestyle
+66,F,28.4,7.0,77,16,8813,8,4,4.7,Yes,Never,Diabetic,Student,lifestyle
+18,M,32.7,5.0,156,91,10271,5,5,7.7,Yes,Current,Diabetic,Student,lifestyle
+29,M,29.1,6.0,140,31,5761,5,6,7.4,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+54,F,26.3,6.0,90,48,12030,10,10,6.4,No,Never,Non-Diabetic,Office Worker,lifestyle
+19,M,27.8,6.1,123,80,12014,10,8,7.2,No,Never,Non-Diabetic,Student,lifestyle
+54,F,32.9,7.7,67,116,6556,5,7,6.4,No,Current,Pre-Diabetic,Manual Labor,lifestyle
+66,M,33.5,4.3,110,113,6037,3,1,6.3,No,Never,Pre-Diabetic,Student,lifestyle
+55,F,19.2,8.0,79,25,3419,8,7,6.7,No,Never,Pre-Diabetic,Student,lifestyle
+52,F,28.6,5.7,125,38,5019,4,7,6.3,Yes,Current,Non-Diabetic,Business,lifestyle
+47,M,20.0,4.0,130,28,9250,6,7,7.9,No,Never,Pre-Diabetic,Retired,lifestyle
+42,M,22.8,6.8,123,93,8045,5,6,5.3,No,Never,Non-Diabetic,Healthcare,lifestyle
+37,F,22.0,5.3,142,94,11496,5,2,5.7,No,Never,Non-Diabetic,Business,lifestyle
+20,F,31.0,5.5,109,94,8102,8,10,5.8,No,Former,Non-Diabetic,Office Worker,lifestyle
+43,F,29.2,5.5,74,26,14273,2,1,5.8,Yes,Never,Pre-Diabetic,Student,lifestyle
+65,M,27.5,4.1,91,88,13888,7,5,8.7,No,Never,Non-Diabetic,Office Worker,lifestyle
+62,M,35.7,5.8,119,45,14108,8,3,7.4,Yes,Current,Pre-Diabetic,Office Worker,lifestyle
+31,M,33.4,5.1,96,116,13797,10,1,6.8,Yes,Never,Pre-Diabetic,Retired,lifestyle
+38,M,20.0,6.4,133,15,2389,8,5,7.7,No,Former,Pre-Diabetic,Business,lifestyle
+33,F,29.5,4.1,126,46,10030,6,9,6.3,No,Current,Pre-Diabetic,Manual Labor,lifestyle
+48,M,32.4,6.7,117,12,1255,7,3,9.4,No,Never,Diabetic,Business,lifestyle
+43,F,32.4,7.0,103,100,4660,6,2,7.3,No,Former,Pre-Diabetic,Healthcare,lifestyle
+34,M,31.6,4.4,76,92,8942,5,7,3.0,Yes,Never,Pre-Diabetic,Retired,lifestyle
+69,F,31.7,7.2,69,103,14491,8,6,3.3,No,Never,Pre-Diabetic,Student,lifestyle
+29,F,30.7,7.9,102,80,3693,1,8,7.2,No,Current,Diabetic,Healthcare,lifestyle
+69,M,41.4,7.0,138,16,7854,5,2,6.4,No,Never,Diabetic,Manual Labor,lifestyle
+59,F,30.9,7.3,116,32,13349,8,7,6.9,No,Never,Pre-Diabetic,Healthcare,lifestyle
+72,M,33.1,6.8,157,91,5692,7,10,6.1,Yes,Never,Diabetic,Student,lifestyle
+43,M,23.2,5.6,119,100,11086,3,5,4.8,Yes,Never,Non-Diabetic,Business,lifestyle
+49,M,30.9,5.1,154,109,14293,4,8,7.9,Yes,Former,Diabetic,Office Worker,lifestyle
+56,M,30.2,6.4,79,87,9655,5,4,6.5,Yes,Never,Pre-Diabetic,Business,lifestyle
+53,M,34.1,6.3,172,100,13607,2,3,6.0,No,Former,Diabetic,Business,lifestyle
+44,F,18.8,5.8,109,89,6957,3,8,7.9,No,Never,Non-Diabetic,Manual Labor,lifestyle
+43,F,27.3,5.4,102,76,7109,6,1,8.5,No,Never,Non-Diabetic,Healthcare,lifestyle
+52,M,32.3,5.9,125,33,7857,6,8,6.9,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+45,F,35.1,6.4,111,11,14145,10,6,6.9,No,Former,Non-Diabetic,Manual Labor,lifestyle
+41,F,35.6,5.6,70,79,3867,7,5,5.5,No,Never,Non-Diabetic,Healthcare,lifestyle
+40,M,27.9,7.1,80,18,10029,8,6,5.8,No,Never,Pre-Diabetic,Retired,lifestyle
+61,M,36.4,5.3,60,17,12159,5,8,7.9,Yes,Current,Diabetic,Business,lifestyle
+58,F,29.1,4.3,132,111,14497,1,1,7.7,No,Never,Pre-Diabetic,Business,lifestyle
+38,F,24.0,4.9,140,76,5681,5,5,6.9,No,Never,Non-Diabetic,Retired,lifestyle
+48,M,36.7,6.2,87,58,2787,6,2,6.2,No,Never,Non-Diabetic,Office Worker,lifestyle
+19,F,33.6,5.9,85,72,7783,3,2,9.5,Yes,Current,Pre-Diabetic,Retired,lifestyle
+33,M,26.1,5.7,106,39,11334,4,4,8.6,No,Former,Non-Diabetic,Healthcare,lifestyle
+54,F,28.0,7.6,108,76,5443,7,1,7.1,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+51,M,17.6,7.2,107,86,8740,5,2,7.5,No,Former,Pre-Diabetic,Retired,lifestyle
+39,F,22.3,5.2,77,79,9592,6,3,3.8,No,Former,Non-Diabetic,Business,lifestyle
+27,F,26.7,5.8,112,79,9867,3,10,8.4,No,Never,Non-Diabetic,Manual Labor,lifestyle
+49,F,26.4,6.7,126,47,4544,7,1,6.0,No,Current,Diabetic,Office Worker,lifestyle
+71,F,23.7,6.6,124,64,6397,9,10,6.1,No,Current,Pre-Diabetic,Business,lifestyle
+59,M,19.9,4.3,100,67,1207,10,3,5.3,No,Never,Non-Diabetic,Retired,lifestyle
+68,M,31.7,5.4,135,89,7071,7,2,7.1,No,Never,Pre-Diabetic,Retired,lifestyle
+47,M,29.2,5.8,90,6,4631,8,3,7.7,No,Former,Non-Diabetic,Retired,lifestyle
+47,M,27.0,4.5,60,51,14071,1,7,6.3,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+41,F,40.3,4.0,130,60,2291,5,4,6.6,No,Never,Pre-Diabetic,Business,lifestyle
+45,F,22.1,4.7,143,29,3911,7,4,8.2,No,Never,Pre-Diabetic,Healthcare,lifestyle
+39,F,22.2,6.7,79,90,6539,1,3,6.2,Yes,Never,Pre-Diabetic,Retired,lifestyle
+44,M,29.7,6.7,94,47,4718,9,2,6.7,No,Current,Non-Diabetic,Business,lifestyle
+60,F,41.8,4.5,88,85,8692,10,7,8.6,No,Never,Non-Diabetic,Healthcare,lifestyle
+53,M,41.6,7.0,89,35,3729,6,9,6.0,No,Former,Diabetic,Office Worker,lifestyle
+41,M,30.8,7.7,120,41,14563,7,10,7.7,Yes,Current,Diabetic,Retired,lifestyle
+63,F,27.9,4.6,136,27,7991,10,7,7.8,No,Never,Pre-Diabetic,Business,lifestyle
+57,M,34.0,6.0,137,44,1496,5,1,7.9,No,Former,Pre-Diabetic,Student,lifestyle
+36,M,21.2,5.0,126,96,4818,7,8,6.6,No,Former,Pre-Diabetic,Business,lifestyle
+50,M,32.4,6.3,96,17,10304,1,3,9.5,Yes,Former,Diabetic,Business,lifestyle
+70,M,32.6,6.7,135,115,7386,5,4,4.8,Yes,Never,Diabetic,Office Worker,lifestyle
+64,M,29.4,4.7,90,61,9860,10,7,7.7,No,Former,Non-Diabetic,Healthcare,lifestyle
+51,F,23.9,4.0,115,45,11979,10,2,5.7,No,Current,Non-Diabetic,Business,lifestyle
+62,F,21.9,5.8,95,68,13516,10,1,7.4,No,Former,Non-Diabetic,Student,lifestyle
+36,M,27.8,7.8,75,8,6745,10,2,5.8,No,Never,Pre-Diabetic,Business,lifestyle
+20,F,16.3,6.6,132,86,11387,6,1,7.7,Yes,Former,Diabetic,Manual Labor,lifestyle
+69,M,22.1,5.7,170,16,14665,7,4,7.2,Yes,Former,Diabetic,Manual Labor,lifestyle
+37,M,32.7,4.0,156,0,8876,5,5,7.6,No,Never,Pre-Diabetic,Business,lifestyle
+62,M,35.1,5.7,128,98,7609,2,1,6.7,No,Never,Diabetic,Healthcare,lifestyle
+72,M,27.9,6.1,135,66,9014,8,9,5.0,Yes,Current,Diabetic,Office Worker,lifestyle
+71,F,21.5,4.4,89,102,10308,10,4,9.0,No,Former,Non-Diabetic,Office Worker,lifestyle
+21,F,32.0,4.8,126,34,5150,5,2,5.3,No,Former,Pre-Diabetic,Retired,lifestyle
+45,M,24.1,5.6,93,68,12903,9,1,6.9,No,Former,Non-Diabetic,Business,lifestyle
+47,M,23.3,5.8,150,46,2151,6,5,8.3,Yes,Current,Pre-Diabetic,Business,lifestyle
+55,F,25.7,4.9,160,10,2618,6,8,5.6,No,Former,Pre-Diabetic,Student,lifestyle
+68,F,26.1,5.9,117,101,10605,5,5,5.6,No,Current,Non-Diabetic,Manual Labor,lifestyle
+51,F,28.2,6.5,77,67,11783,4,3,8.4,Yes,Never,Pre-Diabetic,Retired,lifestyle
+36,M,27.1,6.0,131,3,2421,9,1,7.3,No,Former,Pre-Diabetic,Business,lifestyle
+47,F,30.7,5.0,199,31,12700,1,7,7.9,Yes,Never,Diabetic,Retired,lifestyle
+34,M,26.3,6.7,121,21,10551,5,8,6.9,Yes,Never,Diabetic,Retired,lifestyle
+33,M,27.4,4.1,68,55,1754,2,3,8.2,No,Current,Non-Diabetic,Office Worker,lifestyle
+34,F,32.7,4.5,156,68,12636,3,6,5.7,No,Former,Pre-Diabetic,Manual Labor,lifestyle
+19,F,28.2,5.3,147,68,6664,3,6,7.1,Yes,Never,Pre-Diabetic,Student,lifestyle
+68,F,23.8,6.1,96,15,7065,5,6,6.9,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+69,F,38.8,7.0,127,69,5038,10,9,6.7,No,Never,Diabetic,Student,lifestyle
+70,M,30.1,4.0,122,44,1246,5,4,9.1,No,Never,Non-Diabetic,Manual Labor,lifestyle
+49,M,21.6,6.1,121,47,13026,3,2,6.0,No,Never,Non-Diabetic,Retired,lifestyle
+22,M,23.4,8.1,71,91,1076,2,3,5.4,Yes,Current,Pre-Diabetic,Healthcare,lifestyle
+54,M,31.7,4.0,122,73,6319,2,5,9.0,No,Never,Pre-Diabetic,Student,lifestyle
+59,F,15.0,7.1,105,8,8272,2,1,6.5,No,Never,Pre-Diabetic,Office Worker,lifestyle
+37,M,28.1,5.4,131,62,4093,1,8,7.2,No,Never,Pre-Diabetic,Retired,lifestyle
+45,M,28.6,4.8,63,50,8871,1,4,7.2,No,Current,Non-Diabetic,Manual Labor,lifestyle
+50,M,25.0,4.0,109,96,3722,5,7,6.1,No,Never,Non-Diabetic,Retired,lifestyle
+64,M,25.8,5.9,123,53,12846,7,1,4.0,No,Former,Non-Diabetic,Manual Labor,lifestyle
+53,F,26.6,5.2,77,60,5570,1,2,5.8,No,Never,Non-Diabetic,Retired,lifestyle
+48,F,27.3,7.8,88,82,9650,5,6,7.0,No,Former,Pre-Diabetic,Retired,lifestyle
+30,F,23.4,5.4,112,60,5829,2,10,7.3,No,Former,Non-Diabetic,Manual Labor,lifestyle
+22,M,29.5,5.3,101,119,10552,6,2,6.6,No,Never,Non-Diabetic,Office Worker,lifestyle
+61,M,20.8,8.4,121,53,1760,10,8,4.5,Yes,Never,Diabetic,Office Worker,lifestyle
+71,F,21.3,5.6,92,87,7192,1,2,6.3,No,Never,Non-Diabetic,Manual Labor,lifestyle
+49,F,20.4,5.8,60,113,11767,2,1,7.1,Yes,Never,Pre-Diabetic,Retired,lifestyle
+19,F,29.6,6.9,93,32,4963,5,3,5.4,Yes,Current,Pre-Diabetic,Business,lifestyle
+37,M,28.1,5.3,100,20,11874,4,7,6.7,No,Former,Non-Diabetic,Student,lifestyle
+53,M,28.2,5.4,164,7,9457,7,3,5.8,No,Never,Pre-Diabetic,Retired,lifestyle
+56,F,26.1,5.8,148,88,3470,2,4,6.7,No,Former,Pre-Diabetic,Retired,lifestyle
+66,F,30.2,4.9,118,98,3924,1,1,7.8,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+65,F,26.9,6.2,122,30,8993,9,5,5.4,No,Never,Non-Diabetic,Manual Labor,lifestyle
+61,F,27.7,4.6,145,28,13212,4,7,6.5,Yes,Never,Diabetic,Office Worker,lifestyle
+23,F,24.5,4.3,69,11,4395,3,7,8.8,No,Current,Non-Diabetic,Office Worker,lifestyle
+57,F,34.2,5.3,77,113,10609,8,2,9.0,Yes,Never,Pre-Diabetic,Student,lifestyle
+67,M,23.8,5.5,141,49,5997,2,4,7.1,No,Current,Pre-Diabetic,Business,lifestyle
+33,M,35.1,4.8,116,76,2471,2,1,6.5,No,Current,Non-Diabetic,Healthcare,lifestyle
+38,F,26.4,6.3,60,99,7702,9,4,9.5,Yes,Former,Non-Diabetic,Student,lifestyle
+58,F,25.9,4.8,135,63,9691,3,3,4.5,Yes,Former,Diabetic,Healthcare,lifestyle
+41,M,27.2,4.6,114,21,11969,4,9,9.6,No,Current,Non-Diabetic,Student,lifestyle
+29,F,27.6,5.0,129,40,1318,4,8,7.0,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+20,F,45.1,4.0,130,96,6974,9,10,6.6,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+30,F,30.2,5.5,142,56,11247,3,5,5.5,Yes,Former,Diabetic,Manual Labor,lifestyle
+40,F,15.0,5.9,138,9,13415,3,10,6.5,Yes,Former,Diabetic,Retired,lifestyle
+64,F,27.6,8.7,122,27,2666,6,9,8.5,No,Current,Pre-Diabetic,Healthcare,lifestyle
+50,F,25.5,5.3,115,114,4044,5,5,6.9,No,Never,Non-Diabetic,Student,lifestyle
+71,F,28.8,6.4,105,84,9974,5,7,6.4,No,Never,Non-Diabetic,Manual Labor,lifestyle
+44,M,23.1,7.4,103,68,5350,9,7,6.7,No,Never,Non-Diabetic,Student,lifestyle
+70,M,18.3,7.3,80,97,6154,6,4,6.5,Yes,Never,Pre-Diabetic,Student,lifestyle
+27,M,33.4,4.4,145,111,8494,5,2,9.0,No,Never,Pre-Diabetic,Student,lifestyle
+51,F,25.1,5.8,108,43,14017,5,2,7.3,No,Current,Non-Diabetic,Manual Labor,lifestyle
+57,M,25.8,5.2,161,112,2912,9,5,5.3,Yes,Never,Pre-Diabetic,Business,lifestyle
+31,M,37.4,6.7,109,97,4954,10,5,4.7,Yes,Never,Diabetic,Business,lifestyle
+40,F,22.6,7.7,147,59,6565,1,6,5.5,No,Never,Diabetic,Office Worker,lifestyle
+66,F,31.3,4.5,198,69,2515,2,7,7.5,Yes,Never,Diabetic,Manual Labor,lifestyle
+30,M,28.6,8.1,121,56,8091,7,2,8.8,No,Never,Non-Diabetic,Retired,lifestyle
+18,M,26.1,7.9,94,65,10916,3,1,4.7,No,Former,Pre-Diabetic,Manual Labor,lifestyle
+67,M,19.2,6.3,73,87,3036,4,6,6.5,Yes,Never,Non-Diabetic,Office Worker,lifestyle
+68,M,30.6,5.7,141,11,5087,9,4,6.8,No,Current,Diabetic,Healthcare,lifestyle
+46,F,34.0,5.3,133,80,5349,9,1,4.3,Yes,Current,Diabetic,Office Worker,lifestyle
+42,F,24.4,5.3,95,75,12642,10,7,5.4,No,Never,Non-Diabetic,Healthcare,lifestyle
+29,M,29.3,7.4,126,21,8565,6,10,5.9,Yes,Never,Diabetic,Healthcare,lifestyle
+25,F,35.2,5.3,99,7,7401,3,10,6.0,Yes,Never,Diabetic,Manual Labor,lifestyle
+36,M,28.2,5.9,64,92,5861,8,2,6.8,Yes,Never,Non-Diabetic,Office Worker,lifestyle
+72,M,28.5,5.5,136,40,2780,6,1,5.5,No,Never,Pre-Diabetic,Retired,lifestyle
+22,M,28.8,6.2,101,78,8644,4,10,5.8,Yes,Never,Non-Diabetic,Retired,lifestyle
+68,M,23.9,7.2,67,113,8631,2,7,5.5,No,Former,Pre-Diabetic,Business,lifestyle
+46,F,21.6,7.0,98,45,4970,9,2,7.0,No,Never,Pre-Diabetic,Retired,lifestyle
+25,M,33.6,4.1,151,76,7364,8,5,6.2,No,Current,Pre-Diabetic,Manual Labor,lifestyle
+41,M,36.3,7.2,134,31,1784,9,9,7.4,No,Former,Diabetic,Retired,lifestyle
+21,M,35.3,5.8,108,39,2658,2,5,7.9,Yes,Never,Pre-Diabetic,Retired,lifestyle
+48,F,24.4,5.3,60,94,3316,3,1,5.6,No,Never,Non-Diabetic,Student,lifestyle
+41,M,20.6,6.7,82,43,12729,10,2,6.9,No,Never,Non-Diabetic,Office Worker,lifestyle
+71,M,27.4,7.0,122,64,2660,10,5,6.3,Yes,Former,Pre-Diabetic,Retired,lifestyle
+40,F,26.3,5.7,83,59,11823,7,10,4.5,No,Former,Non-Diabetic,Retired,lifestyle
+35,M,31.6,4.9,78,78,8211,3,4,7.0,No,Never,Non-Diabetic,Manual Labor,lifestyle
+42,M,37.6,5.7,95,3,10869,6,8,8.4,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+31,M,20.0,5.2,62,60,5394,4,2,7.8,No,Never,Non-Diabetic,Manual Labor,lifestyle
+23,F,29.4,5.9,134,109,6938,9,10,7.7,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+66,F,20.8,6.4,130,65,1723,8,7,6.2,Yes,Former,Pre-Diabetic,Office Worker,lifestyle
+39,M,36.0,5.8,128,46,10574,2,6,7.0,No,Current,Pre-Diabetic,Retired,lifestyle
+69,M,37.2,7.8,72,100,11457,3,5,6.3,Yes,Current,Diabetic,Retired,lifestyle
+69,M,33.1,5.8,91,13,6704,1,2,7.0,Yes,Current,Diabetic,Manual Labor,lifestyle
+50,F,26.9,7.1,60,45,14998,8,3,4.7,No,Current,Pre-Diabetic,Retired,lifestyle
+62,F,29.1,5.6,87,38,11928,5,3,6.6,No,Never,Non-Diabetic,Retired,lifestyle
+32,F,22.0,7.5,115,104,14860,1,4,5.6,Yes,Current,Pre-Diabetic,Retired,lifestyle
+32,M,36.1,4.3,143,25,4932,4,1,6.9,No,Never,Pre-Diabetic,Healthcare,lifestyle
+52,F,26.4,4.8,127,12,14926,8,8,8.8,No,Former,Pre-Diabetic,Retired,lifestyle
+23,F,32.7,5.4,60,25,8641,4,5,7.7,Yes,Former,Pre-Diabetic,Healthcare,lifestyle
+53,F,21.8,5.6,64,22,4705,8,6,7.5,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+42,F,34.2,7.4,172,69,14342,8,2,6.3,No,Never,Diabetic,Student,lifestyle
+57,M,33.8,7.0,121,107,1591,2,5,7.2,Yes,Never,Diabetic,Healthcare,lifestyle
+68,M,31.2,7.0,114,73,6837,6,7,7.1,Yes,Former,Diabetic,Healthcare,lifestyle
+64,F,31.2,6.0,82,10,11586,5,4,7.6,No,Former,Pre-Diabetic,Office Worker,lifestyle
+74,F,22.6,6.6,134,117,12540,10,3,6.1,Yes,Never,Diabetic,Business,lifestyle
+69,F,24.6,5.6,138,60,1958,5,6,5.7,Yes,Never,Pre-Diabetic,Business,lifestyle
+50,M,15.7,6.9,152,85,2233,9,10,5.8,No,Never,Diabetic,Retired,lifestyle
+34,M,28.4,5.1,108,26,4017,6,1,5.2,No,Former,Non-Diabetic,Manual Labor,lifestyle
+41,M,27.0,4.0,115,26,4378,8,3,9.7,No,Former,Non-Diabetic,Healthcare,lifestyle
+36,M,27.1,5.9,109,58,2068,3,2,6.3,No,Former,Non-Diabetic,Manual Labor,lifestyle
+38,M,29.9,4.0,86,117,12966,4,9,7.0,No,Never,Non-Diabetic,Business,lifestyle
+54,F,23.7,5.5,81,17,1081,2,7,5.0,No,Former,Non-Diabetic,Healthcare,lifestyle
+34,M,30.3,7.4,102,100,10521,1,3,7.5,No,Former,Pre-Diabetic,Student,lifestyle
+53,F,27.8,5.3,126,118,3507,3,1,4.3,Yes,Never,Diabetic,Office Worker,lifestyle
+23,M,36.2,6.0,125,90,3409,2,8,8.0,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+69,M,20.4,4.0,115,72,11017,8,10,4.7,No,Never,Non-Diabetic,Healthcare,lifestyle
+24,M,20.7,5.9,72,94,14498,2,2,9.2,No,Never,Non-Diabetic,Healthcare,lifestyle
+70,F,23.6,4.0,60,28,6765,10,9,6.8,No,Never,Non-Diabetic,Healthcare,lifestyle
+27,M,26.3,4.9,143,65,1713,2,3,5.8,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+53,M,17.8,4.9,82,28,14253,7,9,6.4,Yes,Former,Pre-Diabetic,Student,lifestyle
+31,M,15.0,5.1,82,85,13104,10,6,5.4,No,Current,Non-Diabetic,Student,lifestyle
+61,F,25.8,5.7,86,86,12052,4,4,7.2,No,Never,Non-Diabetic,Retired,lifestyle
+54,M,33.2,6.4,92,73,1755,8,7,4.4,No,Never,Non-Diabetic,Manual Labor,lifestyle
+67,F,39.4,4.8,114,3,1560,9,5,7.8,No,Former,Pre-Diabetic,Office Worker,lifestyle
+42,F,28.8,6.3,108,112,10046,3,5,7.4,No,Never,Non-Diabetic,Office Worker,lifestyle
+41,M,29.4,5.6,60,101,9464,9,5,7.2,No,Never,Non-Diabetic,Business,lifestyle
+68,F,37.0,8.5,60,51,1025,3,10,5.2,No,Former,Diabetic,Student,lifestyle
+66,F,28.5,6.1,104,44,7347,10,7,6.6,Yes,Never,Non-Diabetic,Business,lifestyle
+46,M,26.8,5.6,103,89,7333,4,6,8.1,No,Never,Non-Diabetic,Business,lifestyle
+54,F,34.1,5.0,101,37,13610,8,9,4.7,Yes,Never,Pre-Diabetic,Manual Labor,lifestyle
+67,F,29.0,4.0,107,106,4495,2,7,4.9,No,Never,Non-Diabetic,Student,lifestyle
+47,M,26.8,5.8,101,35,9498,1,7,5.6,No,Never,Non-Diabetic,Office Worker,lifestyle
+32,M,35.2,5.3,89,119,14767,9,4,6.5,Yes,Former,Pre-Diabetic,Student,lifestyle
+39,F,29.9,4.3,115,3,2806,5,9,5.3,No,Never,Non-Diabetic,Healthcare,lifestyle
+56,F,23.8,4.7,104,68,8255,5,1,4.6,Yes,Current,Non-Diabetic,Student,lifestyle
+34,M,25.7,5.9,66,21,13985,1,3,8.3,No,Never,Non-Diabetic,Office Worker,lifestyle
+57,F,31.2,5.6,124,1,12825,4,4,6.4,Yes,Former,Pre-Diabetic,Student,lifestyle
+55,F,21.6,5.1,147,46,12088,4,9,7.7,Yes,Never,Diabetic,Office Worker,lifestyle
+38,F,30.7,4.9,85,55,10855,6,8,7.4,Yes,Former,Pre-Diabetic,Office Worker,lifestyle
+37,M,29.3,5.9,131,85,8512,4,7,7.3,No,Former,Non-Diabetic,Student,lifestyle
+30,F,34.5,6.9,130,105,5274,10,4,7.5,Yes,Never,Diabetic,Manual Labor,lifestyle
+67,M,33.9,5.7,106,57,5765,4,3,6.3,No,Former,Non-Diabetic,Business,lifestyle
+41,M,17.9,4.2,106,50,4514,10,4,6.9,No,Former,Non-Diabetic,Business,lifestyle
+71,M,23.4,6.5,84,8,8032,10,5,6.2,No,Never,Pre-Diabetic,Business,lifestyle
+50,M,25.1,5.2,104,2,13933,2,3,6.1,No,Current,Non-Diabetic,Business,lifestyle
+18,M,30.1,4.6,136,11,2369,5,4,6.6,Yes,Current,Diabetic,Healthcare,lifestyle
+29,F,26.1,7.1,75,82,5747,9,9,6.8,No,Former,Pre-Diabetic,Manual Labor,lifestyle
+52,F,31.8,6.6,127,60,2878,2,5,5.6,Yes,Never,Diabetic,Manual Labor,lifestyle
+29,F,25.7,5.8,60,40,10066,4,9,6.1,Yes,Current,Non-Diabetic,Student,lifestyle
+47,M,19.2,4.8,134,42,2426,5,1,7.1,No,Never,Pre-Diabetic,Office Worker,lifestyle
+69,M,27.2,4.4,138,96,13118,10,7,7.5,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+49,M,18.5,5.8,144,90,12636,6,5,5.8,No,Never,Pre-Diabetic,Retired,lifestyle
+46,F,23.3,4.0,70,2,7976,4,5,7.2,No,Never,Non-Diabetic,Office Worker,lifestyle
+59,F,32.6,5.9,122,51,4487,9,10,8.1,No,Current,Pre-Diabetic,Business,lifestyle
+43,M,28.3,6.0,90,32,4483,7,2,5.6,No,Former,Non-Diabetic,Office Worker,lifestyle
+54,M,30.3,5.6,107,104,11938,10,5,7.4,No,Former,Non-Diabetic,Manual Labor,lifestyle
+21,M,25.4,5.7,113,88,2245,5,1,5.1,No,Never,Non-Diabetic,Retired,lifestyle
+39,F,28.2,5.0,60,9,9720,2,4,7.8,No,Never,Non-Diabetic,Manual Labor,lifestyle
+59,M,23.2,7.7,96,40,6435,7,10,7.5,No,Never,Pre-Diabetic,Office Worker,lifestyle
+40,F,21.2,6.0,124,14,14798,3,9,7.7,No,Never,Non-Diabetic,Office Worker,lifestyle
+45,F,24.9,7.3,124,65,6573,8,9,6.2,No,Never,Pre-Diabetic,Healthcare,lifestyle
+36,M,29.1,4.0,147,54,3198,2,8,7.4,No,Former,Pre-Diabetic,Student,lifestyle
+70,F,24.2,7.8,108,40,6828,7,8,5.1,Yes,Former,Diabetic,Retired,lifestyle
+49,F,27.4,5.6,150,71,1761,3,3,6.1,Yes,Former,Diabetic,Retired,lifestyle
+61,F,23.9,7.0,158,4,14714,9,8,7.4,No,Never,Diabetic,Office Worker,lifestyle
+69,M,32.6,4.0,84,96,2257,6,2,6.8,No,Never,Non-Diabetic,Retired,lifestyle
+39,F,30.9,6.3,91,91,13595,4,7,7.5,No,Never,Non-Diabetic,Healthcare,lifestyle
+70,M,27.1,5.4,107,88,6064,8,7,7.0,No,Never,Non-Diabetic,Student,lifestyle
+26,M,28.6,4.0,60,99,2843,9,1,7.9,No,Current,Non-Diabetic,Office Worker,lifestyle
+51,M,26.5,6.4,76,68,14011,6,6,6.4,Yes,Current,Non-Diabetic,Student,lifestyle
+52,M,21.1,6.5,141,76,13373,4,9,6.3,Yes,Never,Diabetic,Manual Labor,lifestyle
+57,F,24.8,5.1,81,14,14629,2,9,7.1,Yes,Current,Pre-Diabetic,Retired,lifestyle
+69,M,38.8,5.5,116,29,4038,10,7,6.9,No,Former,Pre-Diabetic,Business,lifestyle
+62,M,38.8,5.4,79,24,12375,1,7,7.4,No,Never,Pre-Diabetic,Healthcare,lifestyle
+19,F,29.9,8.6,73,31,5942,6,9,4.4,Yes,Former,Pre-Diabetic,Business,lifestyle
+63,F,31.0,5.9,170,5,12672,6,5,5.3,Yes,Never,Diabetic,Healthcare,lifestyle
+18,M,27.2,5.3,143,77,12459,1,7,8.4,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+42,F,30.5,4.7,97,40,9533,10,2,4.1,No,Current,Non-Diabetic,Business,lifestyle
+61,F,28.4,6.7,90,71,9737,10,9,8.0,No,Current,Pre-Diabetic,Business,lifestyle
+42,M,26.5,5.6,60,26,11958,7,7,7.1,No,Current,Non-Diabetic,Office Worker,lifestyle
+61,F,28.6,5.2,105,81,6430,4,7,4.8,Yes,Former,Non-Diabetic,Manual Labor,lifestyle
+26,F,25.5,7.7,122,22,6724,4,8,6.4,Yes,Never,Diabetic,Manual Labor,lifestyle
+44,M,39.7,6.9,140,37,5677,10,6,8.3,No,Never,Diabetic,Retired,lifestyle
+20,F,31.6,5.0,92,71,8252,3,10,7.5,No,Current,Pre-Diabetic,Business,lifestyle
+53,M,23.1,7.0,74,102,2265,8,8,4.8,No,Never,Pre-Diabetic,Retired,lifestyle
+21,F,26.5,5.7,123,14,3347,5,6,6.7,Yes,Former,Non-Diabetic,Business,lifestyle
+28,M,24.0,5.1,139,16,12957,4,9,6.6,No,Never,Pre-Diabetic,Office Worker,lifestyle
+18,F,35.4,7.0,90,15,2897,7,1,6.2,No,Current,Pre-Diabetic,Student,lifestyle
+19,M,39.9,9.3,100,9,13175,5,6,7.0,No,Never,Pre-Diabetic,Office Worker,lifestyle
+31,F,27.8,8.7,81,54,8044,8,1,5.3,No,Never,Non-Diabetic,Manual Labor,lifestyle
+24,M,30.5,5.5,169,76,11257,9,8,5.9,No,Current,Pre-Diabetic,Office Worker,lifestyle
+67,M,34.3,6.2,86,54,1625,6,2,5.5,Yes,Never,Pre-Diabetic,Business,lifestyle
+67,M,25.2,6.3,123,106,2950,2,4,6.4,No,Current,Non-Diabetic,Business,lifestyle
+41,M,20.5,6.5,119,64,12777,6,1,6.0,No,Current,Non-Diabetic,Office Worker,lifestyle
+29,M,15.0,6.1,76,63,7255,5,6,8.1,No,Never,Non-Diabetic,Healthcare,lifestyle
+62,M,26.5,9.3,90,52,11931,8,1,6.4,Yes,Former,Pre-Diabetic,Manual Labor,lifestyle
+34,F,21.9,6.6,63,55,12102,1,5,5.4,No,Never,Pre-Diabetic,Business,lifestyle
+31,F,30.6,6.0,124,94,2536,4,10,7.1,Yes,Former,Pre-Diabetic,Manual Labor,lifestyle
+63,M,29.7,6.1,111,18,7283,7,10,9.4,Yes,Never,Pre-Diabetic,Student,lifestyle
+70,M,24.4,4.1,112,66,7922,3,4,7.7,No,Former,Non-Diabetic,Student,lifestyle
+58,F,37.7,7.9,128,18,3529,1,3,7.3,No,Never,Diabetic,Healthcare,lifestyle
+18,M,32.9,5.6,148,79,8989,9,2,8.9,Yes,Never,Diabetic,Healthcare,lifestyle
+22,F,25.5,4.0,103,40,9357,10,3,3.8,No,Never,Non-Diabetic,Manual Labor,lifestyle
+23,F,22.2,8.3,115,43,9562,3,5,7.5,No,Former,Pre-Diabetic,Manual Labor,lifestyle
+32,F,24.8,7.1,106,96,9448,4,6,6.0,No,Never,Non-Diabetic,Office Worker,lifestyle
+37,M,33.5,4.9,126,80,1740,7,4,7.4,No,Never,Pre-Diabetic,Healthcare,lifestyle
+39,F,27.7,4.2,136,79,8614,9,7,7.4,Yes,Never,Pre-Diabetic,Student,lifestyle
+52,F,34.8,4.6,118,101,8607,10,2,8.2,Yes,Current,Pre-Diabetic,Manual Labor,lifestyle
+49,M,32.4,7.1,110,62,11482,7,4,10.0,No,Never,Pre-Diabetic,Retired,lifestyle
+58,M,35.0,6.9,124,60,3354,6,5,7.3,No,Never,Pre-Diabetic,Retired,lifestyle
+65,F,37.5,5.1,117,35,10537,6,9,5.8,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+49,M,29.2,5.0,126,60,12080,9,1,6.4,Yes,Current,Pre-Diabetic,Student,lifestyle
+29,F,18.7,8.8,101,47,5796,1,2,8.2,No,Never,Pre-Diabetic,Retired,lifestyle
+35,F,31.9,5.8,111,105,9372,5,7,5.4,No,Former,Non-Diabetic,Office Worker,lifestyle
+67,M,21.0,5.1,120,106,7169,7,5,6.8,Yes,Never,Non-Diabetic,Manual Labor,lifestyle
+35,M,20.7,6.7,156,70,5408,5,10,8.8,No,Former,Diabetic,Healthcare,lifestyle
+22,M,22.9,5.7,108,36,14493,1,4,7.4,No,Never,Non-Diabetic,Student,lifestyle
+36,F,21.3,5.7,76,61,11813,1,2,7.8,No,Current,Non-Diabetic,Manual Labor,lifestyle
+34,F,27.6,5.9,146,17,3845,1,10,6.6,Yes,Never,Diabetic,Retired,lifestyle
+35,M,18.8,9.0,137,115,11716,1,6,6.4,No,Former,Diabetic,Retired,lifestyle
+43,F,27.8,4.0,86,60,7981,1,4,5.9,No,Never,Non-Diabetic,Manual Labor,lifestyle
+42,M,28.2,5.3,117,87,3865,4,9,7.9,Yes,Never,Non-Diabetic,Retired,lifestyle
+43,M,30.6,5.2,156,94,11859,10,4,5.7,No,Never,Pre-Diabetic,Office Worker,lifestyle
+62,M,15.0,7.1,135,30,12698,5,7,5.0,No,Former,Diabetic,Office Worker,lifestyle
+73,M,30.7,5.9,69,66,3303,7,5,6.5,No,Never,Non-Diabetic,Business,lifestyle
+27,M,28.8,5.7,82,99,1784,6,7,7.2,No,Former,Non-Diabetic,Healthcare,lifestyle
+61,M,27.4,5.0,60,3,9953,8,3,7.0,No,Never,Non-Diabetic,Manual Labor,lifestyle
+72,M,15.0,6.4,82,105,13150,1,3,5.7,Yes,Never,Pre-Diabetic,Student,lifestyle
+37,F,21.2,5.7,102,36,9000,5,10,7.8,Yes,Former,Non-Diabetic,Healthcare,lifestyle
+71,M,27.7,5.3,152,111,11057,7,10,7.0,No,Current,Pre-Diabetic,Healthcare,lifestyle
+46,F,22.9,7.2,85,105,6032,8,2,6.4,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+46,M,27.2,4.8,106,99,13414,7,5,6.6,No,Never,Non-Diabetic,Manual Labor,lifestyle
+59,F,36.3,6.7,106,59,7185,7,8,6.2,No,Never,Diabetic,Office Worker,lifestyle
+20,F,22.5,5.1,119,66,8862,7,6,7.2,No,Never,Non-Diabetic,Retired,lifestyle
+38,F,28.4,7.2,114,57,12982,9,6,9.6,No,Never,Non-Diabetic,Office Worker,lifestyle
+41,M,24.1,4.0,90,89,5008,3,3,7.4,Yes,Never,Non-Diabetic,Retired,lifestyle
+39,F,27.2,5.6,135,2,2673,10,8,5.3,Yes,Never,Diabetic,Business,lifestyle
+19,M,31.5,5.7,141,24,13579,3,5,7.5,No,Never,Diabetic,Healthcare,lifestyle
+65,F,23.6,7.2,154,82,5549,6,8,5.5,No,Former,Diabetic,Student,lifestyle
+45,M,23.1,6.2,73,15,5276,3,3,4.9,No,Never,Non-Diabetic,Manual Labor,lifestyle
+47,F,27.7,5.1,83,40,1442,2,10,7.0,Yes,Former,Pre-Diabetic,Business,lifestyle
+21,F,23.9,5.5,90,25,13386,2,8,5.8,Yes,Current,Pre-Diabetic,Office Worker,lifestyle
+53,M,24.0,6.4,74,54,10104,5,4,6.4,No,Current,Non-Diabetic,Business,lifestyle
+58,F,37.0,5.9,169,40,13075,10,6,7.7,No,Current,Pre-Diabetic,Office Worker,lifestyle
+19,F,27.6,5.0,119,48,9680,4,4,7.6,Yes,Never,Non-Diabetic,Healthcare,lifestyle
+41,M,24.9,5.8,152,2,8507,6,4,5.5,Yes,Never,Pre-Diabetic,Student,lifestyle
+56,M,24.8,5.9,100,1,1793,3,5,7.6,Yes,Former,Pre-Diabetic,Student,lifestyle
+68,F,28.8,7.8,107,7,9953,7,7,6.8,Yes,Current,Diabetic,Manual Labor,lifestyle
+74,F,31.1,4.0,110,119,10650,1,5,6.3,No,Never,Pre-Diabetic,Business,lifestyle
+29,F,30.7,5.8,136,89,13028,8,3,9.5,Yes,Former,Diabetic,Student,lifestyle
+27,M,22.6,5.2,69,119,7485,2,4,6.6,No,Never,Non-Diabetic,Student,lifestyle
+74,M,24.7,6.7,73,76,14102,8,9,5.9,Yes,Never,Diabetic,Office Worker,lifestyle
+53,M,27.4,5.4,100,59,7099,3,7,4.5,No,Never,Non-Diabetic,Healthcare,lifestyle
+67,M,29.7,4.3,75,22,12680,8,2,6.7,No,Current,Non-Diabetic,Business,lifestyle
+65,M,39.4,6.9,82,52,11686,2,4,6.4,No,Never,Diabetic,Office Worker,lifestyle
+33,M,30.2,6.2,96,21,3696,5,10,5.3,No,Current,Pre-Diabetic,Office Worker,lifestyle
+45,F,35.9,7.4,63,41,3984,9,9,5.2,Yes,Never,Diabetic,Manual Labor,lifestyle
+25,M,20.2,4.2,101,54,8098,6,7,7.6,No,Never,Non-Diabetic,Retired,lifestyle
+47,F,19.6,5.5,85,37,13714,6,6,6.7,No,Former,Non-Diabetic,Business,lifestyle
+74,M,22.6,7.1,203,7,2188,9,1,5.3,No,Never,Diabetic,Office Worker,lifestyle
+40,M,27.1,7.1,123,72,14988,2,2,6.7,No,Never,Pre-Diabetic,Business,lifestyle
+60,M,18.9,6.1,135,32,3282,1,4,5.8,Yes,Never,Diabetic,Business,lifestyle
+38,M,24.1,5.7,149,112,3723,9,10,6.6,No,Current,Pre-Diabetic,Healthcare,lifestyle
+66,F,26.5,9.5,76,78,9834,5,10,6.9,No,Never,Pre-Diabetic,Retired,lifestyle
+45,M,23.5,6.1,133,27,11689,4,9,4.2,Yes,Current,Diabetic,Manual Labor,lifestyle
+30,F,15.0,6.9,117,66,7999,1,9,4.4,No,Former,Pre-Diabetic,Student,lifestyle
+46,F,23.4,4.0,141,35,9994,9,3,5.9,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+45,M,28.5,4.8,71,39,8127,8,10,7.4,No,Current,Non-Diabetic,Office Worker,lifestyle
+66,F,27.0,7.2,106,118,1071,8,4,7.2,No,Never,Pre-Diabetic,Healthcare,lifestyle
+61,M,27.3,4.0,76,98,6880,3,9,5.0,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+70,M,38.2,6.4,152,118,7351,6,8,7.2,No,Never,Diabetic,Manual Labor,lifestyle
+21,F,39.0,6.1,83,104,14406,8,1,7.1,No,Current,Non-Diabetic,Healthcare,lifestyle
+33,M,28.7,4.8,90,53,6692,8,9,7.9,No,Never,Non-Diabetic,Healthcare,lifestyle
+54,F,27.3,7.4,93,74,11298,5,10,8.0,No,Current,Pre-Diabetic,Manual Labor,lifestyle
+22,F,34.0,6.4,93,102,11512,1,5,8.4,No,Former,Non-Diabetic,Manual Labor,lifestyle
+48,F,22.3,6.1,104,114,13841,10,8,6.9,Yes,Former,Pre-Diabetic,Student,lifestyle
+56,F,37.8,7.9,122,97,14388,4,7,3.7,Yes,Current,Diabetic,Business,lifestyle
+50,M,31.4,6.2,129,32,1815,9,9,7.0,No,Never,Diabetic,Business,lifestyle
+30,F,24.1,6.7,134,61,5228,4,6,5.1,Yes,Current,Diabetic,Business,lifestyle
+26,F,34.0,5.8,136,72,3810,6,6,6.3,Yes,Former,Diabetic,Manual Labor,lifestyle
+42,M,28.1,5.0,62,4,1264,4,5,5.5,No,Former,Non-Diabetic,Student,lifestyle
+54,M,25.6,5.2,127,31,14628,9,5,6.9,No,Never,Pre-Diabetic,Office Worker,lifestyle
+62,M,19.3,7.8,142,9,9930,7,6,5.2,No,Never,Diabetic,Manual Labor,lifestyle
+43,M,30.0,4.9,76,8,9402,3,9,6.1,Yes,Former,Pre-Diabetic,Office Worker,lifestyle
+47,F,35.9,5.1,121,45,4428,3,9,5.6,No,Never,Pre-Diabetic,Healthcare,lifestyle
+40,F,28.7,5.5,109,66,5267,6,1,5.6,No,Former,Non-Diabetic,Manual Labor,lifestyle
+53,F,36.5,6.6,110,108,10011,3,4,5.9,No,Never,Diabetic,Healthcare,lifestyle
+70,M,25.1,5.2,76,112,8236,4,4,7.5,No,Former,Non-Diabetic,Student,lifestyle
+33,M,25.3,5.0,117,6,14619,9,1,6.3,No,Never,Non-Diabetic,Office Worker,lifestyle
+52,F,31.8,4.4,80,40,12141,4,4,7.4,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+55,M,31.0,5.5,132,77,10591,6,8,8.1,No,Former,Diabetic,Student,lifestyle
+44,M,25.9,6.6,129,55,11482,5,6,6.7,Yes,Never,Diabetic,Retired,lifestyle
+43,M,29.5,6.0,87,21,7319,8,10,7.0,No,Former,Non-Diabetic,Healthcare,lifestyle
+68,M,31.3,6.6,109,46,10638,7,8,8.0,No,Never,Diabetic,Manual Labor,lifestyle
+56,F,30.7,6.1,95,17,11027,7,10,5.7,No,Former,Pre-Diabetic,Business,lifestyle
+57,M,15.4,7.1,106,10,12036,2,5,6.8,Yes,Current,Diabetic,Business,lifestyle
+59,M,35.4,5.5,112,28,14292,5,6,7.2,Yes,Never,Pre-Diabetic,Office Worker,lifestyle
+73,M,32.2,5.9,109,50,9879,6,8,8.9,No,Never,Pre-Diabetic,Business,lifestyle
+71,M,24.2,4.0,81,42,12648,1,3,5.4,Yes,Never,Pre-Diabetic,Healthcare,lifestyle
+25,M,29.3,5.9,131,82,1607,10,2,7.3,No,Never,Non-Diabetic,Retired,lifestyle
+64,M,26.8,4.9,99,17,13674,6,8,6.8,No,Never,Non-Diabetic,Office Worker,lifestyle
+54,M,25.7,9.5,127,0,12590,3,1,8.2,No,Never,Diabetic,Manual Labor,lifestyle
+61,F,21.9,6.2,132,22,1007,9,7,5.3,No,Former,Pre-Diabetic,Healthcare,lifestyle
+52,F,21.1,7.8,125,113,12284,8,6,7.6,No,Former,Pre-Diabetic,Retired,lifestyle
+62,M,23.9,4.0,102,52,14833,4,7,7.4,No,Never,Non-Diabetic,Student,lifestyle
+35,F,25.6,7.2,140,85,7157,5,6,7.4,No,Current,Pre-Diabetic,Healthcare,lifestyle
+20,F,34.6,5.2,123,1,6315,8,6,4.4,No,Never,Non-Diabetic,Retired,lifestyle
+32,F,23.4,5.7,84,14,6988,6,10,6.8,No,Never,Non-Diabetic,Retired,lifestyle
+28,F,33.3,6.3,60,32,14880,7,5,5.8,No,Never,Non-Diabetic,Retired,lifestyle
+55,F,21.7,5.9,129,88,5853,9,5,6.8,No,Former,Pre-Diabetic,Student,lifestyle
+55,M,33.9,6.0,139,69,14335,8,2,6.7,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+56,M,26.5,5.2,127,1,6591,8,9,7.6,No,Current,Pre-Diabetic,Office Worker,lifestyle
+25,M,22.4,9.2,93,44,11238,4,1,8.0,No,Never,Non-Diabetic,Manual Labor,lifestyle
+59,M,23.9,5.4,100,59,7026,2,1,4.9,Yes,Current,Pre-Diabetic,Student,lifestyle
+51,M,28.7,8.8,105,83,8933,8,10,7.0,Yes,Former,Diabetic,Business,lifestyle
+72,F,30.0,5.0,60,96,2715,1,8,7.9,No,Never,Non-Diabetic,Manual Labor,lifestyle
+53,M,38.5,4.3,134,104,4897,10,2,7.3,No,Never,Pre-Diabetic,Healthcare,lifestyle
+44,F,31.3,4.9,91,23,12139,6,9,7.0,No,Current,Pre-Diabetic,Retired,lifestyle
+70,F,15.0,5.7,162,111,6616,6,5,5.2,No,Never,Pre-Diabetic,Business,lifestyle
+38,M,23.1,5.5,60,6,11951,4,1,6.5,Yes,Never,Non-Diabetic,Office Worker,lifestyle
+64,M,20.6,5.2,66,2,13444,9,1,7.6,Yes,Former,Pre-Diabetic,Student,lifestyle
+34,M,18.6,5.0,153,27,10919,1,10,7.2,No,Never,Pre-Diabetic,Manual Labor,lifestyle
+65,M,32.5,6.3,111,100,7869,4,1,7.9,No,Never,Non-Diabetic,Healthcare,lifestyle
+36,F,32.7,5.4,87,34,13596,3,6,5.5,No,Former,Non-Diabetic,Retired,lifestyle
+64,F,36.5,8.3,131,75,13306,8,1,5.8,No,Never,Diabetic,Healthcare,lifestyle
+45,F,20.8,5.8,113,11,11588,4,10,7.8,No,Former,Non-Diabetic,Healthcare,lifestyle
+43,F,26.6,4.0,156,81,12572,6,3,5.5,No,Former,Non-Diabetic,Manual Labor,lifestyle
+18,M,31.6,6.8,110,106,5994,6,7,5.8,Yes,Never,Diabetic,Student,lifestyle
+40,M,22.0,6.6,135,110,3347,9,7,5.4,Yes,Former,Diabetic,Retired,lifestyle
+74,F,26.7,7.0,115,10,14556,3,3,7.7,No,Never,Pre-Diabetic,Healthcare,lifestyle
+71,M,15.8,5.8,127,34,4621,10,1,7.4,No,Former,Pre-Diabetic,Office Worker,lifestyle
+45,M,31.1,6.4,125,0,14767,7,8,8.2,No,Former,Pre-Diabetic,Retired,lifestyle
+52,F,27.6,4.1,89,50,13426,6,8,6.8,No,Never,Non-Diabetic,Manual Labor,lifestyle
+35,M,25.0,6.8,85,17,11809,5,8,4.9,No,Never,Pre-Diabetic,Healthcare,lifestyle
+41,F,34.3,4.8,72,8,1822,10,9,8.0,No,Never,Pre-Diabetic,Student,lifestyle
+72,F,25.9,6.7,152,1,8383,4,3,6.3,No,Current,Diabetic,Office Worker,lifestyle
+39,M,26.7,6.1,98,84,6935,10,4,6.6,No,Never,Non-Diabetic,Business,lifestyle
+71,M,21.7,6.7,77,3,9495,5,7,7.8,No,Current,Pre-Diabetic,Retired,lifestyle
+55,M,28.5,5.8,121,110,2758,9,3,6.2,No,Never,Non-Diabetic,Manual Labor,lifestyle

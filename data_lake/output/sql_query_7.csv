@@ -1,0 +1,4 @@
+diagnosis,avg_activity_min,avg_daily_steps,avg_dietary_score,avg_stress,avg_sleep,total_patients
+Diabetic,54.09,7797.69,5.21,6.08,6.64,212
+Non-Diabetic,64.36,8333.48,5.88,4.99,6.69,378
+Pre-Diabetic,60.03,7830.96,5.41,5.67,6.79,410

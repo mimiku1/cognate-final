@@ -1,0 +1,1001 @@
+Patient_ID,Age,Gender,Occupation,BMI,Glucose_Level,Blood_Pressure,Insulin_Level,HbA1c,Physical_Activity_Min,Daily_Steps,Dietary_Score,Stress_Level,Sleep_Duration,Family_History,Smoking_Status,Diagnosis
+P0001,56,Male,Student,32.9,109,106,41,7.4,68,1672,2,9,5.8,No,Never,Diabetic
+P0002,69,Female,Office Worker,26.3,103,78,71,5.0,106,9630,8,5,9.1,Yes,Never,Non-Diabetic
+P0003,46,Male,Manual Labor,27.2,106,83,57,4.8,99,13414,7,5,6.6,No,Never,Non-Diabetic
+P0004,32,Female,Student,31.2,60,61,53,5.9,58,11268,10,5,6.6,No,Never,Non-Diabetic
+P0005,60,Male,Office Worker,21.3,93,97,129,6.6,35,1444,7,6,5.6,No,Former,Pre-Diabetic
+P0006,25,Male,Manual Labor,29.6,112,65,23,5.6,2,10157,5,2,6.6,No,Former,Non-Diabetic
+P0007,38,Female,Office Worker,28.4,114,82,157,7.2,57,12982,9,6,9.6,No,Never,Non-Diabetic
+P0008,56,Male,Business,30.2,79,66,122,6.4,87,9655,5,4,6.5,Yes,Never,Pre-Diabetic
+P0009,36,Male,Student,29.1,147,72,134,4.0,54,3198,2,8,7.4,No,Former,Pre-Diabetic
+P0010,40,Male,Healthcare,41.0,84,69,64,5.2,56,3287,3,9,7.9,Yes,Never,Pre-Diabetic
+P0011,28,Male,Office Worker,24.0,139,72,78,5.1,16,12957,4,9,6.6,No,Never,Pre-Diabetic
+P0012,28,Male,Student,24.6,122,73,20,6.4,38,12368,5,8,6.3,No,Never,Non-Diabetic
+P0013,41,Male,Retired,24.1,90,73,61,4.0,89,5008,3,3,7.4,Yes,Never,Non-Diabetic
+P0014,70,Female,Manual Labor,24.4,163,90,107,8.9,67,12696,7,10,6.5,No,Never,Diabetic
+P0015,53,Male,Business,24.0,74,66,143,6.4,54,10104,5,4,6.4,No,Current,Non-Diabetic
+P0016,57,Male,Student,34.0,137,82,35,6.0,44,1496,5,1,7.9,No,Former,Pre-Diabetic
+P0017,41,Female,Retired,35.3,140,94,68,7.2,75,2463,6,9,6.7,Yes,Former,Diabetic
+P0018,20,Female,Office Worker,24.4,89,73,78,8.6,0,7828,7,5,8.3,Yes,Never,Pre-Diabetic
+P0019,39,Female,Office Worker,22.9,151,71,22,6.8,20,5253,10,6,6.7,No,Former,Diabetic
+P0020,70,Female,Retired,30.1,102,77,111,6.9,82,13459,10,3,5.2,Yes,Current,Diabetic
+P0021,19,Female,Business,24.5,118,94,52,6.0,20,1493,8,10,3.0,No,Former,Non-Diabetic
+P0022,41,Female,Retired,31.0,117,82,76,5.6,51,6065,9,8,4.6,No,Never,Non-Diabetic
+P0023,61,Female,Manual Labor,28.6,105,73,64,5.2,81,6430,4,7,4.8,Yes,Former,Non-Diabetic
+P0024,47,Male,Office Worker,19.2,134,85,49,4.8,42,2426,5,1,7.1,No,Never,Pre-Diabetic
+P0025,55,Male,Retired,36.0,133,66,84,5.0,51,10884,5,10,5.6,No,Former,Diabetic
+P0026,19,Female,Healthcare,37.4,60,88,75,4.2,66,2793,8,5,4.4,No,Never,Non-Diabetic
+P0027,38,Male,Healthcare,24.1,149,84,68,5.7,112,3723,9,10,6.6,No,Current,Pre-Diabetic
+P0028,50,Male,Retired,25.4,60,76,52,4.0,43,1658,7,9,5.5,No,Former,Non-Diabetic
+P0029,29,Male,Manual Labor,29.1,140,69,99,6.0,31,5761,5,6,7.4,Yes,Never,Pre-Diabetic
+P0030,39,Female,Office Worker,29.3,143,69,159,5.8,9,8630,3,8,7.3,No,Never,Pre-Diabetic
+P0031,61,Female,Healthcare,31.1,77,86,91,6.0,63,13654,1,10,7.5,Yes,Never,Diabetic
+P0032,42,Male,Retired,38.6,97,94,129,5.2,103,9741,9,1,3.7,No,Never,Non-Diabetic
+P0033,66,Female,Retired,26.5,76,72,22,9.5,78,9834,5,10,6.9,No,Never,Pre-Diabetic
+P0034,44,Male,Student,23.1,103,85,92,7.4,68,5350,9,7,6.7,No,Never,Non-Diabetic
+P0035,59,Male,Retired,19.9,100,54,35,4.3,67,1207,10,3,5.3,No,Never,Non-Diabetic
+P0036,45,Male,Manual Labor,23.5,133,72,18,6.1,27,11689,4,9,4.2,Yes,Current,Diabetic
+P0037,33,Male,Healthcare,27.3,149,79,51,5.1,52,5190,5,6,6.7,No,Never,Non-Diabetic
+P0038,32,Female,Student,37.4,151,69,138,4.6,115,2883,4,5,8.1,Yes,Never,Diabetic
+P0039,64,Female,Healthcare,24.7,93,68,127,4.2,50,3886,2,8,3.7,Yes,Never,Pre-Diabetic
+P0040,68,Female,Healthcare,28.7,103,71,95,6.3,52,1477,1,8,5.8,Yes,Never,Pre-Diabetic
+P0041,61,Male,Manual Labor,27.4,60,83,16,5.0,3,9953,8,3,7.0,No,Never,Non-Diabetic
+P0042,72,Female,Retired,34.0,85,77,76,7.0,78,9381,4,2,8.1,No,Former,Pre-Diabetic
+P0043,69,Male,Manual Labor,41.4,138,53,98,7.0,16,7854,5,2,6.4,No,Never,Diabetic
+P0044,74,Female,Retired,24.6,158,54,92,7.4,107,14795,6,5,9.1,No,Former,Diabetic
+P0045,20,Male,Student,24.8,72,72,10,4.8,66,14847,8,10,4.6,No,Current,Non-Diabetic
+P0046,54,Male,Manual Labor,33.2,92,85,44,6.4,73,1755,8,7,4.4,No,Never,Non-Diabetic
+P0047,68,Male,Manual Labor,31.3,109,50,82,6.6,46,10638,7,8,8.0,No,Never,Diabetic
+P0048,24,Female,Business,37.7,118,74,109,5.2,105,5931,4,10,4.0,No,Never,Non-Diabetic
+P0049,38,Female,Office Worker,30.7,85,73,10,4.9,55,10855,6,8,7.4,Yes,Former,Pre-Diabetic
+P0050,26,Female,Manual Labor,25.5,122,96,77,7.7,22,6724,4,8,6.4,Yes,Never,Diabetic
+P0051,56,Female,Business,30.7,95,75,91,6.1,17,11027,7,10,5.7,No,Former,Pre-Diabetic
+P0052,35,Male,Office Worker,33.6,109,84,123,6.6,0,13420,1,3,6.3,No,Former,Diabetic
+P0053,21,Female,Retired,32.0,126,81,116,4.8,34,5150,5,2,5.3,No,Former,Pre-Diabetic
+P0054,42,Female,Retired,30.3,110,54,111,4.3,63,5060,10,4,6.4,No,Never,Non-Diabetic
+P0055,31,Male,Retired,33.4,96,89,49,5.1,116,13797,10,1,6.8,Yes,Never,Pre-Diabetic
+P0056,67,Male,Business,33.9,106,82,10,5.7,57,5765,4,3,6.3,No,Former,Non-Diabetic
+P0057,26,Male,Business,35.1,107,86,67,4.5,94,4612,7,9,6.1,No,Current,Non-Diabetic
+P0058,43,Female,Office Worker,31.1,98,127,130,5.8,58,7553,9,7,7.1,Yes,Current,Pre-Diabetic
+P0059,70,Male,Retired,26.6,102,54,147,4.0,107,8378,5,7,8.8,No,Current,Non-Diabetic
+P0060,19,Male,Healthcare,28.3,157,100,116,4.5,0,2689,4,1,6.5,Yes,Former,Pre-Diabetic
+P0061,37,Male,Manual Labor,34.1,126,76,104,6.6,2,2316,9,7,7.8,No,Former,Diabetic
+P0062,45,Female,Business,23.0,101,83,102,6.5,66,8130,5,10,5.6,Yes,Former,Pre-Diabetic
+P0063,64,Male,Business,29.5,130,79,59,5.3,36,14021,9,7,5.2,No,Never,Pre-Diabetic
+P0064,24,Female,Business,25.3,99,74,79,4.6,82,4186,8,4,7.3,No,Former,Non-Diabetic
+P0065,61,Female,Office Worker,27.7,145,73,160,4.6,28,13212,4,7,6.5,Yes,Never,Diabetic
+P0066,25,Male,Retired,34.5,121,83,42,5.4,88,6789,7,8,8.2,No,Never,Non-Diabetic
+P0067,64,Male,Healthcare,28.6,106,61,157,6.6,32,13546,5,3,8.4,No,Former,Pre-Diabetic
+P0068,52,Female,Manual Labor,27.8,123,89,70,6.9,99,2145,10,10,7.8,No,Never,Pre-Diabetic
+P0069,31,Male,Manual Labor,20.0,62,75,144,5.2,60,5394,4,2,7.8,No,Never,Non-Diabetic
+P0070,34,Male,Retired,31.6,76,66,21,4.4,92,8942,5,7,3.0,Yes,Never,Pre-Diabetic
+P0071,53,Female,Healthcare,31.1,74,74,111,6.1,89,8548,5,5,7.3,No,Current,Non-Diabetic
+P0072,67,Female,Office Worker,39.4,114,95,51,4.8,3,1560,9,5,7.8,No,Former,Pre-Diabetic
+P0073,57,Male,Business,25.8,161,73,21,5.2,112,2912,9,5,5.3,Yes,Never,Pre-Diabetic
+P0074,21,Female,Business,28.7,176,84,94,7.4,13,2864,6,7,6.8,No,Never,Diabetic
+P0075,19,Male,Retired,28.9,129,71,130,6.8,113,1296,4,9,5.5,No,Never,Diabetic
+P0076,23,Male,Manual Labor,36.2,125,89,46,6.0,90,3409,2,8,8.0,No,Never,Pre-Diabetic
+P0077,71,Male,Business,27.0,60,88,17,4.3,32,11828,3,6,5.7,No,Never,Non-Diabetic
+P0078,59,Female,Manual Labor,29.0,93,102,80,6.1,21,8630,2,7,5.8,Yes,Former,Pre-Diabetic
+P0079,21,Male,Manual Labor,30.8,86,77,81,7.1,47,2461,5,9,6.2,No,Never,Pre-Diabetic
+P0080,71,Male,Retired,28.5,91,88,109,5.3,2,5292,6,6,9.5,Yes,Never,Pre-Diabetic
+P0081,46,Male,Student,25.0,104,81,127,7.4,86,3268,5,1,8.0,Yes,Never,Pre-Diabetic
+P0082,35,Female,Student,28.6,95,95,82,7.4,84,1994,2,4,8.7,No,Never,Pre-Diabetic
+P0083,43,Female,Student,33.4,60,71,168,7.8,104,7554,5,8,4.6,No,Never,Pre-Diabetic
+P0084,61,Female,Healthcare,21.9,132,88,95,6.2,22,1007,9,7,5.3,No,Former,Pre-Diabetic
+P0085,51,Female,Retired,28.2,77,77,69,6.5,67,11783,4,3,8.4,Yes,Never,Pre-Diabetic
+P0086,27,Female,Manual Labor,23.6,117,79,12,7.5,20,3515,10,10,4.7,No,Current,Pre-Diabetic
+P0087,53,Male,Business,34.1,172,81,73,6.3,100,13607,2,3,6.0,No,Former,Diabetic
+P0088,31,Female,Healthcare,19.1,82,83,69,5.2,42,2417,3,3,9.3,No,Never,Non-Diabetic
+P0089,48,Female,Student,24.4,60,78,128,5.3,94,3316,3,1,5.6,No,Never,Non-Diabetic
+P0090,65,Female,Office Worker,29.6,101,82,105,6.1,84,8358,9,10,4.6,No,Former,Non-Diabetic
+P0091,32,Male,Healthcare,36.1,143,98,31,4.3,25,4932,4,1,6.9,No,Never,Pre-Diabetic
+P0092,25,Female,Healthcare,27.1,168,91,92,5.6,40,14986,1,6,4.7,Yes,Former,Pre-Diabetic
+P0093,31,Female,Retired,24.4,73,90,115,7.1,98,7204,1,1,8.3,Yes,Current,Pre-Diabetic
+P0094,40,Male,Business,37.8,124,74,153,4.0,37,14749,7,5,5.7,No,Never,Non-Diabetic
+P0095,74,Female,Healthcare,19.5,96,69,124,7.6,87,2287,7,4,5.5,No,Former,Pre-Diabetic
+P0096,57,Male,Business,15.4,106,91,119,7.1,10,12036,2,5,6.8,Yes,Current,Diabetic
+P0097,38,Male,Retired,29.9,189,90,87,5.2,104,2118,9,7,6.3,No,Never,Non-Diabetic
+P0098,33,Male,Office Worker,24.7,64,97,102,6.5,28,9744,9,6,7.1,No,Former,Pre-Diabetic
+P0099,62,Male,Manual Labor,21.9,117,72,141,5.8,110,8637,5,9,7.4,No,Never,Non-Diabetic
+P0100,35,Male,Manual Labor,31.4,124,77,25,7.3,118,1660,3,6,6.5,Yes,Never,Diabetic
+P0101,64,Female,Student,28.8,142,60,69,7.0,59,9907,3,9,5.4,No,Former,Diabetic
+P0102,70,Male,Student,24.4,112,75,50,4.1,66,7922,3,4,7.7,No,Former,Non-Diabetic
+P0103,41,Male,Office Worker,20.5,119,91,102,6.5,64,12777,6,1,6.0,No,Current,Non-Diabetic
+P0104,43,Female,Manual Labor,32.3,98,74,140,5.6,115,12953,4,1,5.8,Yes,Never,Pre-Diabetic
+P0105,42,Male,Student,31.1,118,87,58,5.9,60,9104,8,10,7.0,No,Never,Non-Diabetic
+P0106,62,Female,Business,27.0,99,77,10,4.9,117,7337,5,7,4.5,No,Never,Non-Diabetic
+P0107,58,Female,Healthcare,37.7,128,83,66,7.9,18,3529,1,3,7.3,No,Never,Diabetic
+P0108,46,Female,Retired,21.6,98,66,126,7.0,45,4970,9,2,7.0,No,Never,Pre-Diabetic
+P0109,32,Male,Student,19.1,121,81,109,4.9,48,4407,1,6,8.1,Yes,Never,Non-Diabetic
+P0110,62,Male,Office Worker,23.7,109,50,104,4.2,21,10650,6,6,6.2,No,Never,Non-Diabetic
+P0111,18,Male,Manual Labor,27.2,143,77,72,5.3,77,12459,1,7,8.4,No,Never,Pre-Diabetic
+P0112,42,Female,Office Worker,28.8,108,60,27,6.3,112,10046,3,5,7.4,No,Never,Non-Diabetic
+P0113,24,Male,Retired,26.2,60,94,108,6.1,56,8416,10,8,6.8,Yes,Current,Non-Diabetic
+P0114,26,Male,Retired,29.4,147,89,47,7.3,13,5760,5,7,9.0,No,Former,Diabetic
+P0115,41,Male,Office Worker,20.6,82,85,183,6.7,43,12729,10,2,6.9,No,Never,Non-Diabetic
+P0116,18,Female,Student,35.4,90,98,110,7.0,15,2897,7,1,6.2,No,Current,Pre-Diabetic
+P0117,61,Female,Student,27.0,92,68,58,6.2,96,14962,10,9,6.9,No,Former,Non-Diabetic
+P0118,25,Male,Manual Labor,33.6,151,100,57,4.1,76,7364,8,5,6.2,No,Current,Pre-Diabetic
+P0119,41,Male,Business,29.4,60,91,80,5.6,101,9464,9,5,7.2,No,Never,Non-Diabetic
+P0120,28,Male,Manual Labor,30.0,204,77,74,7.1,112,14465,6,10,8.4,No,Never,Diabetic
+P0121,68,Male,Healthcare,30.6,141,93,135,5.7,11,5087,9,4,6.8,No,Current,Diabetic
+P0122,34,Female,Business,30.0,116,66,93,6.4,54,10464,8,2,6.9,No,Never,Non-Diabetic
+P0123,25,Female,Healthcare,31.0,108,70,52,5.4,50,5374,9,5,7.8,No,Current,Non-Diabetic
+P0124,52,Female,Manual Labor,34.8,118,72,170,4.6,101,8607,10,2,8.2,Yes,Current,Pre-Diabetic
+P0125,52,Female,Business,28.6,125,73,87,5.7,38,5019,4,7,6.3,Yes,Current,Non-Diabetic
+P0126,50,Male,Business,31.4,129,67,119,6.2,32,1815,9,9,7.0,No,Never,Diabetic
+P0127,22,Male,Healthcare,27.0,126,94,57,5.0,32,13563,7,9,7.8,No,Never,Pre-Diabetic
+P0128,59,Male,Office Worker,35.4,112,76,101,5.5,28,14292,5,6,7.2,Yes,Never,Pre-Diabetic
+P0129,56,Female,Student,23.8,104,84,98,4.7,68,8255,5,1,4.6,Yes,Current,Non-Diabetic
+P0130,58,Male,Business,37.4,105,73,10,7.1,69,1922,1,6,8.0,Yes,Never,Diabetic
+P0131,45,Female,Business,27.3,104,58,175,5.4,30,13929,2,5,7.4,No,Former,Non-Diabetic
+P0132,24,Female,Healthcare,19.6,144,83,143,7.5,79,13792,10,4,7.5,No,Never,Pre-Diabetic
+P0133,26,Male,Business,28.2,127,57,67,7.6,30,5867,3,6,5.4,Yes,Never,Diabetic
+P0134,25,Male,Healthcare,23.8,60,79,35,5.7,88,2264,8,6,7.0,No,Never,Non-Diabetic
+P0135,29,Male,Office Worker,32.1,129,63,100,4.6,111,4724,6,6,7.8,No,Never,Pre-Diabetic
+P0136,51,Female,Business,23.9,115,103,88,4.0,45,11979,10,2,5.7,No,Current,Non-Diabetic
+P0137,50,Male,Retired,25.0,109,90,101,4.0,96,3722,5,7,6.1,No,Never,Non-Diabetic
+P0138,65,Female,Manual Labor,17.1,98,81,93,4.2,76,6355,1,4,7.8,Yes,Current,Pre-Diabetic
+P0139,72,Male,Office Worker,25.0,143,95,107,7.5,51,14301,9,9,6.0,No,Former,Diabetic
+P0140,40,Female,Retired,15.0,138,69,150,5.9,9,13415,3,10,6.5,Yes,Former,Diabetic
+P0141,41,Female,Office Worker,18.8,86,86,110,6.3,87,3550,3,2,5.6,Yes,Former,Non-Diabetic
+P0142,54,Male,Student,31.7,122,82,37,4.0,73,6319,2,5,9.0,No,Never,Pre-Diabetic
+P0143,52,Female,Office Worker,31.8,80,83,146,4.4,40,12141,4,4,7.4,Yes,Never,Pre-Diabetic
+P0144,61,Female,Office Worker,29.8,68,95,158,6.9,94,7686,2,9,6.5,No,Former,Pre-Diabetic
+P0145,57,Male,Student,22.2,91,88,226,6.1,76,14813,9,4,6.3,Yes,Never,Non-Diabetic
+P0146,39,Female,Business,27.2,135,83,34,5.6,2,2673,10,8,5.3,Yes,Never,Diabetic
+P0147,44,Male,Manual Labor,27.5,138,60,95,6.5,58,5587,7,8,6.7,No,Never,Diabetic
+P0148,52,Female,Retired,21.1,125,68,10,7.8,113,12284,8,6,7.6,No,Former,Pre-Diabetic
+P0149,18,Male,Healthcare,35.8,131,78,109,5.5,51,6353,3,6,5.8,No,Never,Pre-Diabetic
+P0150,52,Male,Manual Labor,32.3,125,81,60,5.9,33,7857,6,8,6.9,No,Never,Pre-Diabetic
+P0151,54,Female,Office Worker,26.3,90,66,171,6.0,48,12030,10,10,6.4,No,Never,Non-Diabetic
+P0152,64,Female,Healthcare,27.6,122,108,50,8.7,27,2666,6,9,8.5,No,Current,Pre-Diabetic
+P0153,31,Female,Student,28.6,134,98,10,4.0,82,5511,1,5,6.0,No,Never,Pre-Diabetic
+P0154,20,Female,Manual Labor,16.3,132,87,63,6.6,86,11387,6,1,7.7,Yes,Former,Diabetic
+P0155,18,Female,Business,26.1,145,80,10,5.7,108,14257,3,1,8.5,Yes,Former,Pre-Diabetic
+P0156,22,Male,Retired,23.7,131,77,118,6.5,95,7172,3,2,6.3,No,Former,Diabetic
+P0157,43,Female,Manual Labor,22.0,120,68,10,5.0,12,2384,3,10,6.1,Yes,Never,Pre-Diabetic
+P0158,72,Male,Manual Labor,26.0,142,80,86,5.7,96,5403,10,10,7.9,Yes,Former,Diabetic
+P0159,31,Male,Business,37.4,109,83,10,6.7,97,4954,10,5,4.7,Yes,Never,Diabetic
+P0160,56,Female,Healthcare,31.0,83,65,70,9.5,96,7305,8,4,7.3,Yes,Never,Diabetic
+P0161,44,Male,Student,24.4,105,84,158,6.8,119,12091,5,1,4.9,Yes,Former,Pre-Diabetic
+P0162,26,Male,Business,30.6,87,78,101,4.8,68,9252,4,4,8.3,Yes,Former,Pre-Diabetic
+P0163,32,Male,Student,35.2,89,57,46,5.3,119,14767,9,4,6.5,Yes,Former,Pre-Diabetic
+P0164,32,Male,Business,32.6,105,69,83,5.3,66,8238,9,10,6.7,Yes,Current,Pre-Diabetic
+P0165,43,Female,Manual Labor,27.8,86,75,85,4.0,60,7981,1,4,5.9,No,Never,Non-Diabetic
+P0166,59,Male,Student,23.9,100,102,106,5.4,59,7026,2,1,4.9,Yes,Current,Pre-Diabetic
+P0167,30,Female,Healthcare,31.3,60,86,23,6.7,70,13139,8,9,8.3,No,Never,Pre-Diabetic
+P0168,68,Female,Healthcare,29.7,116,63,111,4.3,23,7609,5,3,6.6,No,Former,Non-Diabetic
+P0169,49,Male,Retired,32.4,110,85,10,7.1,62,11482,7,4,10.0,No,Never,Pre-Diabetic
+P0170,56,Female,Student,31.0,85,61,56,6.4,85,14801,1,5,5.8,No,Never,Pre-Diabetic
+P0171,66,Female,Retired,33.3,129,92,63,4.9,108,9664,10,7,6.0,No,Never,Pre-Diabetic
+P0172,69,Female,Business,24.6,138,74,113,5.6,60,1958,5,6,5.7,Yes,Never,Pre-Diabetic
+P0173,49,Male,Office Worker,34.7,61,78,86,7.7,22,9724,3,5,6.6,No,Never,Diabetic
+P0174,21,Female,Healthcare,28.6,87,95,21,6.7,29,1493,10,8,8.7,Yes,Never,Diabetic
+P0175,47,Female,Manual Labor,38.9,86,64,40,5.8,59,8042,2,1,8.0,No,Never,Pre-Diabetic
+P0176,54,Female,Healthcare,23.7,81,63,93,5.5,17,1081,2,7,5.0,No,Former,Non-Diabetic
+P0177,40,Male,Office Worker,37.0,134,72,81,5.9,95,7999,9,6,8.2,Yes,Never,Diabetic
+P0178,56,Female,Manual Labor,28.6,104,92,58,5.2,55,14166,4,5,7.6,No,Never,Non-Diabetic
+P0179,62,Male,Student,23.9,102,61,63,4.0,52,14833,4,7,7.4,No,Never,Non-Diabetic
+P0180,32,Male,Student,24.8,60,50,116,8.3,6,3970,7,3,6.0,Yes,Never,Pre-Diabetic
+P0181,60,Male,Healthcare,25.7,129,74,61,6.0,96,1011,10,1,6.1,No,Current,Pre-Diabetic
+P0182,46,Male,Manual Labor,29.8,72,86,81,6.3,68,14574,10,9,7.0,No,Current,Non-Diabetic
+P0183,53,Male,Business,30.4,111,94,182,5.7,112,8824,2,2,6.1,No,Never,Pre-Diabetic
+P0184,30,Male,Manual Labor,24.3,118,74,20,4.9,91,13736,3,10,8.4,Yes,Former,Pre-Diabetic
+P0185,49,Female,Retired,27.4,150,75,10,5.6,71,1761,3,3,6.1,Yes,Former,Diabetic
+P0186,24,Male,Office Worker,39.3,70,93,120,4.0,78,4185,6,8,4.5,No,Never,Non-Diabetic
+P0187,68,Female,Student,37.0,60,57,54,8.5,51,1025,3,10,5.2,No,Former,Diabetic
+P0188,39,Female,Healthcare,29.9,115,75,70,4.3,3,2806,5,9,5.3,No,Never,Non-Diabetic
+P0189,45,Male,Manual Labor,27.7,164,82,49,4.6,33,7651,4,3,6.5,No,Never,Non-Diabetic
+P0190,19,Female,Student,28.2,147,85,73,5.3,68,6664,3,6,7.1,Yes,Never,Pre-Diabetic
+P0191,59,Female,Healthcare,30.9,116,73,156,7.3,32,13349,8,7,6.9,No,Never,Pre-Diabetic
+P0192,62,Female,Student,21.9,95,80,121,5.8,68,13516,10,1,7.4,No,Former,Non-Diabetic
+P0193,74,Female,Healthcare,26.1,134,50,123,4.3,37,13894,3,7,6.5,No,Never,Pre-Diabetic
+P0194,70,Male,Student,18.3,80,72,21,7.3,97,6154,6,4,6.5,Yes,Never,Pre-Diabetic
+P0195,23,Female,Business,29.7,124,85,33,6.7,25,6824,7,5,8.9,Yes,Never,Pre-Diabetic
+P0196,45,Male,Retired,31.1,125,68,10,6.4,0,14767,7,8,8.2,No,Former,Pre-Diabetic
+P0197,45,Female,Office Worker,24.8,141,80,48,6.7,3,4659,2,4,7.3,Yes,Current,Diabetic
+P0198,61,Female,Student,36.2,192,85,128,8.7,38,2525,3,4,7.9,No,Former,Diabetic
+P0199,61,Male,Office Worker,20.8,121,75,108,8.4,53,1760,10,8,4.5,Yes,Never,Diabetic
+P0200,37,Female,Student,19.4,94,82,75,5.0,89,1594,10,5,5.8,Yes,Former,Non-Diabetic
+P0201,47,Female,Manual Labor,28.7,109,68,83,7.7,32,8192,4,6,6.3,Yes,Never,Pre-Diabetic
+P0202,28,Female,Retired,33.3,60,77,54,6.3,32,14880,7,5,5.8,No,Never,Non-Diabetic
+P0203,72,Male,Business,36.8,89,87,94,6.4,71,2055,2,1,4.9,No,Never,Pre-Diabetic
+P0204,45,Female,Retired,25.0,97,81,119,4.0,19,11046,3,7,7.3,No,Never,Non-Diabetic
+P0205,42,Male,Office Worker,33.4,94,72,12,5.6,15,4083,7,6,8.5,No,Former,Non-Diabetic
+P0206,56,Female,Manual Labor,27.3,114,82,98,4.8,20,13108,7,2,6.8,Yes,Current,Pre-Diabetic
+P0207,50,Male,Healthcare,26.6,85,88,126,6.8,44,4675,10,7,7.6,Yes,Former,Pre-Diabetic
+P0208,18,Male,Retired,32.4,143,55,66,7.1,118,11240,3,6,6.7,No,Never,Diabetic
+P0209,74,Female,Business,31.1,110,93,116,4.0,119,10650,1,5,6.3,No,Never,Pre-Diabetic
+P0210,44,Female,Manual Labor,18.8,109,75,211,5.8,89,6957,3,8,7.9,No,Never,Non-Diabetic
+P0211,74,Male,Manual Labor,35.6,100,85,80,7.1,86,6255,5,5,5.1,No,Former,Pre-Diabetic
+P0212,69,Male,Office Worker,35.1,114,94,102,5.6,81,10411,7,2,4.6,No,Former,Non-Diabetic
+P0213,30,Female,Business,24.1,134,63,51,6.7,61,5228,4,6,5.1,Yes,Current,Diabetic
+P0214,58,Male,Manual Labor,29.7,83,71,93,6.2,30,5181,1,1,7.8,No,Never,Non-Diabetic
+P0215,20,Female,Manual Labor,30.2,90,76,105,6.2,115,10691,6,5,6.9,Yes,Current,Pre-Diabetic
+P0216,56,Female,Healthcare,28.9,100,70,93,5.5,41,2830,2,6,7.3,No,Former,Non-Diabetic
+P0217,23,Female,Office Worker,24.5,69,100,39,4.3,11,4395,3,7,8.8,No,Current,Non-Diabetic
+P0218,25,Female,Office Worker,23.8,85,69,94,4.5,64,2203,4,2,5.4,Yes,Former,Non-Diabetic
+P0219,44,Male,Business,27.4,95,73,150,6.7,105,13462,6,1,8.2,No,Former,Non-Diabetic
+P0220,26,Female,Manual Labor,34.0,136,82,105,5.8,72,3810,6,6,6.3,Yes,Former,Diabetic
+P0221,54,Male,Healthcare,30.5,117,65,128,5.6,2,4092,7,3,6.1,No,Former,Pre-Diabetic
+P0222,50,Female,Student,25.5,115,75,74,5.3,114,4044,5,5,6.9,No,Never,Non-Diabetic
+P0223,68,Male,Retired,31.7,135,83,118,5.4,89,7071,7,2,7.1,No,Never,Pre-Diabetic
+P0224,59,Female,Office Worker,15.0,105,76,97,7.1,8,8272,2,1,6.5,No,Never,Pre-Diabetic
+P0225,61,Male,Healthcare,33.8,121,78,42,5.4,105,5673,1,1,7.5,Yes,Never,Pre-Diabetic
+P0226,41,Male,Business,17.9,106,73,99,4.2,50,4514,10,4,6.9,No,Former,Non-Diabetic
+P0227,32,Female,Healthcare,25.5,117,61,40,6.7,15,10990,8,10,6.6,No,Never,Pre-Diabetic
+P0228,71,Female,Manual Labor,21.3,92,83,56,5.6,87,7192,1,2,6.3,No,Never,Non-Diabetic
+P0229,49,Female,Retired,20.4,60,101,93,5.8,113,11767,2,1,7.1,Yes,Never,Pre-Diabetic
+P0230,49,Female,Office Worker,33.9,105,80,98,7.7,77,1144,10,6,5.2,Yes,Former,Diabetic
+P0231,41,Male,Student,24.9,152,82,31,5.8,2,8507,6,4,5.5,Yes,Never,Pre-Diabetic
+P0232,58,Female,Manual Labor,29.4,137,88,132,6.1,97,5857,1,10,6.4,No,Never,Pre-Diabetic
+P0233,69,Male,Office Worker,27.2,138,64,110,4.4,96,13118,10,7,7.5,Yes,Never,Pre-Diabetic
+P0234,66,Male,Business,30.1,147,100,53,5.5,113,2377,3,6,9.4,No,Never,Diabetic
+P0235,66,Female,Office Worker,27.9,112,82,15,6.5,23,4146,7,5,6.6,No,Current,Pre-Diabetic
+P0236,69,Male,Healthcare,20.4,115,99,78,4.0,72,11017,8,10,4.7,No,Never,Non-Diabetic
+P0237,29,Male,Retired,33.0,91,71,64,6.0,12,6024,4,2,5.9,No,Former,Non-Diabetic
+P0238,56,Male,Student,24.8,100,101,90,5.9,1,1793,3,5,7.6,Yes,Former,Pre-Diabetic
+P0239,19,Male,Retired,18.9,128,89,68,5.8,70,10793,1,9,5.6,No,Current,Pre-Diabetic
+P0240,20,Female,Healthcare,25.1,146,86,10,7.0,111,6756,9,9,5.2,No,Never,Diabetic
+P0241,66,Female,Student,35.8,105,82,67,6.2,20,5414,10,2,7.6,No,Never,Pre-Diabetic
+P0242,54,Female,Student,32.2,96,77,71,7.6,18,2110,6,7,7.4,No,Never,Diabetic
+P0243,66,Female,Manual Labor,25.6,110,94,113,4.6,88,6672,6,10,5.0,Yes,Never,Pre-Diabetic
+P0244,73,Male,Student,25.6,128,81,53,6.0,46,5053,9,4,5.7,No,Former,Pre-Diabetic
+P0245,34,Male,Office Worker,25.7,66,56,160,5.9,21,13985,1,3,8.3,No,Never,Non-Diabetic
+P0246,66,Female,Retired,38.9,60,66,10,4.5,74,4937,6,1,7.8,No,Never,Non-Diabetic
+P0247,19,Female,Business,29.6,93,77,144,6.9,32,4963,5,3,5.4,Yes,Current,Pre-Diabetic
+P0248,19,Female,Business,29.9,73,83,74,8.6,31,5942,6,9,4.4,Yes,Former,Pre-Diabetic
+P0249,45,Male,Retired,33.2,94,79,123,5.8,63,6897,8,9,7.1,No,Never,Non-Diabetic
+P0250,71,Female,Manual Labor,28.8,105,94,88,6.4,84,9974,5,7,6.4,No,Never,Non-Diabetic
+P0251,40,Female,Student,26.1,96,56,136,5.9,38,2116,2,3,7.0,No,Never,Non-Diabetic
+P0252,54,Female,Healthcare,26.4,153,81,67,4.9,83,2750,2,3,7.6,No,Current,Pre-Diabetic
+P0253,49,Male,Office Worker,27.1,119,58,35,4.0,71,11768,10,4,5.7,No,Current,Non-Diabetic
+P0254,50,Male,Manual Labor,27.3,119,89,148,5.0,41,5027,5,7,6.3,Yes,Current,Non-Diabetic
+P0255,18,Male,Student,31.5,128,78,79,4.1,100,12528,3,7,5.7,Yes,Current,Diabetic
+P0256,36,Male,Business,27.8,75,85,94,7.8,8,6745,10,2,5.8,No,Never,Pre-Diabetic
+P0257,19,Male,Healthcare,31.5,141,69,140,5.7,24,13579,3,5,7.5,No,Never,Diabetic
+P0258,70,Male,Student,27.1,107,95,38,5.4,88,6064,8,7,7.0,No,Never,Non-Diabetic
+P0259,61,Male,Manual Labor,27.9,130,92,111,6.9,96,10679,7,7,4.9,No,Former,Diabetic
+P0260,43,Male,Healthcare,16.5,77,87,58,4.5,1,13067,1,6,7.7,No,Current,Non-Diabetic
+P0261,49,Female,Healthcare,32.5,63,78,79,4.9,18,12823,5,10,6.4,No,Never,Pre-Diabetic
+P0262,23,Female,Healthcare,29.4,134,86,88,5.9,109,6938,9,10,7.7,Yes,Never,Pre-Diabetic
+P0263,49,Male,Healthcare,33.0,121,71,17,7.0,19,13384,4,8,5.6,Yes,Current,Diabetic
+P0264,72,Male,Student,15.0,82,90,49,6.4,105,13150,1,3,5.7,Yes,Never,Pre-Diabetic
+P0265,21,Female,Healthcare,39.0,83,99,145,6.1,104,14406,8,1,7.1,No,Current,Non-Diabetic
+P0266,72,Male,Student,26.7,143,92,124,5.9,105,4397,5,3,5.5,No,Never,Pre-Diabetic
+P0267,28,Male,Healthcare,33.6,74,71,82,6.3,92,9265,2,2,6.5,Yes,Never,Pre-Diabetic
+P0268,73,Male,Healthcare,21.8,159,84,95,6.0,69,2359,1,2,5.3,Yes,Never,Diabetic
+P0269,34,Female,Manual Labor,30.9,82,64,71,4.6,16,10283,3,2,6.3,No,Former,Pre-Diabetic
+P0270,55,Female,Student,21.7,129,86,146,5.9,88,5853,9,5,6.8,No,Former,Pre-Diabetic
+P0271,41,Female,Business,24.1,100,85,75,4.5,101,2941,1,1,6.8,No,Never,Non-Diabetic
+P0272,22,Female,Student,38.0,128,57,95,5.9,67,4148,4,10,6.4,No,Current,Pre-Diabetic
+P0273,69,Female,Retired,26.5,93,66,136,5.2,93,13495,8,4,7.2,No,Former,Non-Diabetic
+P0274,51,Male,Business,28.7,105,76,50,8.8,83,8933,8,10,7.0,Yes,Former,Diabetic
+P0275,23,Female,Manual Labor,32.3,111,76,155,5.8,2,10436,10,5,6.7,Yes,Never,Pre-Diabetic
+P0276,39,Male,Student,30.2,79,65,16,4.1,86,2285,8,2,6.0,No,Current,Non-Diabetic
+P0277,28,Male,Manual Labor,28.3,132,84,158,5.6,50,13697,10,5,8.1,No,Never,Non-Diabetic
+P0278,65,Female,Business,29.5,94,83,68,6.4,81,7474,8,10,7.3,Yes,Never,Pre-Diabetic
+P0279,33,Female,Manual Labor,40.7,103,77,74,7.8,25,12228,4,4,5.6,No,Never,Pre-Diabetic
+P0280,50,Male,Manual Labor,27.2,80,70,10,5.1,55,1770,8,8,7.6,Yes,Never,Pre-Diabetic
+P0281,26,Male,Office Worker,28.6,60,92,64,4.0,99,2843,9,1,7.9,No,Current,Non-Diabetic
+P0282,23,Male,Student,33.3,104,99,38,6.8,63,1073,7,5,6.7,Yes,Never,Diabetic
+P0283,33,Female,Manual Labor,33.6,182,74,57,4.1,7,2660,2,10,6.8,No,Never,Diabetic
+P0284,46,Female,Office Worker,34.0,133,72,78,5.3,80,5349,9,1,4.3,Yes,Current,Diabetic
+P0285,20,Female,Office Worker,31.0,109,85,128,5.5,94,8102,8,10,5.8,No,Former,Non-Diabetic
+P0286,37,Female,Healthcare,21.2,102,75,94,5.7,36,9000,5,10,7.8,Yes,Former,Non-Diabetic
+P0287,53,Female,Healthcare,36.5,110,78,98,6.6,108,10011,3,4,5.9,No,Never,Diabetic
+P0288,36,Male,Business,21.2,126,88,35,5.0,96,4818,7,8,6.6,No,Former,Pre-Diabetic
+P0289,43,Female,Student,29.2,74,57,45,5.5,26,14273,2,1,5.8,Yes,Never,Pre-Diabetic
+P0290,20,Male,Healthcare,23.4,143,95,165,5.8,44,1331,3,2,7.1,Yes,Current,Pre-Diabetic
+P0291,36,Male,Business,27.1,131,80,51,6.0,3,2421,9,1,7.3,No,Former,Pre-Diabetic
+P0292,37,Male,Student,29.3,131,75,159,5.9,85,8512,4,7,7.3,No,Former,Non-Diabetic
+P0293,49,Female,Business,29.3,123,78,74,6.3,89,12847,4,2,5.4,Yes,Never,Non-Diabetic
+P0294,24,Female,Office Worker,29.8,110,79,85,6.8,95,7890,3,1,6.9,Yes,Never,Pre-Diabetic
+P0295,69,Female,Office Worker,36.4,130,59,133,6.3,87,5931,5,6,8.7,Yes,Never,Diabetic
+P0296,58,Male,Student,30.0,127,97,142,6.3,109,10883,3,6,7.7,Yes,Never,Diabetic
+P0297,50,Male,Business,26.2,99,80,80,4.0,98,13742,9,10,6.9,No,Never,Non-Diabetic
+P0298,57,Male,Business,32.8,92,85,67,5.9,36,7025,3,2,4.5,No,Former,Pre-Diabetic
+P0299,56,Male,Healthcare,34.0,113,91,82,6.4,95,14426,2,1,6.5,No,Never,Pre-Diabetic
+P0300,35,Male,Healthcare,20.7,156,67,100,6.7,70,5408,5,10,8.8,No,Former,Diabetic
+P0301,57,Male,Student,30.8,72,85,125,5.0,32,6113,6,3,8.4,No,Never,Non-Diabetic
+P0302,18,Female,Retired,31.4,65,76,85,5.0,30,9419,1,10,7.4,No,Never,Pre-Diabetic
+P0303,28,Female,Healthcare,25.9,114,90,112,5.1,54,3881,6,5,5.9,Yes,Former,Non-Diabetic
+P0304,45,Female,Manual Labor,35.1,111,54,158,6.4,11,14145,10,6,6.9,No,Former,Non-Diabetic
+P0305,74,Female,Healthcare,26.7,115,78,102,7.0,10,14556,3,3,7.7,No,Never,Pre-Diabetic
+P0306,42,Male,Retired,28.2,117,72,99,5.3,87,3865,4,9,7.9,Yes,Never,Non-Diabetic
+P0307,67,Male,Business,26.5,103,85,16,6.9,71,14305,6,5,7.2,Yes,Former,Pre-Diabetic
+P0308,40,Female,Office Worker,27.6,154,85,10,5.9,31,3575,8,2,7.8,Yes,Never,Pre-Diabetic
+P0309,48,Male,Office Worker,21.5,61,71,102,5.7,56,14237,9,10,6.7,Yes,Never,Pre-Diabetic
+P0310,47,Female,Business,19.6,85,71,80,5.5,37,13714,6,6,6.7,No,Former,Non-Diabetic
+P0311,59,Female,Office Worker,36.3,106,78,61,6.7,59,7185,7,8,6.2,No,Never,Diabetic
+P0312,52,Female,Healthcare,22.8,60,69,95,6.2,85,9656,5,6,7.3,No,Never,Non-Diabetic
+P0313,24,Male,Office Worker,22.0,104,90,82,8.5,97,6741,9,4,8.0,Yes,Current,Pre-Diabetic
+P0314,33,Female,Retired,15.7,159,75,135,4.8,18,1277,4,6,7.7,No,Former,Pre-Diabetic
+P0315,43,Female,Retired,24.0,110,50,88,6.4,115,13306,10,8,5.3,Yes,Never,Non-Diabetic
+P0316,65,Female,Healthcare,20.2,116,75,51,5.2,83,1065,6,8,5.4,No,Never,Non-Diabetic
+P0317,74,Male,Business,36.5,72,67,129,4.8,55,5262,5,10,8.1,No,Never,Pre-Diabetic
+P0318,69,Male,Manual Labor,33.1,91,60,75,5.8,13,6704,1,2,7.0,Yes,Current,Diabetic
+P0319,66,Female,Healthcare,23.7,98,65,108,6.0,32,9594,5,8,7.1,No,Former,Non-Diabetic
+P0320,19,Male,Office Worker,39.9,100,81,63,9.3,9,13175,5,6,7.0,No,Never,Pre-Diabetic
+P0321,18,Male,Healthcare,32.9,148,95,55,5.6,79,8989,9,2,8.9,Yes,Never,Diabetic
+P0322,65,Male,Retired,25.7,126,83,88,4.4,63,13696,1,1,6.3,Yes,Never,Diabetic
+P0323,29,Male,Healthcare,15.0,76,72,85,6.1,63,7255,5,6,8.1,No,Never,Non-Diabetic
+P0324,22,Male,Healthcare,40.1,117,85,106,4.0,61,8441,7,7,7.1,Yes,Former,Pre-Diabetic
+P0325,54,Male,Manual Labor,19.9,124,74,72,5.7,67,12670,6,10,4.9,No,Never,Non-Diabetic
+P0326,49,Male,Retired,18.5,144,71,10,5.8,90,12636,6,5,5.8,No,Never,Pre-Diabetic
+P0327,72,Male,Student,33.1,157,66,65,6.8,91,5692,7,10,6.1,Yes,Never,Diabetic
+P0328,26,Male,Student,40.9,79,58,120,7.0,42,14350,6,8,8.1,Yes,Never,Diabetic
+P0329,58,Male,Retired,35.1,85,75,71,5.2,79,5419,5,9,8.3,No,Never,Pre-Diabetic
+P0330,52,Female,Student,30.6,72,81,73,5.6,58,8960,10,4,7.2,No,Former,Non-Diabetic
+P0331,36,Female,Office Worker,30.8,102,78,129,4.9,51,7078,5,7,6.2,No,Former,Non-Diabetic
+P0332,65,Male,Student,32.2,123,75,52,4.4,96,12231,9,8,5.7,No,Current,Pre-Diabetic
+P0333,33,Female,Office Worker,31.7,139,68,15,6.2,111,2437,8,6,8.2,No,Current,Pre-Diabetic
+P0334,20,Female,Retired,29.0,107,87,77,4.3,18,9620,10,2,5.3,Yes,Former,Non-Diabetic
+P0335,37,Male,Student,28.1,100,64,63,5.3,20,11874,4,7,6.7,No,Former,Non-Diabetic
+P0336,41,Male,Student,27.2,114,89,41,4.6,21,11969,4,9,9.6,No,Current,Non-Diabetic
+P0337,71,Male,Business,23.4,84,67,77,6.5,8,8032,10,5,6.2,No,Never,Pre-Diabetic
+P0338,73,Female,Office Worker,26.0,172,70,107,8.0,8,14372,5,2,5.3,No,Never,Diabetic
+P0339,50,Female,Office Worker,18.2,61,62,84,4.2,72,6731,3,4,4.7,No,Never,Non-Diabetic
+P0340,41,Male,Healthcare,27.0,115,73,98,4.0,26,4378,8,3,9.7,No,Former,Non-Diabetic
+P0341,69,Male,Manual Labor,22.1,170,91,166,5.7,16,14665,7,4,7.2,Yes,Former,Diabetic
+P0342,28,Male,Student,21.4,110,86,69,5.8,43,9584,5,10,5.8,No,Never,Non-Diabetic
+P0343,66,Female,Business,28.5,104,91,97,6.1,44,7347,10,7,6.6,Yes,Never,Non-Diabetic
+P0344,25,Female,Manual Labor,35.2,99,86,62,5.3,7,7401,3,10,6.0,Yes,Never,Diabetic
+P0345,53,Female,Business,32.6,104,66,46,5.6,79,7629,5,8,4.6,No,Never,Pre-Diabetic
+P0346,55,Female,Manual Labor,18.9,151,76,58,6.2,17,14828,3,1,7.7,Yes,Never,Diabetic
+P0347,57,Male,Student,22.1,60,70,63,7.0,32,5541,10,8,6.8,No,Never,Pre-Diabetic
+P0348,37,Male,Business,32.7,156,95,101,4.0,0,8876,5,5,7.6,No,Never,Pre-Diabetic
+P0349,52,Male,Office Worker,22.1,67,65,190,5.4,75,14491,1,7,6.8,Yes,Current,Pre-Diabetic
+P0350,65,Male,Healthcare,26.3,102,90,52,6.1,5,14311,6,1,7.0,No,Current,Non-Diabetic
+P0351,42,Female,Business,30.5,97,90,66,4.7,40,9533,10,2,4.1,No,Current,Non-Diabetic
+P0352,52,Female,Retired,22.2,127,101,82,7.9,54,9324,4,1,7.9,No,Former,Diabetic
+P0353,42,Male,Student,28.1,62,75,102,5.0,4,1264,4,5,5.5,No,Former,Non-Diabetic
+P0354,46,Male,Student,20.2,123,88,96,5.8,58,13380,8,6,5.8,No,Former,Non-Diabetic
+P0355,35,Female,Retired,24.2,170,107,142,6.5,79,10877,2,10,6.2,Yes,Former,Diabetic
+P0356,63,Male,Manual Labor,29.3,69,72,10,5.1,17,2434,4,9,4.3,Yes,Former,Pre-Diabetic
+P0357,35,Female,Healthcare,18.7,115,61,10,4.0,48,6327,2,8,6.1,No,Never,Non-Diabetic
+P0358,19,Male,Manual Labor,29.9,90,57,62,5.3,81,6097,1,7,6.0,No,Never,Non-Diabetic
+P0359,71,Male,Retired,27.4,122,88,134,7.0,64,2660,10,5,6.3,Yes,Former,Pre-Diabetic
+P0360,52,Male,Retired,30.5,110,57,14,5.4,82,13009,3,3,4.8,No,Never,Pre-Diabetic
+P0361,33,Male,Healthcare,28.7,90,75,10,4.8,53,6692,8,9,7.9,No,Never,Non-Diabetic
+P0362,58,Male,Retired,35.0,124,85,110,6.9,60,3354,6,5,7.3,No,Never,Pre-Diabetic
+P0363,53,Male,Retired,28.2,164,82,95,5.4,7,9457,7,3,5.8,No,Never,Pre-Diabetic
+P0364,50,Male,Business,25.1,104,85,35,5.2,2,13933,2,3,6.1,No,Current,Non-Diabetic
+P0365,21,Female,Healthcare,28.2,131,82,40,6.0,24,7461,6,3,7.8,No,Never,Pre-Diabetic
+P0366,50,Female,Student,30.5,71,95,41,6.7,68,10328,8,6,6.5,No,Never,Pre-Diabetic
+P0367,31,Female,Manual Labor,27.8,81,68,89,8.7,54,8044,8,1,5.3,No,Never,Non-Diabetic
+P0368,38,Female,Student,27.7,124,71,56,6.8,39,6497,4,4,6.7,No,Current,Non-Diabetic
+P0369,65,Female,Student,23.6,154,70,107,7.2,82,5549,6,8,5.5,No,Former,Diabetic
+P0370,37,Male,Business,23.9,120,89,10,5.2,81,7334,5,3,6.0,No,Former,Non-Diabetic
+P0371,73,Male,Manual Labor,19.8,100,90,46,4.6,49,7010,9,5,6.7,Yes,Current,Non-Diabetic
+P0372,25,Female,Student,37.1,109,85,34,5.9,116,14751,8,2,8.1,Yes,Never,Pre-Diabetic
+P0373,24,Male,Healthcare,20.7,72,94,73,5.9,94,14498,2,2,9.2,No,Never,Non-Diabetic
+P0374,20,Female,Manual Labor,23.7,128,65,60,4.5,32,5926,7,7,8.4,Yes,Never,Pre-Diabetic
+P0375,34,Female,Office Worker,23.5,136,100,120,5.6,110,10582,7,10,6.7,Yes,Former,Pre-Diabetic
+P0376,50,Male,Business,32.4,96,98,10,6.3,17,10304,1,3,9.5,Yes,Former,Diabetic
+P0377,65,Male,Student,25.9,95,88,87,6.2,56,11426,1,5,7.5,No,Never,Non-Diabetic
+P0378,29,Male,Retired,34.4,117,101,110,6.4,102,12058,4,3,5.6,Yes,Never,Pre-Diabetic
+P0379,68,Female,Manual Labor,23.8,96,60,168,6.1,15,7065,5,6,6.9,Yes,Never,Pre-Diabetic
+P0380,39,Male,Office Worker,29.0,108,73,63,5.2,79,12260,4,10,6.0,No,Former,Non-Diabetic
+P0381,72,Female,Retired,22.9,172,71,99,5.2,110,3179,7,3,5.3,No,Never,Pre-Diabetic
+P0382,39,Female,Office Worker,39.3,102,88,10,4.4,37,5967,3,8,5.4,No,Never,Pre-Diabetic
+P0383,63,Female,Student,21.0,99,67,10,7.9,40,1634,7,2,6.6,Yes,Never,Pre-Diabetic
+P0384,47,Male,Retired,29.2,90,89,123,5.8,6,4631,8,3,7.7,No,Former,Non-Diabetic
+P0385,55,Male,Student,31.0,132,96,84,5.5,77,10591,6,8,8.1,No,Former,Diabetic
+P0386,55,Female,Retired,29.8,104,88,138,4.7,106,13978,6,8,5.3,No,Never,Non-Diabetic
+P0387,62,Male,Manual Labor,26.5,90,83,23,9.3,52,11931,8,1,6.4,Yes,Former,Pre-Diabetic
+P0388,68,Male,Healthcare,26.8,149,68,108,4.5,62,12362,8,8,7.4,No,Never,Pre-Diabetic
+P0389,71,Male,Healthcare,27.7,152,69,169,5.3,111,11057,7,10,7.0,No,Current,Pre-Diabetic
+P0390,25,Female,Office Worker,26.7,91,94,103,6.3,88,14345,6,2,7.6,No,Never,Non-Diabetic
+P0391,44,Female,Business,32.8,60,89,97,6.5,31,11147,6,7,6.3,No,Former,Pre-Diabetic
+P0392,44,Male,Retired,39.7,140,79,85,6.9,37,5677,10,6,8.3,No,Never,Diabetic
+P0393,51,Female,Student,24.4,89,74,14,8.0,21,3218,6,2,6.8,No,Never,Pre-Diabetic
+P0394,38,Male,Business,20.0,133,55,146,6.4,15,2389,8,5,7.7,No,Former,Pre-Diabetic
+P0395,47,Male,Manual Labor,27.0,60,67,57,4.5,51,14071,1,7,6.3,Yes,Never,Pre-Diabetic
+P0396,50,Male,Manual Labor,41.7,136,102,107,5.5,28,12322,5,8,6.9,No,Never,Diabetic
+P0397,45,Male,Manual Labor,23.1,73,64,14,6.2,15,5276,3,3,4.9,No,Never,Non-Diabetic
+P0398,64,Female,Healthcare,36.5,131,82,31,8.3,75,13306,8,1,5.8,No,Never,Diabetic
+P0399,50,Female,Student,36.7,110,92,149,4.1,16,2249,6,7,6.6,Yes,Never,Pre-Diabetic
+P0400,22,Female,Manual Labor,24.5,81,64,69,7.2,100,8640,2,5,6.9,Yes,Never,Pre-Diabetic
+P0401,65,Male,Manual Labor,30.6,97,82,150,6.0,63,12358,7,5,10.0,No,Former,Non-Diabetic
+P0402,36,Male,Office Worker,36.5,130,91,81,6.8,90,6712,7,7,6.3,No,Former,Diabetic
+P0403,21,Male,Retired,25.4,113,80,10,5.7,88,2245,5,1,5.1,No,Never,Non-Diabetic
+P0404,52,Female,Retired,26.4,127,114,125,4.8,12,14926,8,8,8.8,No,Former,Pre-Diabetic
+P0405,66,Male,Retired,24.3,169,59,58,6.7,71,9245,5,10,8.1,Yes,Current,Diabetic
+P0406,34,Female,Business,21.9,63,92,116,6.6,55,12102,1,5,5.4,No,Never,Pre-Diabetic
+P0407,61,Female,Office Worker,23.9,158,77,86,7.0,4,14714,9,8,7.4,No,Never,Diabetic
+P0408,45,Female,Healthcare,20.8,113,89,15,5.8,11,11588,4,10,7.8,No,Former,Non-Diabetic
+P0409,47,Female,Business,27.7,83,85,92,5.1,40,1442,2,10,7.0,Yes,Former,Pre-Diabetic
+P0410,46,Female,Office Worker,23.3,70,71,183,4.0,2,7976,4,5,7.2,No,Never,Non-Diabetic
+P0411,63,Female,Manual Labor,28.8,104,82,107,6.8,98,5675,9,7,6.0,No,Never,Pre-Diabetic
+P0412,70,Male,Student,18.9,137,57,82,6.3,32,12803,2,10,7.4,No,Never,Pre-Diabetic
+P0413,23,Male,Business,29.3,106,87,133,4.6,85,8953,4,3,6.2,No,Current,Non-Diabetic
+P0414,52,Female,Business,32.1,155,83,94,5.2,49,5377,2,2,3.6,Yes,Never,Diabetic
+P0415,58,Female,Manual Labor,16.5,66,87,94,5.2,55,11599,5,6,7.0,Yes,Current,Non-Diabetic
+P0416,54,Male,Manual Labor,29.6,109,92,35,4.0,107,8058,3,5,4.8,No,Never,Non-Diabetic
+P0417,41,Female,Student,34.3,72,84,95,4.8,8,1822,10,9,8.0,No,Never,Pre-Diabetic
+P0418,46,Female,Retired,20.8,120,81,131,4.4,104,12894,2,10,5.4,Yes,Never,Pre-Diabetic
+P0419,66,Male,Business,36.7,136,69,47,5.3,81,3939,9,4,3.9,No,Former,Pre-Diabetic
+P0420,63,Female,Office Worker,29.8,97,71,149,4.9,49,8096,5,3,4.7,No,Never,Non-Diabetic
+P0421,70,Female,Healthcare,23.6,60,94,80,4.0,28,6765,10,9,6.8,No,Never,Non-Diabetic
+P0422,48,Female,Manual Labor,27.2,115,97,45,8.2,38,13928,5,8,7.0,Yes,Current,Diabetic
+P0423,52,Male,Manual Labor,30.6,123,77,129,7.3,90,2031,1,6,5.1,No,Current,Diabetic
+P0424,50,Male,Healthcare,27.9,122,80,72,4.9,99,11208,6,1,5.5,Yes,Never,Non-Diabetic
+P0425,69,Male,Office Worker,30.5,147,69,119,6.1,44,1562,7,10,6.8,Yes,Never,Diabetic
+P0426,38,Female,Manual Labor,22.4,77,94,71,6.3,16,11730,1,1,8.0,Yes,Former,Pre-Diabetic
+P0427,49,Female,Healthcare,28.4,130,87,82,7.2,55,1340,9,6,5.3,No,Former,Diabetic
+P0428,40,Male,Manual Labor,19.7,145,103,107,4.8,97,5567,8,3,7.3,Yes,Never,Pre-Diabetic
+P0429,50,Female,Retired,26.9,60,69,98,7.1,45,14998,8,3,4.7,No,Current,Pre-Diabetic
+P0430,20,Female,Retired,22.5,119,75,10,5.1,66,8862,7,6,7.2,No,Never,Non-Diabetic
+P0431,35,Female,Manual Labor,23.5,94,82,34,4.2,68,12967,5,3,7.7,No,Former,Non-Diabetic
+P0432,42,Female,Manual Labor,34.3,107,87,126,6.7,13,3296,3,10,7.4,No,Never,Diabetic
+P0433,59,Female,Retired,33.5,120,77,79,7.3,66,1234,9,6,8.0,No,Former,Pre-Diabetic
+P0434,48,Male,Manual Labor,30.9,95,69,61,8.9,22,6202,7,5,7.9,No,Never,Diabetic
+P0435,71,Female,Office Worker,21.5,89,90,23,4.4,102,10308,10,4,9.0,No,Former,Non-Diabetic
+P0436,20,Male,Office Worker,25.8,111,88,36,6.6,93,11100,10,8,6.9,No,Current,Pre-Diabetic
+P0437,57,Female,Student,34.2,77,69,10,5.3,113,10609,8,2,9.0,Yes,Never,Pre-Diabetic
+P0438,63,Male,Office Worker,28.3,77,96,80,6.7,108,14111,6,7,5.7,Yes,Never,Pre-Diabetic
+P0439,41,Female,Business,40.3,130,94,58,4.0,60,2291,5,4,6.6,No,Never,Pre-Diabetic
+P0440,67,Male,Business,29.7,75,81,41,4.3,22,12680,8,2,6.7,No,Current,Non-Diabetic
+P0441,49,Female,Business,28.6,129,80,81,4.9,26,5727,3,7,5.5,No,Current,Pre-Diabetic
+P0442,64,Male,Manual Labor,25.8,123,86,101,5.9,53,12846,7,1,4.0,No,Former,Non-Diabetic
+P0443,39,Female,Manual Labor,28.2,60,69,179,5.0,9,9720,2,4,7.8,No,Never,Non-Diabetic
+P0444,40,Male,Healthcare,26.7,89,80,16,6.6,88,12516,3,9,5.7,No,Current,Pre-Diabetic
+P0445,19,Female,Business,31.4,145,54,137,7.0,76,11172,2,4,6.3,Yes,Never,Diabetic
+P0446,44,Male,Business,32.8,80,90,128,6.5,15,3939,5,3,8.7,No,Never,Pre-Diabetic
+P0447,59,Male,Office Worker,23.2,96,61,49,7.7,40,6435,7,10,7.5,No,Never,Pre-Diabetic
+P0448,19,Female,Retired,20.2,123,98,94,6.3,97,7981,10,10,8.9,No,Never,Non-Diabetic
+P0449,43,Female,Retired,17.4,133,76,64,4.3,54,6392,10,2,6.9,No,Current,Non-Diabetic
+P0450,34,Male,Student,30.3,102,77,93,7.4,100,10521,1,3,7.5,No,Former,Pre-Diabetic
+P0451,57,Female,Healthcare,21.4,92,72,152,5.1,60,8972,10,1,6.5,No,Never,Non-Diabetic
+P0452,50,Male,Retired,15.7,152,76,112,6.9,85,2233,9,10,5.8,No,Never,Diabetic
+P0453,26,Male,Student,29.6,162,97,107,7.7,80,10945,1,8,7.5,No,Never,Diabetic
+P0454,60,Male,Office Worker,41.2,139,50,65,6.3,86,3800,1,1,6.3,No,Former,Diabetic
+P0455,71,Female,Healthcare,27.5,112,95,18,4.0,117,12125,10,3,7.6,No,Never,Non-Diabetic
+P0456,65,Male,Healthcare,32.1,85,84,75,4.7,99,11951,8,3,6.1,No,Never,Non-Diabetic
+P0457,56,Male,Business,28.0,85,65,139,7.4,48,3775,6,2,6.6,Yes,Former,Pre-Diabetic
+P0458,46,Female,Manual Labor,27.0,125,67,16,5.6,72,7044,6,5,6.7,No,Current,Non-Diabetic
+P0459,59,Female,Business,32.6,122,100,37,5.9,51,4487,9,10,8.1,No,Current,Pre-Diabetic
+P0460,72,Female,Office Worker,25.9,152,68,90,6.7,1,8383,4,3,6.3,No,Current,Diabetic
+P0461,43,Female,Business,29.0,129,66,40,6.6,95,4850,8,3,8.2,No,Former,Pre-Diabetic
+P0462,52,Male,Healthcare,29.3,64,93,49,6.1,119,11719,4,8,5.7,No,Never,Non-Diabetic
+P0463,67,Male,Business,23.8,141,84,65,5.5,49,5997,2,4,7.1,No,Current,Pre-Diabetic
+P0464,42,Male,Student,33.0,80,68,23,5.4,116,1890,8,4,6.0,No,Never,Non-Diabetic
+P0465,41,Male,Business,26.5,98,82,41,6.8,85,14858,7,3,8.1,No,Former,Non-Diabetic
+P0466,30,Female,Retired,23.3,117,67,116,6.5,42,6920,4,1,5.8,No,Never,Non-Diabetic
+P0467,24,Male,Office Worker,30.5,169,93,26,5.5,76,11257,9,8,5.9,No,Current,Pre-Diabetic
+P0468,74,Male,Office Worker,22.6,203,92,13,7.1,7,2188,9,1,5.3,No,Never,Diabetic
+P0469,53,Female,Healthcare,27.7,128,86,56,5.6,58,6644,8,7,6.9,No,Never,Pre-Diabetic
+P0470,62,Male,Business,27.4,104,84,117,4.8,64,13489,1,5,7.5,No,Former,Non-Diabetic
+P0471,37,Male,Healthcare,33.5,126,101,76,4.9,80,1740,7,4,7.4,No,Never,Pre-Diabetic
+P0472,18,Male,Healthcare,30.1,136,79,64,4.6,11,2369,5,4,6.6,Yes,Current,Diabetic
+P0473,25,Male,Student,27.4,100,65,86,5.5,3,10581,7,8,6.0,Yes,Never,Pre-Diabetic
+P0474,63,Male,Manual Labor,32.0,163,85,10,7.3,116,3000,9,6,6.5,Yes,Former,Diabetic
+P0475,33,Male,Healthcare,35.1,116,105,107,4.8,76,2471,2,1,6.5,No,Current,Non-Diabetic
+P0476,31,Female,Manual Labor,30.6,124,67,102,6.0,94,2536,4,10,7.1,Yes,Former,Pre-Diabetic
+P0477,29,Female,Manual Labor,27.6,129,75,66,5.0,40,1318,4,8,7.0,Yes,Never,Pre-Diabetic
+P0478,68,Male,Office Worker,20.3,122,84,130,5.5,6,11456,2,2,8.9,Yes,Never,Pre-Diabetic
+P0479,40,Male,Retired,21.6,135,79,34,4.0,86,6153,3,6,6.8,No,Never,Pre-Diabetic
+P0480,32,Female,Retired,25.8,91,68,135,5.5,87,2894,8,9,7.2,Yes,Current,Non-Diabetic
+P0481,45,Male,Business,24.1,93,93,91,5.6,68,12903,9,1,6.9,No,Former,Non-Diabetic
+P0482,51,Male,Student,26.5,76,107,69,6.4,68,14011,6,6,6.4,Yes,Current,Non-Diabetic
+P0483,19,Male,Student,27.8,123,82,84,6.1,80,12014,10,8,7.2,No,Never,Non-Diabetic
+P0484,49,Female,Retired,30.4,133,69,80,4.4,29,8991,2,10,6.3,No,Never,Diabetic
+P0485,40,Male,Business,27.1,123,61,139,7.1,72,14988,2,2,6.7,No,Never,Pre-Diabetic
+P0486,39,Female,Retired,30.2,160,83,36,6.1,5,13700,7,5,8.2,No,Former,Pre-Diabetic
+P0487,68,Male,Business,27.9,109,93,50,6.0,88,10467,8,6,6.2,No,Never,Non-Diabetic
+P0488,42,Female,Business,16.6,130,85,131,5.8,18,12275,8,5,7.3,No,Never,Pre-Diabetic
+P0489,39,Female,Business,22.3,77,79,58,5.2,79,9592,6,3,3.8,No,Former,Non-Diabetic
+P0490,39,Male,Business,26.7,98,72,125,6.1,84,6935,10,4,6.6,No,Never,Non-Diabetic
+P0491,66,Female,Office Worker,20.8,130,66,161,6.4,65,1723,8,7,6.2,Yes,Former,Pre-Diabetic
+P0492,69,Male,Office Worker,30.8,135,90,66,4.0,9,3329,1,4,6.9,No,Never,Diabetic
+P0493,59,Female,Retired,35.9,101,90,115,5.2,15,10327,9,9,6.5,Yes,Never,Diabetic
+P0494,23,Male,Business,34.2,107,61,33,5.5,36,3770,1,10,7.0,No,Never,Pre-Diabetic
+P0495,32,Male,Healthcare,26.3,64,99,118,6.1,78,8545,3,2,6.3,No,Current,Non-Diabetic
+P0496,71,Female,Business,35.7,99,86,93,7.2,76,5846,9,5,7.3,No,Never,Pre-Diabetic
+P0497,60,Male,Healthcare,28.3,136,96,106,4.9,76,1267,5,8,4.7,No,Never,Pre-Diabetic
+P0498,54,Male,Office Worker,25.6,127,63,55,5.2,31,14628,9,5,6.9,No,Never,Pre-Diabetic
+P0499,50,Female,Business,24.1,125,63,10,5.2,108,1569,9,10,5.7,No,Never,Non-Diabetic
+P0500,25,Male,Manual Labor,25.8,111,78,107,4.8,46,11748,6,8,8.2,No,Current,Non-Diabetic
+P0501,70,Male,Retired,25.4,110,86,10,5.4,109,2973,1,8,5.7,Yes,Never,Pre-Diabetic
+P0502,61,Female,Business,28.4,90,101,70,6.7,71,9737,10,9,8.0,No,Current,Pre-Diabetic
+P0503,61,Female,Student,28.4,130,88,127,4.5,42,3822,7,10,6.8,No,Never,Pre-Diabetic
+P0504,22,Male,Healthcare,27.5,122,77,93,6.3,81,5460,6,6,4.6,No,Current,Non-Diabetic
+P0505,56,Male,Business,29.9,124,67,172,4.0,119,13834,9,4,5.7,No,Former,Non-Diabetic
+P0506,21,Female,Manual Labor,34.0,94,94,131,5.1,35,1270,7,3,7.8,Yes,Former,Pre-Diabetic
+P0507,23,Female,Healthcare,32.7,60,68,55,5.4,25,8641,4,5,7.7,Yes,Former,Pre-Diabetic
+P0508,62,Male,Manual Labor,19.3,142,99,86,7.8,9,9930,7,6,5.2,No,Never,Diabetic
+P0509,49,Female,Retired,15.0,95,76,82,5.5,30,7680,2,3,8.7,No,Former,Non-Diabetic
+P0510,69,Male,Retired,32.6,84,99,13,4.0,96,2257,6,2,6.8,No,Never,Non-Diabetic
+P0511,47,Male,Retired,20.0,130,88,42,4.0,28,9250,6,7,7.9,No,Never,Pre-Diabetic
+P0512,64,Male,Office Worker,26.3,98,78,59,5.8,4,6370,2,5,5.3,No,Former,Non-Diabetic
+P0513,52,Male,Manual Labor,21.1,141,73,10,6.5,76,13373,4,9,6.3,Yes,Never,Diabetic
+P0514,72,Male,Business,17.6,128,75,87,6.3,0,5858,8,3,7.3,Yes,Current,Diabetic
+P0515,57,Female,Student,30.5,130,85,73,6.0,86,9581,8,8,6.4,Yes,Never,Diabetic
+P0516,69,Female,Student,31.7,69,80,10,7.2,103,14491,8,6,3.3,No,Never,Pre-Diabetic
+P0517,33,Female,Retired,24.3,146,72,103,5.2,2,9910,8,4,6.6,Yes,Current,Pre-Diabetic
+P0518,30,Female,Student,15.0,117,78,117,6.9,66,7999,1,9,4.4,No,Former,Pre-Diabetic
+P0519,67,Male,Healthcare,24.5,98,80,95,4.0,70,13436,2,5,5.5,No,Former,Non-Diabetic
+P0520,59,Male,Manual Labor,29.7,114,54,70,4.7,99,13870,4,10,5.1,Yes,Former,Pre-Diabetic
+P0521,47,Male,Manual Labor,19.4,60,85,111,4.0,34,1120,9,6,8.2,Yes,Current,Non-Diabetic
+P0522,36,Male,Manual Labor,28.5,122,68,115,5.5,14,7908,3,9,8.5,Yes,Never,Pre-Diabetic
+P0523,34,Female,Healthcare,27.4,79,66,98,5.7,103,11844,6,7,7.2,No,Former,Non-Diabetic
+P0524,73,Male,Business,30.7,69,59,47,5.9,66,3303,7,5,6.5,No,Never,Non-Diabetic
+P0525,36,Male,Office Worker,28.2,64,58,97,5.9,92,5861,8,2,6.8,Yes,Never,Non-Diabetic
+P0526,45,Female,Healthcare,22.1,143,63,138,4.7,29,3911,7,4,8.2,No,Never,Pre-Diabetic
+P0527,72,Female,Manual Labor,34.1,91,71,58,5.6,102,9991,3,2,4.4,No,Never,Pre-Diabetic
+P0528,43,Female,Manual Labor,26.6,156,103,179,4.0,81,12572,6,3,5.5,No,Former,Non-Diabetic
+P0529,54,Female,Manual Labor,27.3,93,73,61,7.4,74,11298,5,10,8.0,No,Current,Pre-Diabetic
+P0530,43,Male,Business,22.4,60,82,86,5.4,42,14309,10,3,8.3,No,Former,Non-Diabetic
+P0531,70,Male,Student,25.1,76,84,54,5.2,112,8236,4,4,7.5,No,Former,Non-Diabetic
+P0532,40,Female,Office Worker,22.6,147,81,95,7.7,59,6565,1,6,5.5,No,Never,Diabetic
+P0533,26,Male,Healthcare,26.5,105,79,10,4.3,101,7531,7,3,8.0,No,Never,Non-Diabetic
+P0534,29,Male,Manual Labor,36.9,93,65,60,4.4,39,2109,8,10,8.4,No,Never,Non-Diabetic
+P0535,70,Male,Retired,20.0,114,97,35,4.5,64,7929,2,1,7.7,No,Former,Non-Diabetic
+P0536,18,Female,Office Worker,18.6,125,101,91,5.7,28,2250,7,1,3.8,No,Never,Non-Diabetic
+P0537,18,Male,Retired,35.6,143,59,129,6.3,73,11832,6,9,6.9,No,Never,Pre-Diabetic
+P0538,64,Female,Office Worker,26.3,153,67,114,6.7,91,9177,5,9,7.5,No,Current,Diabetic
+P0539,51,Male,Manual Labor,23.8,99,76,10,8.9,94,2649,4,5,6.2,Yes,Former,Pre-Diabetic
+P0540,49,Male,Office Worker,33.2,70,68,176,4.0,18,8351,2,9,7.0,Yes,Former,Diabetic
+P0541,71,Male,Office Worker,24.2,97,86,98,6.5,2,6911,10,7,6.2,Yes,Former,Diabetic
+P0542,65,Female,Manual Labor,37.5,117,71,50,5.1,35,10537,6,9,5.8,No,Never,Pre-Diabetic
+P0543,42,Male,Business,31.2,81,105,92,5.1,42,3956,5,7,8.6,No,Never,Non-Diabetic
+P0544,57,Female,Retired,24.8,81,94,92,5.1,14,14629,2,9,7.1,Yes,Current,Pre-Diabetic
+P0545,62,Female,Business,39.4,120,82,54,4.7,96,11638,10,2,5.5,Yes,Former,Pre-Diabetic
+P0546,70,Female,Retired,24.2,108,92,93,7.8,40,6828,7,8,5.1,Yes,Former,Diabetic
+P0547,18,Male,Student,31.6,110,93,57,6.8,106,5994,6,7,5.8,Yes,Never,Diabetic
+P0548,33,Male,Retired,29.1,87,73,66,5.8,114,12556,9,6,5.8,Yes,Former,Non-Diabetic
+P0549,56,Male,Retired,34.7,103,70,54,7.4,108,7436,10,5,7.0,No,Never,Pre-Diabetic
+P0550,22,Male,Office Worker,36.1,82,80,20,4.0,89,9676,5,4,7.4,Yes,Never,Pre-Diabetic
+P0551,39,Female,Student,27.7,136,90,91,4.2,79,8614,9,7,7.4,Yes,Never,Pre-Diabetic
+P0552,46,Female,Manual Labor,23.4,141,81,111,4.0,35,9994,9,3,5.9,No,Never,Pre-Diabetic
+P0553,72,Female,Manual Labor,30.0,60,61,108,5.0,96,2715,1,8,7.9,No,Never,Non-Diabetic
+P0554,20,Male,Healthcare,23.8,82,70,121,6.0,83,9150,5,2,8.3,Yes,Never,Non-Diabetic
+P0555,29,Female,Student,38.6,65,79,99,5.9,76,11107,9,1,6.5,Yes,Former,Pre-Diabetic
+P0556,43,Male,Office Worker,28.3,90,79,61,6.0,32,4483,7,2,5.6,No,Former,Non-Diabetic
+P0557,33,Female,Healthcare,25.5,107,103,122,4.1,4,8675,6,9,6.9,No,Never,Non-Diabetic
+P0558,68,Male,Healthcare,28.5,66,63,23,6.8,100,2757,6,5,9.4,Yes,Never,Pre-Diabetic
+P0559,54,Male,Manual Labor,20.1,82,86,44,6.1,77,2809,7,8,5.5,Yes,Current,Pre-Diabetic
+P0560,39,Female,Retired,22.2,79,97,41,6.7,90,6539,1,3,6.2,Yes,Never,Pre-Diabetic
+P0561,74,Female,Office Worker,34.1,116,107,133,4.0,86,7048,4,7,6.9,No,Never,Non-Diabetic
+P0562,46,Female,Student,23.9,112,75,127,6.2,13,12199,1,2,7.4,No,Former,Non-Diabetic
+P0563,31,Female,Healthcare,21.7,88,85,106,4.4,103,12417,6,8,4.4,No,Never,Non-Diabetic
+P0564,45,Male,Office Worker,30.5,115,86,133,5.3,67,12687,4,7,8.4,No,Former,Non-Diabetic
+P0565,22,Female,Manual Labor,34.0,93,82,45,6.4,102,11512,1,5,8.4,No,Former,Non-Diabetic
+P0566,64,Female,Healthcare,31.5,101,78,100,5.9,115,10862,9,4,6.3,No,Current,Non-Diabetic
+P0567,66,Female,Healthcare,33.0,160,85,79,4.8,82,13807,4,1,10.0,No,Current,Pre-Diabetic
+P0568,47,Male,Business,23.3,150,50,123,5.8,46,2151,6,5,8.3,Yes,Current,Pre-Diabetic
+P0569,63,Male,Manual Labor,19.7,71,88,79,4.0,53,6492,7,9,8.2,No,Never,Non-Diabetic
+P0570,69,Female,Business,35.8,134,81,67,7.2,3,7711,8,10,8.2,No,Current,Diabetic
+P0571,22,Male,Manual Labor,25.7,134,77,109,5.6,93,7302,9,4,8.2,No,Never,Non-Diabetic
+P0572,29,Female,Manual Labor,26.1,75,104,124,7.1,82,5747,9,9,6.8,No,Former,Pre-Diabetic
+P0573,33,Male,Business,34.8,134,71,54,5.2,94,11415,8,2,6.7,No,Former,Pre-Diabetic
+P0574,43,Male,Office Worker,30.6,156,75,82,5.2,94,11859,10,4,5.7,No,Never,Pre-Diabetic
+P0575,43,Male,Office Worker,30.0,76,103,37,4.9,8,9402,3,9,6.1,Yes,Former,Pre-Diabetic
+P0576,65,Male,Office Worker,39.4,82,70,10,6.9,52,11686,2,4,6.4,No,Never,Diabetic
+P0577,38,Female,Retired,24.0,140,73,94,4.9,76,5681,5,5,6.9,No,Never,Non-Diabetic
+P0578,56,Female,Healthcare,32.6,118,78,112,6.6,77,13454,1,8,8.7,No,Current,Diabetic
+P0579,53,Female,Office Worker,27.8,126,90,96,5.3,118,3507,3,1,4.3,Yes,Never,Diabetic
+P0580,50,Male,Retired,29.0,120,82,10,4.0,59,3963,1,1,8.4,Yes,Never,Pre-Diabetic
+P0581,47,Female,Healthcare,35.9,121,64,69,5.1,45,4428,3,9,5.6,No,Never,Pre-Diabetic
+P0582,54,Female,Office Worker,30.3,70,73,10,4.4,53,12567,4,9,6.7,No,Current,Pre-Diabetic
+P0583,40,Female,Manual Labor,30.5,141,72,146,5.8,73,14544,7,4,5.9,No,Never,Pre-Diabetic
+P0584,27,Male,Student,33.4,145,79,36,4.4,111,8494,5,2,9.0,No,Never,Pre-Diabetic
+P0585,71,Male,Office Worker,25.5,103,85,141,6.9,94,4955,5,9,6.2,No,Current,Pre-Diabetic
+P0586,22,Male,Student,22.9,108,85,127,5.7,36,14493,1,4,7.4,No,Never,Non-Diabetic
+P0587,53,Female,Office Worker,21.8,64,58,44,5.6,22,4705,8,6,7.5,Yes,Never,Pre-Diabetic
+P0588,51,Female,Manual Labor,16.7,125,92,34,6.6,26,12597,4,1,5.4,Yes,Former,Diabetic
+P0589,69,Female,Student,38.8,127,83,100,7.0,69,5038,10,9,6.7,No,Never,Diabetic
+P0590,48,Male,Retired,21.4,108,96,47,5.8,89,10244,5,5,8.2,No,Current,Non-Diabetic
+P0591,27,Male,Manual Labor,26.3,143,85,89,4.9,65,1713,2,3,5.8,No,Never,Pre-Diabetic
+P0592,36,Female,Student,26.0,99,93,63,4.0,108,8260,1,4,7.8,No,Current,Non-Diabetic
+P0593,49,Male,Student,29.2,126,85,10,5.0,60,12080,9,1,6.4,Yes,Current,Pre-Diabetic
+P0594,18,Male,Business,32.0,79,96,10,5.1,76,8011,2,9,8.2,No,Never,Pre-Diabetic
+P0595,73,Male,Business,32.2,109,86,95,5.9,50,9879,6,8,8.9,No,Never,Pre-Diabetic
+P0596,22,Male,Manual Labor,24.3,104,78,59,5.4,49,9521,1,4,4.4,No,Current,Non-Diabetic
+P0597,62,Female,Manual Labor,26.6,116,107,60,6.6,18,2746,1,2,5.2,Yes,Never,Diabetic
+P0598,21,Male,Manual Labor,29.1,98,90,116,5.1,0,2207,9,9,6.3,No,Former,Non-Diabetic
+P0599,33,Male,Healthcare,26.1,106,86,137,5.7,39,11334,4,4,8.6,No,Former,Non-Diabetic
+P0600,41,Male,Retired,36.3,134,64,72,7.2,31,1784,9,9,7.4,No,Former,Diabetic
+P0601,33,Male,Office Worker,30.2,96,64,69,6.2,21,3696,5,10,5.3,No,Current,Pre-Diabetic
+P0602,72,Female,Business,31.5,61,83,107,5.7,111,13012,7,3,7.6,Yes,Never,Pre-Diabetic
+P0603,19,Female,Student,31.1,162,81,23,5.1,92,8073,1,7,5.7,Yes,Never,Diabetic
+P0604,66,Male,Business,34.0,151,72,95,5.0,65,6036,6,7,7.8,Yes,Current,Diabetic
+P0605,45,Male,Office Worker,28.5,71,81,109,4.8,39,8127,8,10,7.4,No,Current,Non-Diabetic
+P0606,49,Male,Manual Labor,20.4,130,99,115,5.2,37,14576,1,4,5.7,No,Former,Pre-Diabetic
+P0607,44,Male,Business,29.7,94,88,10,6.7,47,4718,9,2,6.7,No,Current,Non-Diabetic
+P0608,37,Male,Retired,23.9,117,66,50,5.5,54,6775,3,9,8.3,Yes,Former,Pre-Diabetic
+P0609,41,Male,Retired,24.6,118,78,45,4.2,74,8910,1,4,4.5,No,Never,Non-Diabetic
+P0610,29,Female,Healthcare,30.7,102,70,89,7.9,80,3693,1,8,7.2,No,Current,Diabetic
+P0611,67,Male,Business,34.3,86,75,106,6.2,54,1625,6,2,5.5,Yes,Never,Pre-Diabetic
+P0612,52,Female,Manual Labor,27.6,89,75,152,4.1,50,13426,6,8,6.8,No,Never,Non-Diabetic
+P0613,50,Female,Student,29.2,82,74,62,5.3,106,4708,1,10,7.3,Yes,Never,Pre-Diabetic
+P0614,50,Male,Healthcare,36.9,85,64,62,5.9,59,7859,3,5,9.2,Yes,Former,Pre-Diabetic
+P0615,68,Female,Manual Labor,28.8,107,78,136,7.8,7,9953,7,7,6.8,Yes,Current,Diabetic
+P0616,60,Female,Healthcare,41.8,88,73,98,4.5,85,8692,10,7,8.6,No,Never,Non-Diabetic
+P0617,54,Female,Business,30.6,130,50,142,7.0,67,13171,3,9,5.8,No,Never,Diabetic
+P0618,29,Female,Office Worker,17.8,154,104,97,7.5,74,7398,3,3,6.2,Yes,Former,Diabetic
+P0619,20,Female,Business,31.6,92,93,32,5.0,71,8252,3,10,7.5,No,Current,Pre-Diabetic
+P0620,18,Female,Manual Labor,29.6,117,75,25,5.5,8,12721,7,4,7.0,No,Former,Non-Diabetic
+P0621,50,Male,Student,34.6,124,80,15,4.6,89,2555,4,10,6.4,No,Former,Pre-Diabetic
+P0622,57,Female,Student,31.2,124,65,114,5.6,1,12825,4,4,6.4,Yes,Former,Pre-Diabetic
+P0623,27,Female,Manual Labor,26.7,112,100,138,5.8,79,9867,3,10,8.4,No,Never,Non-Diabetic
+P0624,60,Female,Healthcare,20.8,132,102,168,6.6,94,5187,10,5,6.5,No,Never,Diabetic
+P0625,61,Male,Retired,26.4,124,81,122,7.1,69,8767,9,6,5.6,Yes,Never,Pre-Diabetic
+P0626,46,Female,Manual Labor,22.8,72,92,137,4.9,116,14380,2,3,5.8,No,Current,Non-Diabetic
+P0627,30,Male,Business,24.3,136,82,58,4.0,84,1036,4,4,7.6,No,Never,Non-Diabetic
+P0628,29,Female,Student,30.7,136,63,32,5.8,89,13028,8,3,9.5,Yes,Former,Diabetic
+P0629,48,Male,Office Worker,36.7,87,75,123,6.2,58,2787,6,2,6.2,No,Never,Non-Diabetic
+P0630,63,Male,Student,29.7,111,81,103,6.1,18,7283,7,10,9.4,Yes,Never,Pre-Diabetic
+P0631,19,Female,Retired,20.9,130,74,89,5.4,27,9060,7,9,6.8,No,Never,Pre-Diabetic
+P0632,68,Female,Student,29.9,103,77,102,5.9,71,11919,2,1,6.5,Yes,Never,Pre-Diabetic
+P0633,67,Male,Retired,34.1,142,78,99,7.6,13,9065,4,2,5.7,Yes,Never,Diabetic
+P0634,52,Female,Manual Labor,24.1,180,79,142,6.3,23,14489,10,8,6.6,Yes,Former,Diabetic
+P0635,40,Male,Student,26.8,86,80,143,5.4,111,4880,10,7,5.9,No,Never,Non-Diabetic
+P0636,34,Male,Healthcare,27.6,68,67,109,5.2,43,6932,6,1,5.8,No,Former,Non-Diabetic
+P0637,43,Male,Business,23.2,119,71,123,5.6,100,11086,3,5,4.8,Yes,Never,Non-Diabetic
+P0638,25,Male,Healthcare,31.1,131,64,108,7.8,55,9328,9,10,8.9,Yes,Never,Diabetic
+P0639,46,Male,Business,26.8,103,91,64,5.6,89,7333,4,6,8.1,No,Never,Non-Diabetic
+P0640,43,Female,Student,29.8,153,54,119,5.8,94,6759,10,5,7.1,No,Current,Non-Diabetic
+P0641,27,Male,Student,22.6,69,93,22,5.2,119,7485,2,4,6.6,No,Never,Non-Diabetic
+P0642,43,Male,Business,25.1,130,96,132,7.1,50,14870,6,1,6.8,Yes,Never,Diabetic
+P0643,51,Female,Office Worker,31.5,91,76,31,8.2,31,12268,1,7,5.9,No,Current,Diabetic
+P0644,68,Male,Student,25.4,161,50,97,6.3,49,6067,6,9,5.4,No,Never,Pre-Diabetic
+P0645,58,Female,Office Worker,37.0,169,75,46,5.9,40,13075,10,6,7.7,No,Current,Pre-Diabetic
+P0646,24,Female,Office Worker,25.3,87,79,109,5.8,65,1661,1,3,6.5,No,Never,Non-Diabetic
+P0647,21,Female,Business,28.7,93,67,83,4.0,24,8973,8,10,7.2,Yes,Former,Pre-Diabetic
+P0648,70,Male,Office Worker,32.6,135,73,13,6.7,115,7386,5,4,4.8,Yes,Never,Diabetic
+P0649,67,Male,Office Worker,19.7,98,98,103,6.0,107,11002,6,10,6.4,No,Current,Non-Diabetic
+P0650,62,Male,Manual Labor,17.8,108,87,58,6.3,60,8887,2,5,5.4,No,Former,Non-Diabetic
+P0651,28,Female,Healthcare,19.1,110,68,124,4.9,65,1414,2,1,7.4,No,Never,Non-Diabetic
+P0652,46,Male,Office Worker,34.4,60,60,85,5.3,41,7850,9,5,8.0,No,Never,Non-Diabetic
+P0653,73,Female,Healthcare,24.5,109,76,102,5.3,64,9534,3,1,8.6,No,Never,Non-Diabetic
+P0654,53,Male,Office Worker,41.6,89,77,41,7.0,35,3729,6,9,6.0,No,Former,Diabetic
+P0655,42,Female,Healthcare,24.4,95,85,58,5.3,75,12642,10,7,5.4,No,Never,Non-Diabetic
+P0656,38,Male,Student,28.5,153,73,64,8.3,8,12857,5,3,6.3,Yes,Never,Diabetic
+P0657,74,Male,Student,36.0,72,86,123,6.3,35,12929,4,9,6.0,Yes,Former,Pre-Diabetic
+P0658,53,Male,Healthcare,38.5,134,103,160,4.3,104,4897,10,2,7.3,No,Never,Pre-Diabetic
+P0659,27,Female,Office Worker,38.8,101,89,48,5.6,91,13433,2,7,5.1,Yes,Never,Pre-Diabetic
+P0660,54,Female,Manual Labor,34.1,101,79,133,5.0,37,13610,8,9,4.7,Yes,Never,Pre-Diabetic
+P0661,26,Male,Healthcare,33.1,133,77,10,4.0,32,3169,10,6,6.4,Yes,Former,Diabetic
+P0662,41,Male,Retired,30.8,120,75,31,7.7,41,14563,7,10,7.7,Yes,Current,Diabetic
+P0663,52,Female,Manual Labor,31.8,127,94,41,6.6,60,2878,2,5,5.6,Yes,Never,Diabetic
+P0664,66,Female,Retired,24.5,139,72,24,6.4,45,13162,6,7,7.8,No,Former,Pre-Diabetic
+P0665,52,Female,Healthcare,23.0,100,80,13,6.0,85,7454,8,6,7.2,No,Never,Non-Diabetic
+P0666,65,Male,Office Worker,27.5,91,80,103,4.1,88,13888,7,5,8.7,No,Never,Non-Diabetic
+P0667,53,Female,Retired,26.6,77,73,75,5.2,60,5570,1,2,5.8,No,Never,Non-Diabetic
+P0668,35,Male,Healthcare,25.0,85,63,102,6.8,17,11809,5,8,4.9,No,Never,Pre-Diabetic
+P0669,66,Female,Manual Labor,31.3,198,83,116,4.5,69,2515,2,7,7.5,Yes,Never,Diabetic
+P0670,56,Male,Office Worker,32.8,147,79,96,4.0,81,1574,6,6,7.1,No,Current,Pre-Diabetic
+P0671,49,Female,Retired,28.0,69,86,114,5.5,115,13634,7,5,7.0,Yes,Current,Non-Diabetic
+P0672,41,Female,Healthcare,35.6,70,73,81,5.6,79,3867,7,5,5.5,No,Never,Non-Diabetic
+P0673,40,Female,Office Worker,21.2,124,94,31,6.0,14,14798,3,9,7.7,No,Never,Non-Diabetic
+P0674,49,Female,Office Worker,26.4,126,69,132,6.7,47,4544,7,1,6.0,No,Current,Diabetic
+P0675,54,Female,Student,23.6,126,100,58,6.6,71,5477,5,9,7.0,No,Never,Diabetic
+P0676,29,Male,Office Worker,17.2,102,59,42,6.1,12,14591,8,6,6.2,No,Former,Non-Diabetic
+P0677,66,Female,Healthcare,27.0,106,85,76,7.2,118,1071,8,4,7.2,No,Never,Pre-Diabetic
+P0678,72,Female,Manual Labor,26.8,119,85,43,4.0,42,11760,7,10,5.4,Yes,Never,Pre-Diabetic
+P0679,30,Female,Business,35.8,112,70,66,6.4,59,12629,6,7,7.4,No,Never,Non-Diabetic
+P0680,40,Male,Student,31.0,60,85,100,6.6,56,3980,2,9,7.6,No,Current,Diabetic
+P0681,42,Female,Healthcare,21.9,103,95,100,4.3,70,10309,6,5,6.9,Yes,Current,Non-Diabetic
+P0682,52,Male,Healthcare,37.7,84,53,44,4.0,16,6492,9,5,8.8,Yes,Never,Pre-Diabetic
+P0683,58,Female,Healthcare,34.2,115,86,63,4.9,49,11578,2,8,7.0,No,Current,Pre-Diabetic
+P0684,47,Female,Retired,30.7,199,50,133,5.0,31,12700,1,7,7.9,Yes,Never,Diabetic
+P0685,34,Male,Retired,26.3,121,68,107,6.7,21,10551,5,8,6.9,Yes,Never,Diabetic
+P0686,66,Female,Manual Labor,22.2,100,99,178,5.1,54,5759,6,10,7.8,No,Former,Non-Diabetic
+P0687,37,Male,Healthcare,25.5,137,73,138,4.8,114,10707,3,2,5.0,Yes,Former,Pre-Diabetic
+P0688,65,Male,Retired,33.5,124,65,136,5.1,56,9084,8,9,6.8,No,Never,Pre-Diabetic
+P0689,42,Female,Retired,37.9,122,77,22,7.1,12,1039,7,3,5.4,No,Never,Pre-Diabetic
+P0690,39,Male,Retired,36.0,128,104,119,5.8,46,10574,2,6,7.0,No,Current,Pre-Diabetic
+P0691,30,Female,Manual Labor,24.8,171,58,82,5.6,86,11222,7,6,7.3,Yes,Current,Pre-Diabetic
+P0692,36,Female,Manual Labor,21.3,76,67,60,5.7,61,11813,1,2,7.8,No,Current,Non-Diabetic
+P0693,66,Male,Healthcare,28.3,124,97,92,7.4,53,6373,9,7,7.4,No,Never,Pre-Diabetic
+P0694,53,Male,Student,17.8,82,102,127,4.9,28,14253,7,9,6.4,Yes,Former,Pre-Diabetic
+P0695,29,Male,Healthcare,29.3,126,78,107,7.4,21,8565,6,10,5.9,Yes,Never,Diabetic
+P0696,58,Male,Retired,26.7,82,65,45,6.1,64,2900,2,1,4.0,No,Current,Non-Diabetic
+P0697,36,Female,Business,24.9,97,105,118,5.6,28,3217,3,8,6.9,Yes,Never,Pre-Diabetic
+P0698,29,Female,Retired,18.7,101,99,56,8.8,47,5796,1,2,8.2,No,Never,Pre-Diabetic
+P0699,26,Male,Office Worker,30.3,139,88,94,4.5,4,5606,10,1,6.9,Yes,Never,Diabetic
+P0700,24,Female,Business,24.6,137,70,71,5.4,34,2283,5,8,6.7,Yes,Current,Pre-Diabetic
+P0701,45,Female,Business,21.1,72,79,75,4.3,118,9775,9,2,7.0,Yes,Former,Non-Diabetic
+P0702,31,Female,Healthcare,15.0,111,78,119,6.9,73,14271,6,6,6.3,No,Never,Non-Diabetic
+P0703,48,Female,Retired,27.3,88,83,38,7.8,82,9650,5,6,7.0,No,Former,Pre-Diabetic
+P0704,69,Male,Retired,37.2,72,97,172,7.8,100,11457,3,5,6.3,Yes,Current,Diabetic
+P0705,36,Male,Student,36.6,103,90,10,7.3,70,11858,5,8,5.7,No,Never,Pre-Diabetic
+P0706,64,Female,Office Worker,25.0,100,67,58,5.6,45,1815,8,3,6.7,No,Current,Non-Diabetic
+P0707,33,Male,Healthcare,24.2,182,96,101,5.4,34,3511,2,10,6.7,No,Current,Pre-Diabetic
+P0708,70,Male,Manual Labor,30.1,122,83,111,4.0,44,1246,5,4,9.1,No,Never,Non-Diabetic
+P0709,22,Male,Healthcare,22.0,68,88,80,8.2,12,5825,6,7,5.8,No,Never,Pre-Diabetic
+P0710,52,Female,Business,29.2,93,97,82,6.4,9,7516,10,7,6.6,No,Never,Non-Diabetic
+P0711,29,Female,Healthcare,31.7,140,66,103,5.2,65,1416,8,8,6.5,No,Never,Pre-Diabetic
+P0712,42,Female,Student,34.2,172,79,74,7.4,69,14342,8,2,6.3,No,Never,Diabetic
+P0713,69,Male,Healthcare,26.9,62,73,147,4.6,71,13655,5,2,7.4,Yes,Former,Non-Diabetic
+P0714,38,Female,Student,26.4,60,61,122,6.3,99,7702,9,4,9.5,Yes,Former,Non-Diabetic
+P0715,53,Female,Business,22.7,166,84,124,5.6,24,4717,4,10,6.4,No,Never,Pre-Diabetic
+P0716,70,Male,Student,23.0,121,110,41,6.6,43,1107,9,9,7.4,No,Former,Pre-Diabetic
+P0717,40,Female,Retired,26.3,83,57,81,5.7,59,11823,7,10,4.5,No,Former,Non-Diabetic
+P0718,33,Female,Manual Labor,29.5,126,79,71,4.1,46,10030,6,9,6.3,No,Current,Pre-Diabetic
+P0719,74,Male,Business,32.5,60,87,39,5.9,39,5513,4,4,8.7,Yes,Never,Pre-Diabetic
+P0720,56,Male,Student,23.1,110,81,101,7.1,6,14931,2,9,6.7,No,Former,Diabetic
+P0721,62,Male,Office Worker,35.7,119,78,60,5.8,45,14108,8,3,7.4,Yes,Current,Pre-Diabetic
+P0722,70,Female,Business,26.0,137,64,114,6.7,22,2421,6,5,6.1,Yes,Never,Diabetic
+P0723,59,Female,Office Worker,27.4,79,82,36,4.5,82,13970,3,10,7.1,No,Never,Non-Diabetic
+P0724,56,Female,Manual Labor,23.4,112,70,162,5.8,45,8283,7,9,8.8,Yes,Never,Pre-Diabetic
+P0725,31,Male,Student,15.0,82,53,44,5.1,85,13104,10,6,5.4,No,Current,Non-Diabetic
+P0726,48,Male,Business,32.4,117,94,94,6.7,12,1255,7,3,9.4,No,Never,Diabetic
+P0727,22,Female,Business,31.6,83,91,120,5.8,20,8248,6,10,4.9,Yes,Current,Pre-Diabetic
+P0728,52,Female,Manual Labor,26.0,97,80,59,6.6,0,12019,2,9,6.2,No,Current,Diabetic
+P0729,40,Male,Retired,27.9,80,82,123,7.1,18,10029,8,6,5.8,No,Never,Pre-Diabetic
+P0730,46,Male,Office Worker,30.3,129,92,29,6.6,59,3962,1,4,6.5,Yes,Former,Diabetic
+P0731,60,Male,Business,18.9,135,82,150,6.1,32,3282,1,4,5.8,Yes,Never,Diabetic
+P0732,28,Male,Healthcare,24.6,102,90,85,4.6,3,9744,6,8,5.7,No,Never,Non-Diabetic
+P0733,35,Female,Office Worker,31.9,111,76,58,5.8,105,9372,5,7,5.4,No,Former,Non-Diabetic
+P0734,64,Male,Student,20.6,66,95,71,5.2,2,13444,9,1,7.6,Yes,Former,Pre-Diabetic
+P0735,29,Female,Manual Labor,29.1,101,83,121,5.4,90,2477,7,6,6.5,Yes,Never,Non-Diabetic
+P0736,26,Female,Office Worker,20.0,108,82,58,5.4,51,9762,2,8,6.2,No,Current,Non-Diabetic
+P0737,27,Female,Healthcare,30.1,188,64,51,4.6,104,5952,7,3,7.1,No,Never,Pre-Diabetic
+P0738,61,Male,Healthcare,27.3,76,83,75,4.0,98,6880,3,9,5.0,Yes,Never,Pre-Diabetic
+P0739,34,Male,Manual Labor,18.6,153,70,32,5.0,27,10919,1,10,7.2,No,Never,Pre-Diabetic
+P0740,55,Male,Manual Labor,33.9,139,72,166,6.0,69,14335,8,2,6.7,No,Never,Pre-Diabetic
+P0741,24,Male,Office Worker,23.5,118,70,59,4.2,69,6592,3,6,6.7,No,Current,Non-Diabetic
+P0742,63,Female,Student,23.0,162,67,122,5.8,54,14711,8,1,7.4,Yes,Former,Pre-Diabetic
+P0743,30,Male,Retired,28.6,121,105,94,8.1,56,8091,7,2,8.8,No,Never,Non-Diabetic
+P0744,57,Male,Healthcare,33.8,121,95,40,7.0,107,1591,2,5,7.2,Yes,Never,Diabetic
+P0745,59,Female,Manual Labor,21.9,108,103,84,7.8,86,7277,1,1,6.6,No,Never,Pre-Diabetic
+P0746,26,Male,Retired,27.8,146,65,120,6.3,96,13708,7,8,5.4,No,Never,Pre-Diabetic
+P0747,67,Female,Retired,29.9,142,80,76,7.2,15,3260,1,1,3.9,No,Former,Diabetic
+P0748,44,Female,Retired,31.3,91,64,138,4.9,23,12139,6,9,7.0,No,Current,Pre-Diabetic
+P0749,19,Female,Student,28.5,70,71,130,5.0,68,1347,10,10,5.3,No,Current,Non-Diabetic
+P0750,22,Female,Manual Labor,25.5,103,68,126,4.0,40,9357,10,3,3.8,No,Never,Non-Diabetic
+P0751,46,Female,Healthcare,22.9,85,94,64,7.2,105,6032,8,2,6.4,Yes,Never,Pre-Diabetic
+P0752,54,Female,Manual Labor,28.0,108,75,36,7.6,76,5443,7,1,7.1,No,Never,Pre-Diabetic
+P0753,55,Female,Office Worker,21.6,147,92,57,5.1,46,12088,4,9,7.7,Yes,Never,Diabetic
+P0754,36,Female,Healthcare,15.0,96,87,93,5.5,75,13685,1,4,8.1,Yes,Never,Non-Diabetic
+P0755,25,Male,Manual Labor,29.9,108,107,109,4.9,68,9774,1,1,7.9,No,Never,Non-Diabetic
+P0756,65,Male,Healthcare,32.5,111,62,10,6.3,100,7869,4,1,7.9,No,Never,Non-Diabetic
+P0757,62,Male,Office Worker,15.0,135,95,84,7.1,30,12698,5,7,5.0,No,Former,Diabetic
+P0758,18,Male,Business,21.9,60,93,92,4.0,91,6696,7,2,6.6,No,Former,Non-Diabetic
+P0759,39,Female,Healthcare,30.9,91,68,72,6.3,91,13595,4,7,7.5,No,Never,Non-Diabetic
+P0760,69,Male,Business,38.8,116,92,143,5.5,29,4038,10,7,6.9,No,Former,Pre-Diabetic
+P0761,34,Female,Retired,27.6,146,84,103,5.9,17,3845,1,10,6.6,Yes,Never,Diabetic
+P0762,24,Male,Student,23.5,95,77,143,6.4,43,8864,10,9,6.8,No,Never,Non-Diabetic
+P0763,42,Male,Office Worker,26.5,60,70,75,5.6,26,11958,7,7,7.1,No,Current,Non-Diabetic
+P0764,62,Male,Healthcare,35.1,128,71,127,5.7,98,7609,2,1,6.7,No,Never,Diabetic
+P0765,21,Female,Office Worker,23.9,90,104,158,5.5,25,13386,2,8,5.8,Yes,Current,Pre-Diabetic
+P0766,53,Male,Retired,23.1,74,80,144,7.0,102,2265,8,8,4.8,No,Never,Pre-Diabetic
+P0767,23,Female,Business,24.8,91,89,35,6.3,112,13445,10,4,6.6,Yes,Former,Non-Diabetic
+P0768,48,Female,Student,22.3,104,70,73,6.1,114,13841,10,8,6.9,Yes,Former,Pre-Diabetic
+P0769,36,Male,Office Worker,28.2,91,70,69,4.3,59,13938,10,4,6.9,Yes,Former,Non-Diabetic
+P0770,61,Male,Business,36.4,60,92,107,5.3,17,12159,5,8,7.9,Yes,Current,Diabetic
+P0771,71,Male,Retired,29.3,136,63,115,6.9,96,3274,10,5,8.2,No,Former,Diabetic
+P0772,56,Female,Retired,26.1,148,75,47,5.8,88,3470,2,4,6.7,No,Former,Pre-Diabetic
+P0773,44,Male,Retired,25.9,129,80,88,6.6,55,11482,5,6,6.7,Yes,Never,Diabetic
+P0774,27,Female,Business,18.9,75,81,10,7.9,30,3577,8,2,7.5,No,Never,Non-Diabetic
+P0775,43,Female,Healthcare,32.4,103,77,149,7.0,100,4660,6,2,7.3,No,Former,Pre-Diabetic
+P0776,36,Male,Manual Labor,27.1,109,84,61,5.9,58,2068,3,2,6.3,No,Former,Non-Diabetic
+P0777,56,Male,Office Worker,26.5,127,88,87,5.2,1,6591,8,9,7.6,No,Current,Pre-Diabetic
+P0778,20,Female,Manual Labor,45.1,130,88,71,4.0,96,6974,9,10,6.6,No,Never,Pre-Diabetic
+P0779,62,Female,Retired,29.1,87,68,136,5.6,38,11928,5,3,6.6,No,Never,Non-Diabetic
+P0780,30,Female,Manual Labor,23.4,112,76,10,5.4,60,5829,2,10,7.3,No,Former,Non-Diabetic
+P0781,67,Male,Business,25.2,123,94,84,6.3,106,2950,2,4,6.4,No,Current,Non-Diabetic
+P0782,45,Female,Retired,33.8,153,90,80,5.6,106,9283,7,10,6.9,No,Current,Pre-Diabetic
+P0783,37,Male,Retired,28.1,131,63,64,5.4,62,4093,1,8,7.2,No,Never,Pre-Diabetic
+P0784,45,Female,Student,19.6,133,84,162,4.0,95,11411,10,4,7.8,No,Never,Non-Diabetic
+P0785,25,Female,Student,32.6,112,56,45,4.7,17,14915,2,10,7.7,No,Never,Pre-Diabetic
+P0786,58,Male,Business,23.8,152,80,119,6.4,16,6311,10,10,7.1,No,Never,Pre-Diabetic
+P0787,56,Female,Business,37.8,122,102,101,7.9,97,14388,4,7,3.7,Yes,Current,Diabetic
+P0788,18,Male,Manual Labor,33.4,84,68,141,5.7,38,14592,1,5,7.1,No,Never,Non-Diabetic
+P0789,20,Male,Office Worker,25.0,152,69,54,6.2,70,2387,4,9,7.3,Yes,Never,Pre-Diabetic
+P0790,30,Female,Manual Labor,34.5,130,89,52,6.9,105,5274,10,4,7.5,Yes,Never,Diabetic
+P0791,45,Male,Business,27.9,96,61,134,4.8,53,3285,5,3,5.7,Yes,Never,Non-Diabetic
+P0792,74,Male,Office Worker,32.2,95,72,104,6.2,116,4206,9,2,4.3,No,Current,Non-Diabetic
+P0793,66,Female,Manual Labor,30.2,118,87,15,4.9,98,3924,1,1,7.8,No,Never,Pre-Diabetic
+P0794,42,Male,Healthcare,22.8,123,72,60,6.8,93,8045,5,6,5.3,No,Never,Non-Diabetic
+P0795,73,Male,Healthcare,24.0,115,77,102,6.0,75,9471,2,10,8.3,No,Current,Non-Diabetic
+P0796,50,Male,Office Worker,33.2,119,88,122,6.2,34,14330,9,2,6.1,No,Never,Non-Diabetic
+P0797,55,Female,Student,25.7,160,85,54,4.9,10,2618,6,8,5.6,No,Former,Pre-Diabetic
+P0798,70,Male,Office Worker,25.3,142,83,10,6.6,60,11979,2,6,7.2,No,Never,Diabetic
+P0799,23,Female,Manual Labor,22.2,115,75,108,8.3,43,9562,3,5,7.5,No,Former,Pre-Diabetic
+P0800,61,Female,Retired,29.8,138,84,30,4.6,67,6896,8,2,7.5,Yes,Never,Pre-Diabetic
+P0801,62,Male,Healthcare,38.8,79,78,10,5.4,24,12375,1,7,7.4,No,Never,Pre-Diabetic
+P0802,49,Male,Retired,21.6,121,85,10,6.1,47,13026,3,2,6.0,No,Never,Non-Diabetic
+P0803,62,Male,Healthcare,27.6,164,74,121,6.7,31,8843,10,5,5.0,No,Never,Diabetic
+P0804,64,Female,Manual Labor,35.3,103,77,90,5.1,83,10895,1,2,6.3,No,Never,Pre-Diabetic
+P0805,38,Male,Healthcare,27.1,84,68,74,4.0,113,11460,8,10,5.4,No,Never,Non-Diabetic
+P0806,33,Male,Office Worker,30.0,90,79,147,7.4,94,8063,1,2,7.3,No,Former,Pre-Diabetic
+P0807,71,Male,Retired,21.7,77,70,113,6.7,3,9495,5,7,7.8,No,Current,Pre-Diabetic
+P0808,38,Male,Business,29.9,86,66,157,4.0,117,12966,4,9,7.0,No,Never,Non-Diabetic
+P0809,28,Male,Retired,26.5,98,83,22,5.1,37,2348,7,5,6.8,Yes,Never,Non-Diabetic
+P0810,54,Female,Manual Labor,32.9,67,82,83,7.7,116,6556,5,7,6.4,No,Current,Pre-Diabetic
+P0811,53,Female,Business,34.0,110,89,12,7.5,62,6289,8,4,8.0,No,Former,Pre-Diabetic
+P0812,52,Male,Retired,41.7,137,74,74,6.9,46,3422,1,2,4.6,No,Never,Diabetic
+P0813,36,Male,Manual Labor,30.7,82,84,73,5.6,0,4628,5,3,5.4,No,Never,Non-Diabetic
+P0814,37,Male,Student,29.3,155,86,113,5.9,2,3428,4,2,9.0,Yes,Never,Pre-Diabetic
+P0815,74,Male,Office Worker,28.6,125,85,87,5.6,100,4033,3,5,5.3,Yes,Never,Pre-Diabetic
+P0816,35,Female,Healthcare,25.6,140,70,113,7.2,85,7157,5,6,7.4,No,Current,Pre-Diabetic
+P0817,64,Male,Healthcare,29.4,90,81,116,4.7,61,9860,10,7,7.7,No,Former,Non-Diabetic
+P0818,58,Female,Healthcare,25.9,135,84,181,4.8,63,9691,3,3,4.5,Yes,Former,Diabetic
+P0819,66,Female,Student,28.4,77,80,70,7.0,16,8813,8,4,4.7,Yes,Never,Diabetic
+P0820,31,Male,Office Worker,34.7,136,54,42,5.7,77,2414,3,8,8.3,No,Never,Diabetic
+P0821,32,Female,Retired,22.0,115,81,96,7.5,104,14860,1,4,5.6,Yes,Current,Pre-Diabetic
+P0822,48,Female,Retired,33.8,126,106,48,5.0,61,7708,9,7,5.7,Yes,Never,Diabetic
+P0823,18,Female,Office Worker,34.7,74,75,151,5.7,34,9721,9,6,6.2,No,Never,Non-Diabetic
+P0824,70,Female,Business,26.9,83,71,72,4.7,12,7635,6,7,5.6,No,Never,Non-Diabetic
+P0825,71,Male,Office Worker,15.8,127,84,59,5.8,34,4621,10,1,7.4,No,Former,Pre-Diabetic
+P0826,71,Male,Healthcare,24.2,81,83,63,4.0,42,12648,1,3,5.4,Yes,Never,Pre-Diabetic
+P0827,20,Female,Retired,34.6,123,94,117,5.2,1,6315,8,6,4.4,No,Never,Non-Diabetic
+P0828,33,Male,Office Worker,27.4,68,64,77,4.1,55,1754,2,3,8.2,No,Current,Non-Diabetic
+P0829,40,Male,Retired,22.0,135,88,56,6.6,110,3347,9,7,5.4,Yes,Former,Diabetic
+P0830,74,Male,Office Worker,24.7,73,87,159,6.7,76,14102,8,9,5.9,Yes,Never,Diabetic
+P0831,28,Male,Manual Labor,32.1,126,78,46,4.0,50,1726,3,3,7.8,Yes,Former,Diabetic
+P0832,29,Male,Healthcare,30.5,128,84,86,7.4,53,14018,5,1,6.9,Yes,Never,Diabetic
+P0833,27,Female,Office Worker,26.2,89,92,114,8.8,15,5923,9,10,8.1,Yes,Never,Diabetic
+P0834,49,Male,Student,25.5,127,90,11,5.9,17,3649,1,6,7.8,No,Former,Pre-Diabetic
+P0835,33,Male,Office Worker,25.3,117,66,106,5.0,6,14619,9,1,6.3,No,Never,Non-Diabetic
+P0836,25,Male,Manual Labor,22.4,93,89,37,9.2,44,11238,4,1,8.0,No,Never,Non-Diabetic
+P0837,55,Male,Student,36.4,79,79,122,4.2,35,3815,4,8,7.0,No,Former,Pre-Diabetic
+P0838,29,Female,Student,25.7,60,80,41,5.8,40,10066,4,9,6.1,Yes,Current,Non-Diabetic
+P0839,41,Female,Office Worker,34.2,120,80,116,6.0,93,4279,10,2,7.1,No,Never,Non-Diabetic
+P0840,45,Female,Manual Labor,35.9,63,78,134,7.4,41,3984,9,9,5.2,Yes,Never,Diabetic
+P0841,70,Female,Student,33.0,112,94,123,6.2,104,11370,6,5,7.8,No,Never,Non-Diabetic
+P0842,25,Male,Healthcare,25.1,102,78,96,5.2,6,4807,8,8,7.6,Yes,Never,Pre-Diabetic
+P0843,45,Female,Business,29.7,130,66,74,4.7,14,8876,4,7,6.9,No,Never,Pre-Diabetic
+P0844,53,Male,Healthcare,27.4,100,75,59,5.4,59,7099,3,7,4.5,No,Never,Non-Diabetic
+P0845,43,Male,Retired,22.5,100,82,151,4.6,39,14965,1,4,8.2,Yes,Former,Non-Diabetic
+P0846,25,Male,Retired,29.3,131,94,53,5.9,82,1607,10,2,7.3,No,Never,Non-Diabetic
+P0847,67,Male,Manual Labor,21.0,120,87,38,5.1,106,7169,7,5,6.8,Yes,Never,Non-Diabetic
+P0848,45,Male,Student,34.0,119,69,114,4.0,36,8790,4,3,6.6,No,Never,Non-Diabetic
+P0849,45,Female,Healthcare,24.9,124,109,49,7.3,65,6573,8,9,6.2,No,Never,Pre-Diabetic
+P0850,54,Female,Healthcare,28.6,63,83,42,5.2,105,1634,3,6,6.4,Yes,Current,Pre-Diabetic
+P0851,58,Female,Business,29.1,132,95,20,4.3,111,14497,1,1,7.7,No,Never,Pre-Diabetic
+P0852,53,Female,Manual Labor,26.1,128,78,63,5.6,54,13771,5,3,6.2,Yes,Current,Pre-Diabetic
+P0853,44,Male,Student,30.7,79,86,81,5.9,76,11919,2,4,6.5,No,Current,Non-Diabetic
+P0854,71,Female,Manual Labor,24.9,102,90,95,4.0,103,2074,3,9,6.6,Yes,Current,Pre-Diabetic
+P0855,34,Male,Office Worker,32.3,108,94,127,6.2,104,2914,6,6,6.7,No,Never,Non-Diabetic
+P0856,26,Female,Healthcare,20.1,105,92,108,4.5,106,1588,3,4,6.1,No,Current,Non-Diabetic
+P0857,50,Male,Manual Labor,28.2,120,90,76,7.9,106,4231,3,1,6.6,Yes,Never,Diabetic
+P0858,70,Male,Manual Labor,38.2,152,76,76,6.4,118,7351,6,8,7.2,No,Never,Diabetic
+P0859,37,Female,Business,22.0,142,73,107,5.3,94,11496,5,2,5.7,No,Never,Non-Diabetic
+P0860,30,Male,Office Worker,23.8,70,83,142,4.9,79,14516,10,8,6.6,Yes,Never,Non-Diabetic
+P0861,45,Male,Retired,30.3,128,91,90,5.7,105,4838,9,6,9.1,No,Never,Pre-Diabetic
+P0862,65,Female,Healthcare,28.5,149,77,63,6.5,55,2973,1,8,6.7,No,Never,Diabetic
+P0863,46,Male,Business,29.4,121,92,40,5.8,43,6044,3,6,5.7,No,Never,Non-Diabetic
+P0864,30,Female,Manual Labor,30.2,142,97,19,5.5,56,11247,3,5,5.5,Yes,Former,Diabetic
+P0865,63,Female,Healthcare,31.0,170,69,114,5.9,5,12672,6,5,5.3,Yes,Never,Diabetic
+P0866,52,Female,Retired,33.6,140,69,111,5.1,91,11271,8,10,8.8,No,Never,Diabetic
+P0867,23,Male,Manual Labor,29.8,117,78,110,5.4,31,7103,3,10,8.0,No,Current,Non-Diabetic
+P0868,35,Male,Office Worker,26.2,141,83,79,4.0,107,7683,3,8,5.3,No,Never,Pre-Diabetic
+P0869,68,Male,Healthcare,31.2,114,73,148,7.0,73,6837,6,7,7.1,Yes,Former,Diabetic
+P0870,22,Female,Business,37.9,110,96,63,6.2,113,12244,8,8,8.3,No,Current,Non-Diabetic
+P0871,64,Male,Office Worker,26.8,99,85,127,4.9,17,13674,6,8,6.8,No,Never,Non-Diabetic
+P0872,42,Female,Retired,22.1,156,80,83,8.1,67,10443,10,7,6.2,Yes,Never,Diabetic
+P0873,19,Female,Retired,33.6,85,62,57,5.9,72,7783,3,2,9.5,Yes,Current,Pre-Diabetic
+P0874,27,Male,Healthcare,26.8,155,64,111,4.6,6,6594,4,9,4.5,No,Current,Pre-Diabetic
+P0875,73,Female,Retired,15.6,124,83,103,6.8,113,12987,1,7,10.0,No,Former,Pre-Diabetic
+P0876,47,Male,Student,32.2,68,54,101,6.3,7,4822,8,6,6.9,No,Never,Pre-Diabetic
+P0877,67,Male,Business,24.6,121,92,88,6.3,63,13494,4,9,8.3,No,Current,Non-Diabetic
+P0878,62,Male,Healthcare,27.0,60,78,83,5.3,106,4389,6,1,5.4,No,Never,Non-Diabetic
+P0879,22,Male,Student,29.3,128,118,192,6.3,6,6914,3,2,5.9,Yes,Never,Diabetic
+P0880,72,Male,Retired,28.5,136,107,138,5.5,40,2780,6,1,5.5,No,Never,Pre-Diabetic
+P0881,73,Female,Healthcare,31.4,92,77,117,6.5,39,11796,9,10,6.7,No,Never,Diabetic
+P0882,50,Female,Student,25.1,113,78,90,4.0,2,4688,9,3,7.2,No,Former,Non-Diabetic
+P0883,71,Female,Retired,30.3,168,91,130,5.3,16,14080,10,5,8.1,Yes,Current,Diabetic
+P0884,18,Male,Manual Labor,26.1,94,100,108,7.9,65,10916,3,1,4.7,No,Former,Pre-Diabetic
+P0885,35,Male,Manual Labor,31.6,78,60,86,4.9,78,8211,3,4,7.0,No,Never,Non-Diabetic
+P0886,49,Male,Office Worker,30.9,154,58,71,5.1,109,14293,4,8,7.9,Yes,Former,Diabetic
+P0887,64,Female,Manual Labor,22.4,168,72,81,5.3,92,11976,7,6,8.1,No,Former,Pre-Diabetic
+P0888,66,Male,Student,33.5,110,86,10,4.3,113,6037,3,1,6.3,No,Never,Pre-Diabetic
+P0889,28,Female,Business,24.6,140,85,94,4.0,111,14453,10,1,6.3,No,Current,Non-Diabetic
+P0890,38,Female,Manual Labor,31.9,150,92,63,5.5,51,12911,8,3,6.7,No,Current,Pre-Diabetic
+P0891,43,Male,Healthcare,29.5,87,65,156,6.0,21,7319,8,10,7.0,No,Former,Non-Diabetic
+P0892,42,Male,Healthcare,37.6,95,52,85,5.7,3,10869,6,8,8.4,Yes,Never,Pre-Diabetic
+P0893,39,Female,Healthcare,26.3,146,90,31,5.6,115,9640,4,8,5.3,No,Former,Pre-Diabetic
+P0894,44,Male,Manual Labor,25.6,160,70,82,5.9,5,13879,5,3,5.9,No,Current,Pre-Diabetic
+P0895,66,Female,Manual Labor,27.4,126,55,37,7.0,37,1081,2,7,5.2,No,Never,Diabetic
+P0896,30,Male,Office Worker,25.8,83,81,106,5.6,25,7278,6,3,7.3,No,Current,Non-Diabetic
+P0897,50,Male,Business,31.9,169,89,98,5.1,10,7999,3,4,8.1,No,Never,Diabetic
+P0898,51,Female,Business,18.6,94,78,128,5.5,89,2406,6,9,5.1,Yes,Former,Pre-Diabetic
+P0899,58,Male,Retired,21.7,99,74,49,6.5,16,8410,5,4,6.9,Yes,Former,Diabetic
+P0900,52,Female,Office Worker,21.6,120,78,86,7.5,87,2480,2,3,8.0,Yes,Former,Diabetic
+P0901,18,Male,Student,32.7,156,75,23,5.0,91,10271,5,5,7.7,Yes,Current,Diabetic
+P0902,38,Female,Healthcare,36.9,135,63,116,5.9,98,4598,5,7,7.7,No,Never,Pre-Diabetic
+P0903,65,Female,Manual Labor,26.9,122,71,108,6.2,30,8993,9,5,5.4,No,Never,Non-Diabetic
+P0904,72,Male,Retired,26.6,123,86,107,4.6,76,13706,8,4,7.7,No,Former,Non-Diabetic
+P0905,23,Female,Retired,27.9,111,83,85,5.8,117,5183,7,8,6.6,Yes,Never,Non-Diabetic
+P0906,45,Male,Manual Labor,33.9,126,82,103,4.0,34,4680,3,4,8.1,No,Never,Pre-Diabetic
+P0907,34,Male,Office Worker,22.4,60,68,157,4.0,15,11895,10,2,7.3,No,Never,Non-Diabetic
+P0908,22,Male,Retired,28.8,101,77,72,6.2,78,8644,4,10,5.8,Yes,Never,Non-Diabetic
+P0909,48,Female,Business,32.9,117,53,91,5.3,106,5310,6,6,7.1,No,Former,Non-Diabetic
+P0910,22,Female,Office Worker,30.3,75,82,36,6.0,17,12948,3,2,7.8,No,Former,Pre-Diabetic
+P0911,55,Male,Manual Labor,28.5,121,97,45,5.8,110,2758,9,3,6.2,No,Never,Non-Diabetic
+P0912,20,Male,Office Worker,33.0,103,62,89,4.6,100,3599,8,1,7.0,No,Never,Non-Diabetic
+P0913,70,Female,Business,15.0,162,72,134,5.7,111,6616,6,5,5.2,No,Never,Pre-Diabetic
+P0914,40,Male,Healthcare,31.2,157,83,73,4.3,61,6813,4,9,7.5,Yes,Never,Diabetic
+P0915,54,Male,Manual Labor,23.9,96,95,74,7.5,111,11742,7,2,6.7,No,Never,Pre-Diabetic
+P0916,70,Female,Business,17.4,105,74,66,4.2,112,4853,3,7,7.9,No,Never,Non-Diabetic
+P0917,54,Male,Manual Labor,30.3,107,71,60,5.6,104,11938,10,5,7.4,No,Former,Non-Diabetic
+P0918,27,Female,Business,35.1,96,56,98,4.5,26,3292,8,2,6.3,No,Former,Non-Diabetic
+P0919,27,Male,Business,26.7,115,81,17,6.5,118,2501,1,8,5.8,No,Never,Pre-Diabetic
+P0920,36,Female,Retired,32.7,87,104,142,5.4,34,13596,3,6,5.5,No,Former,Non-Diabetic
+P0921,34,Male,Retired,36.4,76,83,55,5.2,115,9422,5,4,6.2,Yes,Current,Pre-Diabetic
+P0922,38,Male,Retired,34.7,128,79,117,6.8,44,8550,5,4,7.9,No,Never,Diabetic
+P0923,31,Female,Healthcare,36.5,128,83,27,5.8,117,5250,10,2,4.7,Yes,Never,Diabetic
+P0924,26,Male,Healthcare,31.6,85,79,115,6.4,34,10390,2,3,5.6,Yes,Former,Pre-Diabetic
+P0925,63,Female,Business,27.9,136,70,115,4.6,27,7991,10,7,7.8,No,Never,Pre-Diabetic
+P0926,18,Male,Student,18.7,91,89,102,4.1,102,1114,8,3,8.4,No,Former,Non-Diabetic
+P0927,68,Female,Manual Labor,26.1,117,82,40,5.9,101,10605,5,5,5.6,No,Current,Non-Diabetic
+P0928,62,Female,Retired,22.9,134,80,96,5.4,8,5406,7,10,5.5,Yes,Never,Diabetic
+P0929,30,Female,Manual Labor,39.4,108,68,31,6.6,75,10184,7,6,8.5,Yes,Former,Diabetic
+P0930,21,Female,Business,26.5,123,95,73,5.7,14,3347,5,6,6.7,Yes,Former,Non-Diabetic
+P0931,18,Male,Office Worker,28.2,94,87,131,6.0,20,2041,8,4,5.7,Yes,Never,Non-Diabetic
+P0932,66,Male,Business,30.5,104,73,120,4.0,51,7927,9,6,8.1,Yes,Never,Pre-Diabetic
+P0933,57,Female,Healthcare,27.7,103,92,85,8.1,34,1011,4,3,7.4,No,Current,Pre-Diabetic
+P0934,49,Female,Student,36.8,87,74,41,5.6,105,14715,4,7,7.7,No,Current,Non-Diabetic
+P0935,51,Female,Office Worker,24.1,104,70,114,6.6,96,8980,8,7,5.8,No,Former,Pre-Diabetic
+P0936,45,Male,Manual Labor,28.6,63,70,85,4.8,50,8871,1,4,7.2,No,Current,Non-Diabetic
+P0937,48,Male,Healthcare,23.4,95,58,10,6.2,82,7375,4,2,8.3,Yes,Never,Non-Diabetic
+P0938,25,Male,Retired,20.2,101,85,120,4.2,54,8098,6,7,7.6,No,Never,Non-Diabetic
+P0939,56,Male,Office Worker,24.1,102,58,83,6.3,86,4676,4,3,7.9,Yes,Never,Non-Diabetic
+P0940,43,Female,Healthcare,27.3,102,65,139,5.4,76,7109,6,1,8.5,No,Never,Non-Diabetic
+P0941,51,Female,Manual Labor,25.1,108,55,35,5.8,43,14017,5,2,7.3,No,Current,Non-Diabetic
+P0942,71,Female,Business,23.7,124,78,10,6.6,64,6397,9,10,6.1,No,Current,Pre-Diabetic
+P0943,71,Male,Manual Labor,19.8,136,78,97,4.3,114,14664,10,9,7.9,Yes,Current,Diabetic
+P0944,20,Male,Office Worker,27.0,90,76,98,5.0,92,4065,9,8,5.5,No,Former,Non-Diabetic
+P0945,67,Male,Office Worker,19.2,73,67,10,6.3,87,3036,4,6,6.5,Yes,Never,Non-Diabetic
+P0946,29,Female,Business,31.7,78,65,40,8.3,79,4046,4,6,7.5,Yes,Never,Diabetic
+P0947,18,Female,Office Worker,28.0,95,85,208,5.6,24,11542,8,1,3.0,Yes,Never,Non-Diabetic
+P0948,71,Male,Student,19.5,99,73,71,6.5,118,1540,10,2,7.1,No,Former,Pre-Diabetic
+P0949,61,Female,Retired,25.8,86,83,117,5.7,86,12052,4,4,7.2,No,Never,Non-Diabetic
+P0950,22,Male,Healthcare,23.4,71,69,55,8.1,91,1076,2,3,5.4,Yes,Current,Pre-Diabetic
+P0951,47,Male,Business,29.3,96,82,10,4.0,46,4067,2,1,7.2,No,Current,Non-Diabetic
+P0952,47,Female,Manual Labor,34.9,115,95,77,5.9,79,1023,1,8,7.0,No,Never,Pre-Diabetic
+P0953,74,Male,Manual Labor,17.2,127,87,73,4.0,106,6134,5,7,6.8,No,Never,Pre-Diabetic
+P0954,34,Female,Retired,28.1,93,75,67,4.0,55,1675,6,4,8.2,No,Former,Non-Diabetic
+P0955,65,Male,Office Worker,26.6,97,83,79,6.2,37,7668,9,9,7.9,No,Never,Non-Diabetic
+P0956,64,Female,Office Worker,31.2,82,77,96,6.0,10,11586,5,4,7.6,No,Former,Pre-Diabetic
+P0957,40,Female,Manual Labor,28.7,109,80,78,5.5,66,5267,6,1,5.6,No,Former,Non-Diabetic
+P0958,32,Female,Retired,23.4,84,76,28,5.7,14,6988,6,10,6.8,No,Never,Non-Diabetic
+P0959,54,Male,Manual Labor,25.7,127,78,106,9.5,0,12590,3,1,8.2,No,Never,Diabetic
+P0960,38,Male,Office Worker,23.1,60,82,10,5.5,6,11951,4,1,6.5,Yes,Never,Non-Diabetic
+P0961,31,Female,Business,33.4,99,68,10,6.4,0,8652,1,1,8.7,Yes,Current,Pre-Diabetic
+P0962,19,Female,Healthcare,27.6,119,67,118,5.0,48,9680,4,4,7.6,Yes,Never,Non-Diabetic
+P0963,28,Male,Office Worker,38.0,115,63,107,6.2,95,2485,1,1,8.9,No,Current,Non-Diabetic
+P0964,68,Male,Business,27.2,190,60,82,5.5,72,4659,5,2,5.5,Yes,Former,Pre-Diabetic
+P0965,56,Male,Healthcare,23.6,120,65,22,5.3,28,12427,8,4,6.6,No,Former,Non-Diabetic
+P0966,55,Female,Student,19.2,79,81,53,8.0,25,3419,8,7,6.7,No,Never,Pre-Diabetic
+P0967,51,Male,Retired,17.6,107,69,73,7.2,86,8740,5,2,7.5,No,Former,Pre-Diabetic
+P0968,55,Male,Business,18.8,60,86,13,6.0,44,8143,10,8,5.9,No,Former,Non-Diabetic
+P0969,67,Female,Student,29.0,107,80,51,4.0,106,4495,2,7,4.9,No,Never,Non-Diabetic
+P0970,51,Male,Office Worker,30.3,85,56,114,5.4,92,1756,6,9,7.3,No,Former,Pre-Diabetic
+P0971,35,Male,Retired,18.8,137,87,149,9.0,115,11716,1,6,6.4,No,Former,Diabetic
+P0972,47,Male,Business,32.4,93,89,66,5.5,101,13442,7,4,6.2,Yes,Current,Pre-Diabetic
+P0973,32,Female,Office Worker,24.8,106,68,119,7.1,96,9448,4,6,6.0,No,Never,Non-Diabetic
+P0974,44,Female,Retired,28.3,90,85,10,7.5,70,2779,5,4,6.9,No,Current,Non-Diabetic
+P0975,68,Female,Retired,36.4,162,69,114,6.1,11,13961,6,7,5.5,No,Never,Diabetic
+P0976,51,Female,Office Worker,32.4,100,81,48,4.8,94,11307,1,9,6.6,No,Current,Pre-Diabetic
+P0977,69,Female,Office Worker,26.0,164,64,98,4.0,31,7487,9,3,5.8,No,Current,Pre-Diabetic
+P0978,74,Female,Business,22.6,134,58,73,6.6,117,12540,10,3,6.1,Yes,Never,Diabetic
+P0979,55,Female,Retired,15.7,124,75,144,4.8,19,13960,4,2,7.2,No,Never,Non-Diabetic
+P0980,50,Male,Business,23.5,121,78,45,6.0,118,10664,8,1,7.6,Yes,Former,Non-Diabetic
+P0981,41,Male,Retired,26.3,121,75,113,4.3,50,1258,5,1,6.4,Yes,Never,Non-Diabetic
+P0982,32,Female,Business,22.1,60,65,72,5.5,80,5075,8,3,8.0,No,Never,Non-Diabetic
+P0983,47,Male,Office Worker,26.8,101,75,77,5.8,35,9498,1,7,5.6,No,Never,Non-Diabetic
+P0984,72,Male,Office Worker,27.9,135,83,76,6.1,66,9014,8,9,5.0,Yes,Current,Diabetic
+P0985,59,Female,Manual Labor,26.3,108,79,46,4.5,0,2118,4,2,5.2,No,Current,Non-Diabetic
+P0986,68,Male,Business,23.9,67,82,84,7.2,113,8631,2,7,5.5,No,Former,Pre-Diabetic
+P0987,34,Male,Manual Labor,28.4,108,71,82,5.1,26,4017,6,1,5.2,No,Former,Non-Diabetic
+P0988,22,Male,Manual Labor,29.9,161,94,95,4.0,116,5341,2,2,9.2,No,Former,Pre-Diabetic
+P0989,46,Male,Student,21.5,147,65,88,5.7,110,11972,5,6,4.9,No,Never,Pre-Diabetic
+P0990,21,Male,Retired,35.3,108,85,120,5.8,39,2658,2,5,7.9,Yes,Never,Pre-Diabetic
+P0991,27,Female,Healthcare,27.0,138,94,126,6.0,96,9378,3,8,6.8,No,Former,Pre-Diabetic
+P0992,73,Female,Student,27.6,99,85,37,7.4,83,2797,6,2,7.1,Yes,Current,Pre-Diabetic
+P0993,34,Female,Retired,31.4,60,77,124,5.5,13,10116,1,1,5.7,No,Former,Pre-Diabetic
+P0994,27,Male,Healthcare,28.8,82,73,31,5.7,99,1784,6,7,7.2,No,Former,Non-Diabetic
+P0995,34,Female,Manual Labor,32.7,156,92,111,4.5,68,12636,3,6,5.7,No,Former,Pre-Diabetic
+P0996,37,Male,Healthcare,29.1,101,62,112,6.8,86,6691,7,8,7.9,Yes,Never,Pre-Diabetic
+P0997,41,Male,Office Worker,24.1,102,68,10,6.0,108,4196,2,8,8.0,Yes,Former,Pre-Diabetic
+P0998,22,Male,Office Worker,29.5,101,75,89,5.3,119,10552,6,2,6.6,No,Never,Non-Diabetic
+P0999,51,Male,Business,21.2,167,94,63,4.0,78,9532,8,8,6.7,No,Never,Pre-Diabetic
+P1000,23,Female,Retired,28.1,158,84,50,7.5,5,1562,1,6,7.3,No,Former,Diabetic

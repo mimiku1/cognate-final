@@ -1,0 +1,5 @@
+bmi_category,total_patients,diabetic_count,avg_hba1c,avg_glucose,diabetic_pct
+Overweight,41910,3323,5.52,137.74,7.93
+Underweight,8489,64,5.41,133.47,0.75
+Obese,23524,4232,5.67,144.04,17.99
+Normal,22205,863,5.46,134.77,3.89
